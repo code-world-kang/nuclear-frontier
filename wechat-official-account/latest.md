@@ -1,57 +1,57 @@
-# 小康康的物理世界 · 2026-11-23 科研简报
+# 小康康的物理世界 · 2026-12-01 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 13/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 2/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[与 229Th 同步的核钟](https://doi.org/10.1038/s41586-026-11122-1)**  
-   Nature · 2026-10-07  
-   摘要 原子钟已使时间和频率成为物理学中测量最精确的量，从实现 SI 秒 1 的微波基准发展到具有前所未有精度 2 的光钟。核钟将频率参考从电子跃迁转移至核跃迁，而 229 Th 中独特的低能、激光可访问的同质异能跃迁目前为实现紧凑、稳健的计时以及对基础物理学的灵敏检验提供了最切实可行的途径 3–8。实现这样的钟需要将 229 Th 核共振的光谱学研究 9–17 转化为一个稳定的鉴频器，以调控可溯源振荡器。在此，我们通过将连续波、窄线宽 148.4 nm 真空紫外（VUV）激光器 18 稳定到 229 Th:CaF 2 晶体 20–22 中一条已分辨、温度敏感性弱的核跃迁 17,19，实现了 229 Th 核钟。由镉蒸气中的四波混频 18,23,24 产生的 10-μW VUV 光源，以及基于光电管的频率调制吸…
-2. **[轻原子核从头算 β 衰变计算在探索超越标准模型物理中的作用](https://doi.org/10.1016/j.ppnp.2026.104260)**  
-   Progress in Particle and Nuclear Physics · 2026-09-01  
-   精密 β 衰变实验是探索超越标准模型物理的有力手段，能够对自然界的基本对称性进行严格检验。特别是，这些实验主要聚焦于精确确定 Cabibbo-Kobayashi-Maskawa 矩阵元 Vud 以及寻找奇异弱流，而这两者都关键依赖于对辐射修正、反冲阶修正和同位旋破缺修正进行具有量化不确定度的理论计算。近年来，以现实的核子-核子相互作用和可系统改进的近似为基础的从头算核多体方法，在计算各种原子核的这些高阶修正方面取得了长足进展。本综述全面概述了最先进的 β 衰变修正从头算计算，涵盖辐射修正和反冲阶项，并考察了它们对于精密检验标准模型的重要意义。我们讨论了所采用的理论形式体系，包括将有效场论框架与多体方法相结合。本文特别关注了超允许 Fermi 衰变（例如 10C ->10B 和 14O ->14C）以及允许的…
-3. **[线粒体裂变因子感知并调控铁死亡](https://doi.org/10.1038/s41586-026-11020-6)**  
-   Nature · 2026-09-16  
-   铁死亡是一种由铁依赖性脂质过氧化驱动的调控性细胞死亡形式，与多种病理状态1–4有关。尽管线粒体和其他细胞器日益被认为是铁死亡的重要调节因子5–7，但将细胞器动力学与铁死亡执行过程相耦联的统一机制仍难以捉摸。在此，我们利用定量磷酸化蛋白质组学，将线粒体裂变因子 (MFF) 鉴定为一种关键的铁死亡选择性调节因子。在机制上，脂质介质 17-HETE 促进 MFF 的 Ser155 位点磷酸化，从而触发线粒体和过氧化物酶体协调发生碎片化和功能障碍。这种重塑增强了细胞器间串扰、放大了氧化应激并加速了铁死亡。为了监测活细胞中的这一磷酸化事件，我们开发了 MFF–SPARK，这是一种基于相分离的生物传感器，可通过 MFF 激活实时追踪铁死亡。利用 MFF–SPARK，我们将 PKCβ 和 DUSP22 鉴定为共同调控 MF…
-4. **[基于 Gamow-Teller 联合测量对 Landau 参数 G 0 ′ 的贝叶斯推断](https://doi.org/10.1103/kn6h-dkxb)**  
-   Physical Review Letters · 2026-11-23  
-   $G'_0$ 是表征自旋-同位旋依赖核子-核子相互作用的最低阶 Landau-Migdal 参数。因此，$G'_0$ 与 Gamow-Teller 共振（GTR）、有限原子核的 β 衰变和双 β 衰变率、会改变核心坍缩超新星（CCSNe）和双中子星（BNS）并合中中微子-核子吸收率的高温致密核子物质响应，以及最终中子星中发生 π 介子凝聚的临界密度密切相关。本文首次报告了贝叶斯推断框架下具有量化不确定度的 $G'_0$，其中采用自洽的标准 Skyrme 随机相位近似（RPA）模型，并使用来自 $^{208}\mathrm{Pb}$、$^{132}\mathrm{Sn}$、$^{90}\mathrm{Zr}$ 的实验 GTR 测量进行联合约束。我们提取的饱和密度下的 $G_0'$ 为 $0.48\pm0.034…
-5. **[$^{76}$As 到 $^{76}$Ge 第一激发态的电子俘获测量](https://doi.org/10.1103/2w69-czyv)**  
-   Physical Review C · 2026-11-03  
-   大型实验 LEGEND 正在搜寻 $^{76}$Ge 的无中微子双 $β$ 衰变。测量该过程的半衰期可借助核矩阵元获得中微子质量。实验上，可通过其 $\beta^-$ 衰变和电子俘获衰变的分支比研究 $^{76}$As 基态对核矩阵元的贡献。尽管从能量上 $^{76}$As 到 $^{76}$Ge 第一激发态的电子俘获是可能的，且在本工作之前曾被测量过一次，但到 $^{76}$Ge 基态的电子俘获尚未被观测到。本研究考察由薄 As$_2$O$_3$ 样品上的 $^{75}$As(n,$\gamma$) 反应产生的 $^{76}$As 的分支。硅漂移探测器测量电子俘获后内层空位导致锗原子发出的特征 X 射线。高纯锗探测器用于测量电子俘获到激发态后发射的 562.9$\,$keV $\gamma$ 射线。对两台探…
-6. **[寻找超重核：实验视角](https://doi.org/10.1146/annurev-nucl-100324-103404)**  
-   Annual Review of Nuclear and Particle Science · 2026-09-21  
-   实验物理学家目前正致力于将周期表扩展至第八行，元素119和120的搜寻工作正在进行中，此时回顾合成元素发现近一个世纪的历史显得尤为及时。从最初生产铀以外的元素到最近完成第七行的探索，本综述全面概述了扩展周期表过程中的重要里程碑和进展。历史上，新元素的搜寻一直激发公众的想象力，同时也为基本科学提供了独特的窗口。这一点在超重元素的发现与研究中表现得尤为明显，这些元素使人们能够直接进行核科学和化学极端情况的实验探索。本综述探讨了合成元素发现中的主要发展和突破，展示了科学好奇心、创新研究与不断拓展我们对周期表理解之间的复杂关系。
-7. **[在s = 200 GeV的横向极化质子-质子碰撞中喷注内的能量相关子](https://doi.org/10.1103/fgsf-gx2q)**  
-   Physical Review Letters · 2026-09-08  
-   我们报告了在横向极化的质子-质子碰撞中，s = 200 GeV 条件下，利用相对论重离子对撞机上的STAR探测器首次测量了单点和双点能量相关函数。这些可观测量分别量化了单个强子和强子对在喷注内的能量加权角分布。对于π⁺、π⁻以及π⁺π⁻对，观察到显著的自旋依赖不对称性，揭示了在特定角尺度下非微扰动力学的出现。通过将碎片化动力学投影到梅林矩上，这些测量对核子的横向不对称性具有敏感性，同时最小化了来自非微扰碎片化函数的不确定性。这些结果确立了能量相关函数作为探测核子结构的一种新颖且精确的手段，并为未来电子-离子对撞机上的三维核子断层成像开辟了有前景的途径。
-8. **[首次 Nb 94 ( n , γ ) 测量：约束前太阳颗粒中 Mo 94 的核合成起源](https://doi.org/10.1103/538w-rhqb)**  
-   Physical Review Letters · 2026-08-18  
-   对来自濒死恒星的前太阳碳化硅颗粒进行的同位素测量揭示了令人困惑的 Mo 94 过丰度，而恒星核合成模型二十年来一直未能再现这一现象。这一差异对我们关于慢中子俘获过程（ s -过程）的理解提出了挑战，该过程生成了约一半比铁重的元素。关键的不确定性位于 Nb 94，这是一个放射性分支点，中子俘获与 β 衰变之间的竞争支配着 Mo 94 的生成，但其中子俘获截面此前从未得到测量。在此，我们报告了对 Mo 同位素丰度具有重要意义的 Nb 94 ( n , γ ) Nb 95 截面的首次实验测定。这项测量由一项协同工作实现，其中包括在德累斯顿固体与材料研究所制备高纯度靶、在格勒诺布尔劳厄-朗之万研究所制备放射性样品、在菲利根保罗·谢勒研究所进行放射化学表征，以及在飞行时间 CERN n_TOF 装置首次使用分段式总能量…
+1. **[91Rb 的 β-衰变馈入强度分布](https://doi.org/10.1016/j.nuclphysa.2026.123513)**  
+   Nuclear Physics A · 2026-12-01  
+   天体物理 r 过程促成了比铁重的相当一部分元素的形成。许多参与天体物理过程的富中子原子核无法在实验室中产生，因此必须使用核结构模型预测其性质。天体物理计算中一些最重要的输入是 β-衰变性质，例如半衰期、β-延迟中子发射概率和 β-衰变强度函数。因此，在有现有实验数据可用之处，将核结构模型计算与其进行比较至关重要。在本工作中，使用全吸收谱学技术，在国家超导回旋加速器实验室测量了 91 Rb 的 β-衰变强度函数和半衰期。由 91 Rb 的 β 衰变产生的电子在 Hope College 建造的塑料闪烁探测器中测量，符合 γ 射线则由求和型 NaI(Tl)（SuN）探测器探测。结果表明，与以往测量相比，直接衰变至子核 91 Sr 基态的概率更高。将结果与天体物理计算中常用的准粒子随机相位近似（QRPA）计算以及包…
+2. **[Environmental stabilization of perfect-crystal neutron interferometry using a large vacuum chamber with cryogenic sample access](https://doi.org/10.1016/j.nima.2026.171845)**  
+   Nuclear Instruments and Methods in Physics Research A · 2026-12-01  
+   Perfect-crystal neutron interferometry has been a useful tool in measuring nuclear-interactions, probing fundamental physics, and exploring quantum phenomenon. Historically, neutron interferometry experiments have been carried out at room temperature and standard atmospheric pressure. However, neutron interferometry is sensitive to changes in the local envi…
+3. **[Teleparallel torsion and white dwarf structure in f(T)=T+ΞT2 gravity](https://doi.org/10.1016/j.physletb.2026.141113)**  
+   Physics Letters B · 2026-12-01  
+   We investigate how quadratic torsion modifies the equilibrium structure of white dwarfs in covariant f ( T ) = T + Ξ T 2 gravity. Static spherical configurations are calculated with a fixed equation of state for cold carbon matter, including relativistic electron degeneracy and Coulomb lattice corrections. The stellar interior is matched to a vacuum exterio…
+4. **[Fission mode transition in even-even superheavy nuclei within the dynamical cluster-decay model](https://doi.org/10.1016/j.nuclphysa.2026.123503)**  
+   Nuclear Physics A · 2026-12-01  
+   Experimental studies of even-even superheavy nuclei (Z = 104 − 122 ) formed in heavy-ion fusion reactions have shown a transition in the fission mode at Z = 110 for the incident energy above the Bass barrier. The fission mode is symmetric for nuclei of Z = 104 − 108 , which changes to an asymmetric one for nuclei of Z = 110 − 122 . The existing theoretical…
+5. **[Differential probes of jet evolution with charged energy-energy correlators at ALICE](https://arxiv.org/abs/2611.38288)**  
+   arXiv nucl-ex · 2026-12-01  
+   Energy-energy correlators (EECs) are energy-weighted cross-sections of particle pairs. They reflect QCD dynamics across the full scales of jet evolution by separating energy scales in the jet fragmentation through the angular distance of the particle pairs in the jet. Charged EECs probe the energy flux carried by pairs with the same or opposite electric cha…
+6. **[Coupling of TIGRESS and EMMA with auxiliary array TIP at TRIUMF](https://doi.org/10.1016/j.nima.2026.171789)**  
+   Nuclear Instruments and Methods in Physics Research A · 2026-12-01  
+   The combination of a germanium detector array and recoil mass spectrometer allows for high-sensitivity experiments in nuclear structure and astrophysics by enabling high-energy-resolution γ -ray spectroscopy and reaction measurements of weak fusion-evaporation, transfer or radiative-capture reactions in the presence of dominant background reaction channels.…
+7. **[Corrigendum to “Uncovering the mechanism of chiral three-nucleon force in driving spin-orbit splitting” [Phys. Lett. B 855 (2024) 138839]](https://doi.org/10.1016/j.physletb.2026.141166)**  
+   Physics Letters B · 2026-12-01  
+   The three-nucleon force (3NF) is crucial in shaping the shell structure of atomic nuclei, particularly impacting the enhancement of spin-orbit (SO) splitting, especially in nuclei with significant deviations from stability. Despite its importance, the specific mechanisms driving this enhancement remain unclear. In this study, we introduce a decomposition sc…
+8. **[Study of the identification efficiency of the FAZIA array CsI(Tl) crystals for energetic helium ions](https://doi.org/10.1016/j.nima.2026.171865)**  
+   Nuclear Instruments and Methods in Physics Research A · 2026-12-01  
+   The identification efficiency of selected thallium-doped CsI crystals (100 mm thick) of the Fazia array has been measured for helium ions with energies ranging from about 20 to 150 MeV/u exploiting the fragmentation of energetic 12 C beams delivered by the synchrotron of the CNAO medical facility in Pavia. Nuclear interactions of energetic He ions occurring…
 
 ## 物理新闻
 
+- **[Hall effect of trions](https://www.nature.com/articles/s41567-026-03541-8)**  
+   Nature Physics · 2026-11-30  
+   Trions, three charged particles tethered together by Coulomb interactions, are observed to move together in magnetic fields, even though the magnetic forces acting on the constituent positive and negative charges point in opposite directions.
+- **[The Unruh Effect, Without the Acceleration](http://link.aps.org/doi/10.1103/Physics.19.160)**  
+   APS Physics · 2026-11-30  
+   Author(s): Mengjie Wang A phenomenon thought for decades to require an unattainable acceleration has been reproduced by modulating the internal clock of a trapped ion. [Physics 19, 160] Published Mon Nov 30, 2026
+- **[核物理与核技术全国重点实验室学术报告— 核物理前沿与交叉专题（第六十九讲）](https://sklnpt.pku.edu.cn/info/1121/4971.htm)**  
+   北大核物理与核技术全国重点实验室 · 2026-11-27  
+   ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
 - **[差异性主动黏附与毛细不稳定性驱动细菌菌落的整体外翻和扩散](https://www.nature.com/articles/s41567-026-03530-x)**  
    Nature Physics · 2026-11-27  
    细胞之间的吸引力可以决定细菌菌落的形状和分选行为。在菌落发育过程中，菌落内部会形成化学梯度，但尚不清楚这些梯度如何影响内聚性。在此，我们发现，这类梯度会触发由人类病原体淋病奈瑟菌形成的增殖菌落发生整体外翻。像射流一样，内部核心流向外围，并在那里部分分散、部分围绕菌落核心铺展开来。分散的活细胞重新形成菌落，从而导致快速扩散。外翻取决于局部氧耗竭，这会降低控制自吸引的分子马达的活性：外翻之前，菌落由内聚性较弱的球形核心和包围其外的内聚性较强的壳层构成。一个理想化计算模型表明，在这种构型中，当强相互作用壳层的厚度降至临界值以下时，会出现一种类似于毛细不稳定性的不稳定性。我们表明，外翻概率强烈依赖于马达产生的细菌间吸引力。总体而言，我们的结果表明，化学梯度在一个力学活性菌落中诱导自发对称性破缺，从而触发非线性形状不稳…
-- **[化学梯度使细菌聚集体由内向外翻转](https://www.nature.com/articles/s41567-026-03531-w)**  
-   Nature Physics · 2026-11-27  
-   当淋病奈瑟菌聚集体生长到足够大时，缺氧核心中的细胞–细胞黏附弱于外周细胞之间的黏附。这种差异性黏附驱使内部细胞向外流动，导致菌落外翻。
-- **[晶格中偶极激子的超固体晶体](https://www.nature.com/articles/s41567-026-03522-x)**  
-   Nature Physics · 2026-11-25  
-   在凝聚态物理学中，长程关联会引入挑战直觉的物质量子态。例如，超固体结合了表现为对称性破缺空间排列的密度有序与无摩擦的超流流动。然而，事实证明，超固体仅在非常严格的条件下存在，相关证据仅限于在弱相互作用区观察到的少数自发碎裂超流体。在此，我们通过将偶极玻色子限制在具有长程跃迁的晶格中，展示了一种在强相互作用区实现晶态超固体的框架。我们表明，偶极激子可实现这一晶格模型。在四分之一、三分之一和二分之一的分数晶格填充下，我们在约 100 个格点上观察到自发破坏晶格平移对称性的介观量子晶体。同时，相干长程跃迁诱导非对角长程序，从而使激子固体成为超流体。我们的数值方法定量证实，超固态在晶格哈密顿量的基态中逐渐形成。此前已在弱相互作用情形中观察到超固体。现在，在受限于具有长程跃迁的晶格中的偶极激子强关联系统里，已展示出若干…
-- **[固态氖上相互作用电子量子比特的相干操控](https://www.nature.com/articles/s41567-026-03529-4)**  
-   Nature Physics · 2026-11-25  
-   俘获在固态氖表面的电子可以用作低噪声电荷量子比特，具备全电学控制能力和紧凑的器件占用空间。然而，量子信息处理需要实现双量子比特门，而这在该系统中一直难以实现。在此，我们报道了对多个相互作用的固态氖上电子电荷量子比特的相干操控。利用在氖表面上天然限制于彼此邻近位置的电子，我们展示了强量子比特–量子比特耦合，并使用全局微波驱动实现了交叉共振和 bSWAP 类型的双量子比特操作。我们的结果表明，设计固态氖上的电子限域可以增强对量子比特–量子比特相互作用的控制，并产生一种紧凑且可扩展的量子计算架构。固态氖表面上的电子已被确立为高质量的单个量子比特。现在，利用被限制在彼此邻近位置的电子之间的强耦合，已经展示了双量子比特门。
 
 ## 科研通知
 
-- **[SCD_每周会议](https://indico.ihep.ac.cn/event/31628/)**  
-   高能所 Indico · 2026-11-29  
-   2026-11-30 — 2026-11-30
-- **[核物理与核技术全国重点实验室学术报告— 核物理前沿与交叉专题（第六十九讲）](https://sklnpt.pku.edu.cn/info/1121/4971.htm)**  
-   核物理与核技术全国重点实验室会议 · 2026-11-27  
-   ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
+- **[Cherenkov Detector Biweekly Meeting](https://indico.ihep.ac.cn/event/31650/)**  
+   高能所 Indico · 2026-11-30  
+   2026-12-01 — 2026-12-01
+- **[AGORA/CEPC Detector and Physics Plenary Meeting](https://indico.ihep.ac.cn/event/31645/)**  
+   高能所 Indico · 2026-11-30  
+   2026-12-02 — 2026-12-02 Meeting URL: https://zoom.us/j/99845275219?pwd=JOSplxGdFI1DI5KCKaCbvfwNZ205N3.1 ID: 998 4527 5219 Password: 773321
 - **[关于发布原子级制造基础研究重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100397.html)**  
    国家自然科学基金委项目指南 · 2030-12-31  
    国科金发计〔2026〕12号 国家自然科学基金委员会现发布原子级制造基础研究重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请。 国家自然科学基金委员会 2026年1月26日 原子级制造基础研究重大研究计划 2026年度项目指南 原子级制造是指在原子尺度控制材料的结构与成分，其核心是通过原子的精确操控来获得特定功能，突破传统制造技术的精度极限，实现物质的原子级转化与高效利用。原子级制造的科学基础是在原子尺度下优化物质转化与能量利用，实现物质结构和材料性能的按需订制，为实现颠覆性技术、升级战略性产业和提升国家安全竞争力奠定科学与技术基础。 一、科学目标 本重大研究计划围绕批量原子操控这一核心目标，聚焦原子尺度下物质与能量的相互作用原理，实现材料成分和结构的原子级构筑和测量表征，…
