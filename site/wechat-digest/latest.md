@@ -1,42 +1,42 @@
 # 小康康的物理世界 · 2026-12-01 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 2/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 13/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[91Rb 的 β-衰变馈入强度分布](https://doi.org/10.1016/j.nuclphysa.2026.123513)**  
+1. **[91Rb 的 β 衰变布居强度分布](https://doi.org/10.1016/j.nuclphysa.2026.123513)**  
    Nuclear Physics A · 2026-12-01  
-   天体物理 r 过程促成了比铁重的相当一部分元素的形成。许多参与天体物理过程的富中子原子核无法在实验室中产生，因此必须使用核结构模型预测其性质。天体物理计算中一些最重要的输入是 β-衰变性质，例如半衰期、β-延迟中子发射概率和 β-衰变强度函数。因此，在有现有实验数据可用之处，将核结构模型计算与其进行比较至关重要。在本工作中，使用全吸收谱学技术，在国家超导回旋加速器实验室测量了 91 Rb 的 β-衰变强度函数和半衰期。由 91 Rb 的 β 衰变产生的电子在 Hope College 建造的塑料闪烁探测器中测量，符合 γ 射线则由求和型 NaI(Tl)（SuN）探测器探测。结果表明，与以往测量相比，直接衰变至子核 91 Sr 基态的概率更高。将结果与天体物理计算中常用的准粒子随机相位近似（QRPA）计算以及包…
-2. **[Environmental stabilization of perfect-crystal neutron interferometry using a large vacuum chamber with cryogenic sample access](https://doi.org/10.1016/j.nima.2026.171845)**  
+   天体物理 r 过程促成了比铁重的很大一部分元素的形成。天体物理过程中涉及的许多富中子原子核无法在实验室中产生，因此必须使用核结构模型预测其性质。天体物理计算中一些最重要的输入是 β 衰变性质，例如半衰期、β 延迟中子发射概率和 β 衰变强度函数。因此，在有现有实验数据可用之处，将核结构模型计算与其进行比较至关重要。在本工作中，采用全吸收谱学技术，在国家超导回旋加速器实验室对 91 Rb 的 β 衰变强度函数和半衰期进行了测量。由 91 Rb 的 β 衰变产生的电子使用霍普学院建造的塑料闪烁探测器测量，符合 γ 射线则由总和 NaI(Tl)（SuN）探测器探测。与先前的测量相比，结果表明直接衰变至子核 91 Sr 基态的概率更高。将结果与天体物理计算中常用的准粒子随机相位近似（QRPA）计算以及包含更复杂核关联…
+2. **[采用具有低温样品接入能力的大型真空室实现完美晶体中子干涉测量的环境稳定化](https://doi.org/10.1016/j.nima.2026.171845)**  
    Nuclear Instruments and Methods in Physics Research A · 2026-12-01  
-   Perfect-crystal neutron interferometry has been a useful tool in measuring nuclear-interactions, probing fundamental physics, and exploring quantum phenomenon. Historically, neutron interferometry experiments have been carried out at room temperature and standard atmospheric pressure. However, neutron interferometry is sensitive to changes in the local envi…
-3. **[Teleparallel torsion and white dwarf structure in f(T)=T+ΞT2 gravity](https://doi.org/10.1016/j.physletb.2026.141113)**  
+   完美晶体中子干涉测量一直是测量核相互作用、探究基础物理以及探索量子现象的有用工具。历史上，中子干涉测量实验一直在室温和标准大气压下进行。然而，中子干涉测量对局部环境的变化非常敏感，尤其是整个晶体上的温度梯度，这会导致相位漂移和系统不确定度。在不同样品环境中进行测量的需求使这些问题更加复杂。所幸，已有研究表明，使用真空室是对完美晶体中子干涉仪进行环境隔离的有效方法。NIST中子研究中心的中子干涉测量与光学设施已安装一个大容积、高度通用的真空室，以使干涉测量免受局部温度和压力偏差的影响，同时允许引入低温冷却样品。在中子干涉仪内集成低温恒温器的可能性开辟了新的研究领域，例如超导性。除了描述该真空室外，我们还报告了中子干涉仪对低温冷却样品的首次测量。在这项演示中，测量了Ni 60 Cu 40样品在4K至300K之间的…
+3. **[f(T)=T+ΞT2 引力中的远平行挠率与白矮星结构](https://doi.org/10.1016/j.physletb.2026.141113)**  
    Physics Letters B · 2026-12-01  
-   We investigate how quadratic torsion modifies the equilibrium structure of white dwarfs in covariant f ( T ) = T + Ξ T 2 gravity. Static spherical configurations are calculated with a fixed equation of state for cold carbon matter, including relativistic electron degeneracy and Coulomb lattice corrections. The stellar interior is matched to a vacuum exterio…
-4. **[Fission mode transition in even-even superheavy nuclei within the dynamical cluster-decay model](https://doi.org/10.1016/j.nuclphysa.2026.123503)**  
+   我们研究了在协变 f ( T ) = T + Ξ T 2 引力中，二次挠率如何改变白矮星的平衡结构。采用固定的冷碳物质状态方程计算静态球形构型，其中包括相对论性电子简并和库仑晶格修正。恒星内部与真空外部相匹配，质量由渐近几何确定。在固定中心密度下，负耦合产生的构型比广义相对论中的质量更大且更致密，而正耦合产生的质量更小、半径更大。偏差随中心密度增大，且在质量方面比在半径方面更显著。每个序列的首个限制性特征取决于耦合。对于 Ξ = − 10 18 cm 2 ，该序列在达到电子俘获密度之前始终保持单调，并达到 1.508 M ⊙ 。相比之下，广义相对论和 Ξ = + 10 18 cm 2 分别在 1.385 M ⊙ 和 1.366 M ⊙ 处达到质量转折点。正耦合的极端情形可作为平衡解延续至俘获密度，此时其质量降…
+4. **[动力学团簇衰变模型框架下偶偶超重核的裂变模式跃迁](https://doi.org/10.1016/j.nuclphysa.2026.123503)**  
    Nuclear Physics A · 2026-12-01  
-   Experimental studies of even-even superheavy nuclei (Z = 104 − 122 ) formed in heavy-ion fusion reactions have shown a transition in the fission mode at Z = 110 for the incident energy above the Bass barrier. The fission mode is symmetric for nuclei of Z = 104 − 108 , which changes to an asymmetric one for nuclei of Z = 110 − 122 . The existing theoretical…
-5. **[Differential probes of jet evolution with charged energy-energy correlators at ALICE](https://arxiv.org/abs/2611.38288)**  
+   对重离子聚变反应中形成的偶偶超重核（Z = 104 − 122 ）开展的实验研究表明，当入射能量高于 Bass 势垒时，裂变模式在 Z = 110 处发生跃迁。Z = 104 − 108 的原子核具有对称裂变模式，而 Z = 110 − 122 的原子核则转变为非对称裂变模式。现有裂变模式理论研究在再现实验观测到的裂变模式方面仅取得了部分成功；同时，这些研究大多未覆盖完整的 Z 范围。本文采用动力学团簇衰变模型，系统研究这些超重核的裂变模式及其随 Z 的演化。该模型使用近期调定的、形状相关质量过剩公式中的体积系数和中子-质子不对称系数，以再现 AME2020 测得的基态质量过剩；在无相关数据时，则将这些系数调整至 FRDM(2012) 的基态质量过剩。所用形变参数取自偶偶核的现有实验数据，其余则取自 FRDM…
+5. **[ALICE 中利用带电能量-能量关联器对喷注演化进行差分探测](https://arxiv.org/abs/2611.38288)**  
    arXiv nucl-ex · 2026-12-01  
-   Energy-energy correlators (EECs) are energy-weighted cross-sections of particle pairs. They reflect QCD dynamics across the full scales of jet evolution by separating energy scales in the jet fragmentation through the angular distance of the particle pairs in the jet. Charged EECs probe the energy flux carried by pairs with the same or opposite electric cha…
-6. **[Coupling of TIGRESS and EMMA with auxiliary array TIP at TRIUMF](https://doi.org/10.1016/j.nima.2026.171789)**  
+   能量-能量关联器（EECs）是粒子对的能量加权截面。它们通过喷注中粒子对的角距离来分离喷注碎裂中的能标，从而反映喷注演化全部尺度上的 QCD 动力学。带电 EECs 探测由电荷相同或相反的粒子对携带的能量流。能量分布与电荷守恒之间的相互作用使带电 EECs 能够对强子化机制提供新的约束。我们给出了使用 ALICE 探测器在 $\sqrt{s} =$ 5.02 TeV 的 pp 碰撞中对带电粒子喷注的二点带电 EECs 的测量，并将其与采用不同部分子簇射和强子化方案的模型进行了比较。我们还给出了 p--Pb 碰撞中带电 EECs 的首次测量，考察了冷核物质对喷注动力学的影响。
+6. **[TRIUMF中TIGRESS和EMMA与辅助阵列TIP的耦合](https://doi.org/10.1016/j.nima.2026.171789)**  
    Nuclear Instruments and Methods in Physics Research A · 2026-12-01  
-   The combination of a germanium detector array and recoil mass spectrometer allows for high-sensitivity experiments in nuclear structure and astrophysics by enabling high-energy-resolution γ -ray spectroscopy and reaction measurements of weak fusion-evaporation, transfer or radiative-capture reactions in the presence of dominant background reaction channels.…
-7. **[Corrigendum to “Uncovering the mechanism of chiral three-nucleon force in driving spin-orbit splitting” [Phys. Lett. B 855 (2024) 138839]](https://doi.org/10.1016/j.physletb.2026.141166)**  
+   锗探测器阵列与反冲质量谱仪的组合，通过实现高能量分辨率γ射线谱学以及在占主导地位的本底反应道存在时对弱聚变-蒸发、转移或辐射俘获反应的反应测量，可用于核结构和天体物理学中的高灵敏度实验。配备升级数据采集系统的TIGRESS γ射线谱仪已与EMMA质量谱仪耦合，同时还配备了安装在TIGRESS内部的一套辅助探测器，例如TIP。本文结合有TIP参与的聚变-蒸发反应和无辅助阵列参与的辐射俘获反应，综述了TRIUMF放射性束流与TIGRESS和EMMA能力的独特组合。
+7. **[“揭示手征三核子力驱动自旋-轨道劈裂的机制”的勘误 [Phys. Lett. B 855 (2024) 138839]](https://doi.org/10.1016/j.physletb.2026.141166)**  
    Physics Letters B · 2026-12-01  
-   The three-nucleon force (3NF) is crucial in shaping the shell structure of atomic nuclei, particularly impacting the enhancement of spin-orbit (SO) splitting, especially in nuclei with significant deviations from stability. Despite its importance, the specific mechanisms driving this enhancement remain unclear. In this study, we introduce a decomposition sc…
-8. **[Study of the identification efficiency of the FAZIA array CsI(Tl) crystals for energetic helium ions](https://doi.org/10.1016/j.nima.2026.171865)**  
+   三核子力 (3NF) 对塑造原子核的壳结构至关重要，尤其会影响自旋-轨道 (SO) 劈裂的增强，在显著偏离稳定线的原子核中更是如此。尽管其非常重要，但驱动这种增强的具体机制仍不清楚。在本研究中，我们引入了一种基于构成 3NF 的不可约张量秩的分解方案，该方案源自次次领头阶手征有效场论，以阐明它们对 SO 劈裂的影响。在壳模型框架内，我们的分析表明，3NF 的 rank-1 分量是扩大 p 壳原子核中 0 p 3 / 2 与 0 p 1 / 2 单粒子能级之间能隙的主要因素，而 rank-2 分量的贡献次之。由于 rank-1 分量完全源自 2π 交换 3NF，我们的发现将不依赖于接触项低能常数的选择。我们还论及了 rank-1 3NF 的反对称性，它可能影响自旋态的量子纠缠。本研究为进一步探索这一领域奠定了基…
+8. **[FAZIA阵列CsI(Tl)晶体对高能氦离子的鉴别效率研究](https://doi.org/10.1016/j.nima.2026.171865)**  
    Nuclear Instruments and Methods in Physics Research A · 2026-12-01  
-   The identification efficiency of selected thallium-doped CsI crystals (100 mm thick) of the Fazia array has been measured for helium ions with energies ranging from about 20 to 150 MeV/u exploiting the fragmentation of energetic 12 C beams delivered by the synchrotron of the CNAO medical facility in Pavia. Nuclear interactions of energetic He ions occurring…
+   利用帕维亚CNAO医疗设施的同步加速器提供的高能12 C束流的碎裂，测量了Fazia阵列中选定的铊掺杂CsI晶体（厚100 mm）对能量范围约为20至150 MeV/u的氦离子的鉴别效率。晶体内发生的高能He离子核相互作用会影响闪烁体的能量沉积和光响应，从而降低其鉴别效率。与先前对质子的研究所采用的方法一样，将测得的效率与专门的GEANT4模拟进行了比较，结果显示出良好的一致性（在2%–4%以内），证实了该程序和模型描述的质量。本研究补充了关于CsI(Tl)闪烁体对3 He和4 He离子响应的系统实验研究中相当匮乏的文献，因此对于中能重离子实验也具有价值；在此类实验中，会大量产生高能轻离子，而这些离子是研究核相互作用细节的重要探针。
 
 ## 物理新闻
 
-- **[Hall effect of trions](https://www.nature.com/articles/s41567-026-03541-8)**  
+- **[三体离子的霍尔效应](https://www.nature.com/articles/s41567-026-03541-8)**  
    Nature Physics · 2026-11-30  
-   Trions, three charged particles tethered together by Coulomb interactions, are observed to move together in magnetic fields, even though the magnetic forces acting on the constituent positive and negative charges point in opposite directions.
-- **[The Unruh Effect, Without the Acceleration](http://link.aps.org/doi/10.1103/Physics.19.160)**  
+   三体离子是由库仑相互作用束缚在一起的三个带电粒子；观测表明，它们在磁场中会共同运动，尽管作用于其组成部分中正、负电荷的磁力方向相反。
+- **[无须加速的 Unruh 效应](http://link.aps.org/doi/10.1103/Physics.19.160)**  
    APS Physics · 2026-11-30  
-   Author(s): Mengjie Wang A phenomenon thought for decades to require an unattainable acceleration has been reproduced by modulating the internal clock of a trapped ion. [Physics 19, 160] Published Mon Nov 30, 2026
+   作者：Mengjie Wang 一种数十年来被认为需要无法达到的加速度才能产生的现象，已通过调制囚禁离子的内部时钟得以复现。[Physics 19, 160] 发布于 2026 年 11 月 30 日，周一
 - **[核物理与核技术全国重点实验室学术报告— 核物理前沿与交叉专题（第六十九讲）](https://sklnpt.pku.edu.cn/info/1121/4971.htm)**  
    北大核物理与核技术全国重点实验室 · 2026-11-27  
    ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
@@ -46,12 +46,12 @@
 
 ## 科研通知
 
-- **[Cherenkov Detector Biweekly Meeting](https://indico.ihep.ac.cn/event/31650/)**  
+- **[切伦科夫探测器双周会议](https://indico.ihep.ac.cn/event/31650/)**  
    高能所 Indico · 2026-11-30  
    2026-12-01 — 2026-12-01
-- **[AGORA/CEPC Detector and Physics Plenary Meeting](https://indico.ihep.ac.cn/event/31645/)**  
+- **[AGORA/CEPC 探测器与物理全体会议](https://indico.ihep.ac.cn/event/31645/)**  
    高能所 Indico · 2026-11-30  
-   2026-12-02 — 2026-12-02 Meeting URL: https://zoom.us/j/99845275219?pwd=JOSplxGdFI1DI5KCKaCbvfwNZ205N3.1 ID: 998 4527 5219 Password: 773321
+   会议 URL：https://zoom.us/j/99845275219?pwd=JOSplxGdFI1DI5KCKaCbvfwNZ205N3.1 ID：998 4527 5219 密码：773321
 - **[关于发布原子级制造基础研究重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100397.html)**  
    国家自然科学基金委项目指南 · 2030-12-31  
    国科金发计〔2026〕12号 国家自然科学基金委员会现发布原子级制造基础研究重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请。 国家自然科学基金委员会 2026年1月26日 原子级制造基础研究重大研究计划 2026年度项目指南 原子级制造是指在原子尺度控制材料的结构与成分，其核心是通过原子的精确操控来获得特定功能，突破传统制造技术的精度极限，实现物质的原子级转化与高效利用。原子级制造的科学基础是在原子尺度下优化物质转化与能量利用，实现物质结构和材料性能的按需订制，为实现颠覆性技术、升级战略性产业和提升国家安全竞争力奠定科学与技术基础。 一、科学目标 本重大研究计划围绕批量原子操控这一核心目标，聚焦原子尺度下物质与能量的相互作用原理，实现材料成分和结构的原子级构筑和测量表征，…
