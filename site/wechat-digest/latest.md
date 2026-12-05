@@ -1,48 +1,48 @@
 # 小康康的物理世界 · 2026-12-04 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 3/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 4/18 条已有中文内容。
 
 ## 今日重点论文
 
 1. **[Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei](https://doi.org/10.1038/s41467-026-79731-y)**  
    Nature Communications · 2026-12-04  
    The β decay of neutron-rich nuclei probes the microscopic nature of weak interactions in the nuclear medium under extreme conditions. Such weak decays drive the synthesis of heavy elements in astrophysical environments, but remain poorly understood. Far from stability, experimental data are scarce, placing strong demands on ab initio nuclear theory. Two-bod…
-2. **[DIII-D及未来反应堆中由热电荷交换中性粒子引起的等离子体加料](https://doi.org/10.1088/1741-4326/aec574)**  
+2. **[A millisecond pulsar in an extremely eccentric double neutron star system](https://doi.org/10.1038/s41567-026-03535-6)**  
+   Nature Physics · 2026-12-04  
+   Double neutron star systems emit gravitational waves as they orbit each other. Here we report the observation of the millisecond pulsar PSR J0653+0443 in a binary system of two neutron stars, each with around 1.4 M⊙, in an extremely eccentric orbit. The pulsar undergoes an 85 s conjunction eclipse, which indicates a nearly edge-on binary orbit. Short-term v…
+3. **[Exact time-dependent generator coordinate method with projection for spontaneous fission studies](https://doi.org/10.1103/2pn2-lfs9)**  
+   Physical Review C · 2026-12-04  
+   数据源暂未提供详细介绍。
+4. **[DIII-D及未来反应堆中由热电荷交换中性粒子引起的等离子体加料](https://doi.org/10.1088/1741-4326/aec574)**  
    Nuclear Fusion · 2026-12-04  
    摘要 电荷交换为在反应堆尺度下预期出现的、原本可能被视为“不可穿透的刮削层”中的加料提供了一条途径。来自DIII-D无源主离子电荷交换复合光谱（pMICER）系统的光谱分辨\Baa~测量证实了高能（$>\mathrm{1keV}$）电荷交换原子中性粒子群的存在。 这些测量为使用FIDASIM代码进行的中性粒子输运模拟提供了强有力的实验约束；模拟表明，在没有辅助弹丸加料的典型DIII-D H模等离子体中，在pMICER测量位置（低场侧中平面），体积积分主离子源的很大一部分位于台基顶部以内的半径处。 我们使用一种几何“加料效率”度量评估了加料的极向变化，该度量考虑了磁通膨胀和表面积等因素。我们发现，低场侧中平面是最高效的加料位置。总体而言，在假设边缘中性粒子密度均匀分布时，偏滤器位形H模等离子体中来自主室的加料效…
-3. **[涉及横向振动模式的裂变碎片的自旋分布](https://arxiv.org/abs/2412.04410)**  
+5. **[富中子奇-$A$ 钇同位素（$^{93-99}$Y）的寿命测量：形状共存与相互交织的量子相变研究](https://doi.org/10.1103/fp3p-m8hk)**  
+   Physical Review C · 2026-12-04  
+   利用 LOHENGRIN 反冲分离器上的快速闪烁探测器，通过快定时 $\gamma$-$\gamma$ 符合谱学测量了富中子奇-$A$ 原子核 $^{93-99}$Y 中 16 个激发态的寿命。特别关注了 $N \approx 59$ 附近的区域，该区域会发生核形变和形状共存的快速变化。使用广义质心差法确定的寿命与包含组态混合的相互作用玻色子-费米子模型计算进行了比较；在该模型中，奇-$A$ 钇同位素被描述为一个质子与包含正常组态和侵入组态的玻色子芯耦合。结果为 $A \approx 100$ 附近富中子原子核中形状共存和结构演化的理论描述提供了新的约束，尤其是对于实验信息仍然有限的奇-$A$ 系统。
+6. **[Effect of predicted pellet-induced profile modification on drift-Alfvén wave and weakly coherent mode activity in EAST I-mode](https://doi.org/10.1088/1741-4326/aeca62)**  
+   Nuclear Fusion · 2026-12-04  
+   Abstract I-mode is an operational regime with high thermal confinement performance and has shown significant potential for future fusion reactor operation. However, its relatively low density limits further enhancement of the fusion reaction rate. Pellet injection, as an effective density-control technique, has important application prospects for increasing…
+7. **[涉及横向振动模式的裂变碎片的自旋分布](https://arxiv.org/abs/2412.04410)**  
    arXiv nucl-th · 2026-12-04  
    提供了一种关于低能诱发和自发裂变中碎片自旋分布的闭合解析描述。高碎片自旋和相对轨道角动量被假定为来自裂变前体在断裂点附近零点弯曲和扭动振荡。相应的概率分布给出了碎片自旋的联合分布、每个自旋的分布以及相关的平均值。碎片转动惯量在流体动力学模型中通过从瞬发中子乘数中重建的断裂点处非平衡变形来计算。对于 $\rm ^{232}Th(n,f)$、$\rm ^{238}U(n,f)$ 和 $\rm ^{252}Cf(sf)$，该模型重现了实验测得的平均自旋的大小及其锯齿状质量依赖性。零点近似仅应用于弯曲和扭动振荡，且不要求裂变核从鞍点到断裂点的无耗散运动。
-4. **[无需奇异物理的双中子星极端偏心率](https://doi.org/10.1038/s41550-026-02978-4)**  
-   Nature Astronomy · 2026-12-04  
-   中子星（NS）的形成是从超新星（SNe）、射电脉冲星和 X 射线双星，到为引力波（GWs）、短伽马射线暴和 r 过程千新星提供能量的双 NS 并合等天体物理现象的基础。最近报道的一颗具有创纪录偏心率 e=0.9924 的双 NS（PSR J0653+0443），为研究 GW 发射和轨道演化提供了独特的实验室，同时也对现有形成情景提出了挑战。我们在此表明，这种极端偏心率可由标准双星-SN 物理过程自然产生——无需引入奇异条件：瞬时质量损失（Blaauw 反冲）和诞生踢速很容易使紧致和宽轨道的 SN 前系统均产生 e>0.99。观测到的轨道与三类运动学解相符，这些解涵盖一系列踢速和前身星构型。基于 NS 自旋和 SN 前质量转移、具有物理动机的先验约束了可行的前身星类别，表明该系统并非异常罕见。未来的自行测量将严…
-5. **[Search for galactic $^{23}$Na axions via resonant absorption in the NEON NaI(Tl) detector](https://arxiv.org/abs/2612.04861)**  
-   arXiv nucl-ex · 2026-12-04  
-   Axions with couplings to nucleons too large to be excluded by the SN1987A cooling bound remain poorly constrained by direct searches. Massive carbon-burning stars in the Milky Way have recently been identified as a continuous source of monoenergetic 440 keV axions emitted by thermally excited $^{23}$Na. Owing to the unpaired proton of $^{23}$Na, these axion…
-6. **[Unified deep neural network for $\beta$-decay rates and $\beta$-delayed neutron emission probabilities](https://arxiv.org/abs/2612.03580)**  
-   arXiv nucl-ex · 2026-12-04  
-   A unified deep neural network for nuclear $\beta$-decay rates and $\beta$-delayed neutron emission probabilities is developed, based on the Gross theory of $\beta$ decay. Instead of directly learning from experimental data, the neural network is trained to predict the single-particle Gamow-Teller (GT) strength functions. Combined with the $\beta$-decay Q va…
-7. **[Neutrinoless double beta decay: an Effective Field Theory perspective](https://arxiv.org/abs/2612.04528)**  
-   arXiv hep-lat · 2026-12-04  
-   Neutrinoless double beta ($0\nu\beta\beta$) decay is one of the most sensitive probes of lepton number violation (LNV), and the only probe that could test the Majorana nature of the light neutrinos in the foreseeable future. Its observation would shed light on the origin of neutrino masses, on the baryon asymmetry of the Universe, and on physics beyond the…
-8. **[Spin-Selective Hadron Spectroscopy via Azimuthal Anisotropies from Entanglement-Enabled Spin Interference](https://arxiv.org/abs/2606.16966)**  
-   arXiv nucl-th · 2026-12-04  
-   The $\pi^+\pi^-$ invariant mass spectrum above the $\rho^0(770)$ is rich with broad, overlapping resonances. Disentangling them, whether in photoproduction, ultra-peripheral heavy-ion collisions, or electroproduction, is a longstanding challenge for conventional partial-wave analysis. We show that the recently observed entanglement-enabled spin-interference…
+8. **[不完全聚变对$^{30}$Si$+^{186}$W反应中蒸发剩余核截面的贡献](https://doi.org/10.1103/3psk-473q)**  
+   Physical Review C · 2026-12-04  
+   在双核系统（DNS）模型框架内，研究了$^{30}$Si$+^{186}$W反应中形成通向复合原子核$^{216}$Ra$^*$的蒸发剩余核。在碰撞能量$E_{c.m.}=107.6-172.2$MeV下，通过对形变的$^{30}$Si和$^{186}$W原子核轴对称轴的取向角进行平均，计算了俘获、完全聚变、准裂变和不完全聚变截面。不完全聚变被视为DNS从其质量高度不对称构型发生破裂并发射$\alpha$粒子，该构型由具有大轨道角动量的碰撞中的核子转移所布居。采用统计模型计算了激发的$^{216}$Ra以及发射$\alpha$粒子后形成的共轭原子核$^{212}$Rn的存活概率。结果表明，在较低碰撞能量下，完全聚变是蒸发剩余核的主要来源，而在$E_{c.m.}=128$MeV以上，不完全聚变中形成的Rn同位素…
 
 ## 物理新闻
 
-- **[Superstrong dynamics and directional emission of a giant atom in a structured bath](https://www.nature.com/articles/s41567-026-03481-3)**  
-   Nature Physics · 2026-12-03  
-   Quantum emitters coupled to waveguides with nonlinear dispersion show rich quantum dynamics and offer a platform for implementing non-trivial and non-Markovian quantum models. Recent advances in engineered photonic environments enable discrete-site waveguides with tailored dispersion; however, most waveguide quantum electrodynamics implementations remain li…
-- **[A Planckian clock](https://www.nature.com/articles/s41567-026-03550-7)**  
-   Nature Physics · 2026-12-03  
-   A fluctuating spin model reveals Planckian behaviour — a quantum limit on the lifetime of quasiparticles — in d.c. and optical transport for a generic model of strongly correlated materials.
-- **[Modeling Radiation Damage in Nuclear Fusion Reactors](http://link.aps.org/doi/10.1103/Physics.19.s155)**  
-   APS Physics · 2026-12-03  
-   Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation on structural components. [Physics 19, s155] Published Thu Dec 03, 2026
-- **[X Rays Expose Entanglement](http://link.aps.org/doi/10.1103/Physics.19.s156)**  
-   APS Physics · 2026-12-03  
-   Author(s): Ryan Wilkinson Experiments establish x-ray spectroscopy as a new way to investigate many-body quantum entanglement in solids. [Physics 19, s156] Published Thu Dec 03, 2026
+- **[A millisecond pulsar in an extremely eccentric double neutron star system](https://www.nature.com/articles/s41567-026-03535-6)**  
+   Nature Physics · 2026-12-04  
+   Double neutron star systems emit gravitational waves as they orbit each other. Here we report the observation of the millisecond pulsar PSR J0653+0443 in a binary system of two neutron stars, each with around 1.4 M⊙, in an extremely eccentric orbit. The pulsar undergoes an 85 s conjunction eclipse, which indicates a nearly edge-on binary orbit. Short-term v…
+- **[Quantum skyrmion topology outlives entanglement](https://www.nature.com/articles/s41567-026-03546-3)**  
+   Nature Physics · 2026-12-04  
+   Integrated nanophotonics can be used to implement quantum information technologies. An integrated platform with on-chip preparation of quantum skyrmions enables preservation of skyrmion properties in the presence of noise, outliving entanglement.
+- **[Local spectroscopy of loop current order in a kagome metal](https://www.nature.com/articles/s41567-026-03498-8)**  
+   Nature Physics · 2026-12-04  
+   Hidden ordered states are characterized by order parameters that conventional probes do not couple to and are, therefore, difficult to identify in quantum materials. Recent experiments report evidence for one such hidden order: a time-reversal-symmetry-breaking orbital magnetic order in the charge-density-wave state of the kagome metal CsV3Sb5. Theoretical…
+- **[A singular system](https://www.nature.com/articles/s41567-026-03549-0)**  
+   Nature Physics · 2026-12-04  
+   A system with two neutron stars has a barely bound orbit, which is promising for tests of general relativity. During the very close passage through the periastron, gravitational waves are emitted that may be seen by future experiments.
 
 ## 科研通知
 
