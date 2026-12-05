@@ -1,16 +1,16 @@
 # 小康康的物理世界 · 2026-12-04 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 4/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 12/18 条已有中文内容。
 
 ## 今日重点论文
 
 1. **[Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei](https://doi.org/10.1038/s41467-026-79731-y)**  
    Nature Communications · 2026-12-04  
    The β decay of neutron-rich nuclei probes the microscopic nature of weak interactions in the nuclear medium under extreme conditions. Such weak decays drive the synthesis of heavy elements in astrophysical environments, but remain poorly understood. Far from stability, experimental data are scarce, placing strong demands on ab initio nuclear theory. Two-bod…
-2. **[A millisecond pulsar in an extremely eccentric double neutron star system](https://doi.org/10.1038/s41567-026-03535-6)**  
+2. **[极端偏心双中子星系统中的一颗毫秒脉冲星](https://doi.org/10.1038/s41567-026-03535-6)**  
    Nature Physics · 2026-12-04  
-   Double neutron star systems emit gravitational waves as they orbit each other. Here we report the observation of the millisecond pulsar PSR J0653+0443 in a binary system of two neutron stars, each with around 1.4 M⊙, in an extremely eccentric orbit. The pulsar undergoes an 85 s conjunction eclipse, which indicates a nearly edge-on binary orbit. Short-term v…
-3. **[Exact time-dependent generator coordinate method with projection for spontaneous fission studies](https://doi.org/10.1103/2pn2-lfs9)**  
+   双中子星系统在彼此绕转时发射引力波。本文报告了对毫秒脉冲星 PSR J0653+0443 的观测，该脉冲星位于一个由两颗中子星组成的双星系统中，每颗中子星的质量约为 1.4 M⊙，其轨道具有极端偏心率。该脉冲星经历持续 85 s 的合相食，这表明双星轨道近乎侧向。近星点进动的短期变化对脉冲到达时间的调制至少比任何其他双中子星系统大一个数量级。我们将该轨道偏心率归因于第二颗中子星的前身星发生铁核坍缩超新星爆发时所获得的巨大踢速度。探测到性质与我们所观测的 PSR J0653+0443 相似的双中子星系统的预测概率很低，这可能会影响我们对双星演化的理解。该脉冲星发射的周期性引力波暴使其成为未来 LISAmax 任务的理想观测目标。脉冲星 PSR J0653+0443 具有极端的轨道偏心率，这可能与我们对双星演化的…
+3. **[用于自发裂变研究的带投影精确含时生成坐标法](https://doi.org/10.1103/2pn2-lfs9)**  
    Physical Review C · 2026-12-04  
    数据源暂未提供详细介绍。
 4. **[DIII-D及未来反应堆中由热电荷交换中性粒子引起的等离子体加料](https://doi.org/10.1088/1741-4326/aec574)**  
@@ -19,9 +19,9 @@
 5. **[富中子奇-$A$ 钇同位素（$^{93-99}$Y）的寿命测量：形状共存与相互交织的量子相变研究](https://doi.org/10.1103/fp3p-m8hk)**  
    Physical Review C · 2026-12-04  
    利用 LOHENGRIN 反冲分离器上的快速闪烁探测器，通过快定时 $\gamma$-$\gamma$ 符合谱学测量了富中子奇-$A$ 原子核 $^{93-99}$Y 中 16 个激发态的寿命。特别关注了 $N \approx 59$ 附近的区域，该区域会发生核形变和形状共存的快速变化。使用广义质心差法确定的寿命与包含组态混合的相互作用玻色子-费米子模型计算进行了比较；在该模型中，奇-$A$ 钇同位素被描述为一个质子与包含正常组态和侵入组态的玻色子芯耦合。结果为 $A \approx 100$ 附近富中子原子核中形状共存和结构演化的理论描述提供了新的约束，尤其是对于实验信息仍然有限的奇-$A$ 系统。
-6. **[Effect of predicted pellet-induced profile modification on drift-Alfvén wave and weakly coherent mode activity in EAST I-mode](https://doi.org/10.1088/1741-4326/aeca62)**  
+6. **[预测的弹丸诱导剖面改变对 EAST I-mode 中漂移-Alfvén 波和弱相干模活动的影响](https://doi.org/10.1088/1741-4326/aeca62)**  
    Nuclear Fusion · 2026-12-04  
-   Abstract I-mode is an operational regime with high thermal confinement performance and has shown significant potential for future fusion reactor operation. However, its relatively low density limits further enhancement of the fusion reaction rate. Pellet injection, as an effective density-control technique, has important application prospects for increasing…
+   摘要 I-mode 是一种具有高热约束性能的运行状态，并已显示出用于未来聚变反应堆运行的巨大潜力。然而，其相对较低的密度限制了聚变反应率的进一步提高。弹丸注入作为一种有效的密度控制技术，在提高 I-mode 等离子体密度方面具有重要的应用前景。然而，弹丸注入影响边缘等离子体稳定性和约束性能的内在机制仍不清楚。本研究基于 EAST 的实验剖面，采用 HPI2 弹丸烧蚀与沉积程序获得弹丸注入后的等离子体剖面，并使用 BOUT++ 六场模型开展线性和非线性模拟。研究重点关注弹丸诱导的密度和温度剖面改变对弱相干模 (WCM) 活动和漂移-Alfvén 波 (DAW) 不稳定性的影响。线性结果表明，弹丸注入使 DAW 的归一化线性增长率降低约 40%，而参数扫描表明，这种抑制对弹丸尺寸和注入速度具有不同的依赖关系。非线…
 7. **[涉及横向振动模式的裂变碎片的自旋分布](https://arxiv.org/abs/2412.04410)**  
    arXiv nucl-th · 2026-12-04  
    提供了一种关于低能诱发和自发裂变中碎片自旋分布的闭合解析描述。高碎片自旋和相对轨道角动量被假定为来自裂变前体在断裂点附近零点弯曲和扭动振荡。相应的概率分布给出了碎片自旋的联合分布、每个自旋的分布以及相关的平均值。碎片转动惯量在流体动力学模型中通过从瞬发中子乘数中重建的断裂点处非平衡变形来计算。对于 $\rm ^{232}Th(n,f)$、$\rm ^{238}U(n,f)$ 和 $\rm ^{252}Cf(sf)$，该模型重现了实验测得的平均自旋的大小及其锯齿状质量依赖性。零点近似仅应用于弯曲和扭动振荡，且不要求裂变核从鞍点到断裂点的无耗散运动。
@@ -31,18 +31,18 @@
 
 ## 物理新闻
 
-- **[A millisecond pulsar in an extremely eccentric double neutron star system](https://www.nature.com/articles/s41567-026-03535-6)**  
+- **[极端偏心双中子星系统中的毫秒脉冲星](https://www.nature.com/articles/s41567-026-03535-6)**  
    Nature Physics · 2026-12-04  
-   Double neutron star systems emit gravitational waves as they orbit each other. Here we report the observation of the millisecond pulsar PSR J0653+0443 in a binary system of two neutron stars, each with around 1.4 M⊙, in an extremely eccentric orbit. The pulsar undergoes an 85 s conjunction eclipse, which indicates a nearly edge-on binary orbit. Short-term v…
-- **[Quantum skyrmion topology outlives entanglement](https://www.nature.com/articles/s41567-026-03546-3)**  
+   双中子星系统在彼此绕转时发射引力波。我们在此报告对毫秒脉冲星 PSR J0653+0443 的观测，该脉冲星位于一个由两颗中子星组成的双星系统中，每颗中子星的质量约为 1.4 M⊙，并处于极端偏心的轨道上。该脉冲星经历一次持续 85 s 的合相食，这表明双星轨道几乎为侧向。近星点进动的短期变化对脉冲到达时间的调制至少比任何其他双中子星系统中的相应调制大一个数量级。我们将这种轨道偏心率归因于第二颗中子星的前身星在铁核坍缩超新星过程中获得的巨大踢速度。预测具有与我们所观测的 PSR J0653+0443 相似性质的双中子星系统被探测到的概率很小，这可能会影响我们对双星演化的理解。该脉冲星发射的周期性引力波暴使其成为未来 LISAmax 任务的理想目标。脉冲星 PSR J0653+0443 具有极端的轨道偏心率，这…
+- **[量子斯格明子拓扑比纠缠存续更久](https://www.nature.com/articles/s41567-026-03546-3)**  
    Nature Physics · 2026-12-04  
-   Integrated nanophotonics can be used to implement quantum information technologies. An integrated platform with on-chip preparation of quantum skyrmions enables preservation of skyrmion properties in the presence of noise, outliving entanglement.
-- **[Local spectroscopy of loop current order in a kagome metal](https://www.nature.com/articles/s41567-026-03498-8)**  
+   集成纳米光子学可用于实现量子信息技术。具备片上量子斯格明子制备能力的集成平台，能够在存在噪声的情况下保持斯格明子性质，使其比纠缠存续更久。
+- **[笼目金属中环流有序的局域光谱学](https://www.nature.com/articles/s41567-026-03498-8)**  
    Nature Physics · 2026-12-04  
-   Hidden ordered states are characterized by order parameters that conventional probes do not couple to and are, therefore, difficult to identify in quantum materials. Recent experiments report evidence for one such hidden order: a time-reversal-symmetry-breaking orbital magnetic order in the charge-density-wave state of the kagome metal CsV3Sb5. Theoretical…
-- **[A singular system](https://www.nature.com/articles/s41567-026-03549-0)**  
+   隐有序态的特征在于其序参量不与常规探针耦合，因此难以在量子材料中识别。近期实验报告了一种此类隐有序的证据：笼目金属CsV3Sb5的电荷密度波态中存在破缺时间反演对称性的轨道磁有序。理论分析提出，环流有序可能作为这种电荷密度波的基态存在，但这一微观解释仍有争议。在此，我们提供了该化合物中环流有序态的光谱学证据。我们在扫描隧道显微镜中使用单个磁性原子作为局域量子传感器，探测CsV3Sb5中电荷密度波的准粒子激发。我们发现，Co的磁矩在费米能级附近的电荷密度波能隙内诱导出一个空间局域的微分电导峰。将我们的实验观测与理论计算进行比较表明，环流有序态中存在一个局域磁通缺陷，它源于Co磁矩与环流电子之间的近藤耦合。我们的结果为在这种笼目材料中观测到的破缺时间反演对称性的轨道磁性和反常输运特征提供了微观图景。环流有序是否是…
+- **[一个奇异系统](https://www.nature.com/articles/s41567-026-03549-0)**  
    Nature Physics · 2026-12-04  
-   A system with two neutron stars has a barely bound orbit, which is promising for tests of general relativity. During the very close passage through the periastron, gravitational waves are emitted that may be seen by future experiments.
+   一个含有两颗中子星的系统具有一个勉强束缚的轨道，这为检验广义相对论提供了良好前景。在极近距离通过近星点期间，会发射可能被未来实验观测到的引力波。
 
 ## 科研通知
 
@@ -55,9 +55,9 @@
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[Full ADOPT Grant: Round 11](https://www.ukri.org/opportunity/full-adopt-grant-round-11/)**  
+- **[完整 ADOPT 资助：第 11 轮](https://www.ukri.org/opportunity/full-adopt-grant-round-11/)**  
    UKRI Opportunities · 2026-12-04  
-   Funding opportunity Funding opportunity: Full ADOPT Grant: Round 11 Opportunity status: Open Funders: Innovate UK Co-funders: The Department for Environment, Food and Rural Affairs (Defra) Funding type: Grant Total fund: £5,000,000 Publication date: 4 December 2026 Opening date: 3 December 2026 9:30am UK time Closing date: 3 February 2027 11:00am UK time Se…
+   资助机会 资助机会：完整 ADOPT 资助：第 11 轮 机会状态：开放 资助方：Innovate UK 共同资助方：环境、食品和农村事务部（Defra）资助类型：资助金 资金总额：£5,000,000 发布日期：2026 年 12 月 4 日 开放日期：2026 年 12 月 3 日英国时间上午 9:30 截止日期：2027 年 2 月 3 日英国时间上午 11:00 请在 Innovation Funding Service 上查看完整的机会详情。位于英格兰的农业、种植业或林业企业可申请分享最高 £5 million 的资金，用于农场内试验和示范项目，以促进农业部门采用新理念或解决方案。资格标准 本次竞赛仅向合作项目开放。要牵头一个合作项目，您的组织必须：是位于英格兰且正在运营的农业、种植业或林业企业；能…
 - **[北京市科学技术委员会、中关村科技园区管理委员会关于转发新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zcwj/202612/t20261204_4967527.html)**  
    北京市科委 · 2026-12-04  
    各有关单位： 根据新一代人工智能国家科技重大专项专项办公室《关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知》要求，为做好该专项的组织推荐工作，现提出如下要求： 一、申报要求 请有关单位严格按照新一代人工智能国家科技重大专项专项办公室《关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知》（https://service.most.gov.cn/kjjh_tztg_all/20261127/5946.html）要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。 网上填报申报材料的受理时间为2026年12月4日10:00至2026年12月27日12:00。…
