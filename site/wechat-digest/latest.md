@@ -1,6 +1,6 @@
 # 小康康的物理世界 · 2026-12-04 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 9/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 13/18 条已有中文内容。
 
 ## 今日重点论文
 
@@ -31,15 +31,15 @@
 
 ## 物理新闻
 
-- **[Conditional squeezing of a mechanical oscillator approaching the quantum regime](https://www.nature.com/articles/s41567-026-03537-4)**  
+- **[接近量子区域的机械振子的条件压缩](https://www.nature.com/articles/s41567-026-03537-4)**  
    Nature Physics · 2026-12-07  
-   Squeezed mechanical states have reduced noise in one degree of freedom at the expense of increased noise in its conjugate variable. They are an important resource for quantum-enhanced sensing and are a readily accessible non-classical state for probing fundamental decoherence mechanisms in macroscopic objects. It has been predicted that a mechanical oscilla…
-- **[Making the Quantum World Accessible: Quantum Tunneling Explained](http://link.aps.org/doi/10.1103/Physics.19.169)**  
+   机械压缩态在一个自由度上的噪声减小，但代价是其共轭变量中的噪声增大。它们是量子增强传感的重要资源，也是一种易于获得的非经典态，可用于探测宏观物体中的基本退相干机制。据预测，如果以快于机械振子共振频率的速率对其进行连续测量，就可以将其制备成量子压缩态。然而，由于难以将低频振子与足够强的读出能力相结合，该方案在实验上的可行性一直尚不确定。在此，我们证明，在光机械系统中谨慎选择参数并结合最优滤波技术，能够将一个 50 ng GaAs 悬臂梁制备成条件经典压缩态。我们实现的最小不确定度为零点值的 1.07 ± 0.04 倍，比此前使用相同方案所实现的小 3 个数量级。尽管我们尚未完全达到量子压缩区域，但我们的演示表明，基于测量的方案是将宏观振子制备成量子压缩态的一种切实可行的方法。压缩态在一个自由度上的噪声减小，使其…
+- **[让量子世界易于理解：量子隧穿释义](http://link.aps.org/doi/10.1103/Physics.19.169)**  
    APS Physics · 2026-12-07  
-   Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak into a circuit you can hold in your hand. [Physics 19, 169] Published Mon Dec 07, 2026
-- **[Magnetars in Milliseconds](http://link.aps.org/doi/10.1103/Physics.19.167)**  
+   PHD漫画的创作者 Jorge Cham 以图示说明，微观世界的量子怪异性如何悄然进入一个你可以握在手中的电路。[Physics 19, 169] 发布于周一，2026年十二月07日
+- **[毫秒内的磁星](http://link.aps.org/doi/10.1103/Physics.19.167)**  
    APS Physics · 2026-12-07  
-   Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately. [Physics 19, 167] Published Mon Dec 07, 2026
+   作者：Ricard Aguilera Miret 高分辨率中子星并合模拟表明，这些碰撞几乎可以立即产生强度惊人的磁场。[Physics 19, 167] 发表于周一 2026年12月07日
 - **[极端偏心双中子星系统中的毫秒脉冲星](https://www.nature.com/articles/s41567-026-03535-6)**  
    Nature Physics · 2026-12-04  
    双中子星系统在彼此绕转时发射引力波。我们在此报告对毫秒脉冲星 PSR J0653+0443 的观测，该脉冲星位于一个由两颗中子星组成的双星系统中，每颗中子星的质量约为 1.4 M⊙，并处于极端偏心的轨道上。该脉冲星经历一次持续 85 s 的合相食，这表明双星轨道几乎为侧向。近星点进动的短期变化对脉冲到达时间的调制至少比任何其他双中子星系统中的相应调制大一个数量级。我们将这种轨道偏心率归因于第二颗中子星的前身星在铁核坍缩超新星过程中获得的巨大踢速度。预测具有与我们所观测的 PSR J0653+0443 相似性质的双中子星系统被探测到的概率很小，这可能会影响我们对双星演化的理解。该脉冲星发射的周期性引力波暴使其成为未来 LISAmax 任务的理想目标。脉冲星 PSR J0653+0443 具有极端的轨道偏心率，这…
@@ -58,7 +58,7 @@
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[NK Weekly meeting](https://indico.ihep.ac.cn/event/31724/)**  
+- **[NK 周会](https://indico.ihep.ac.cn/event/31724/)**  
    高能所 Indico · 2026-12-08  
    2026-12-08 — 2026-12-08
 - **[省科技厅关于推荐申报国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目的通知](https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261208_6142555.shtml)**  
