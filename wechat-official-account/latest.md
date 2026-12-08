@@ -1,6 +1,6 @@
 # 小康康的物理世界 · 2026-12-04 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 13/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 9/18 条已有中文内容。
 
 ## 今日重点论文
 
@@ -31,38 +31,38 @@
 
 ## 物理新闻
 
+- **[Conditional squeezing of a mechanical oscillator approaching the quantum regime](https://www.nature.com/articles/s41567-026-03537-4)**  
+   Nature Physics · 2026-12-07  
+   Squeezed mechanical states have reduced noise in one degree of freedom at the expense of increased noise in its conjugate variable. They are an important resource for quantum-enhanced sensing and are a readily accessible non-classical state for probing fundamental decoherence mechanisms in macroscopic objects. It has been predicted that a mechanical oscilla…
+- **[Making the Quantum World Accessible: Quantum Tunneling Explained](http://link.aps.org/doi/10.1103/Physics.19.169)**  
+   APS Physics · 2026-12-07  
+   Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak into a circuit you can hold in your hand. [Physics 19, 169] Published Mon Dec 07, 2026
+- **[Magnetars in Milliseconds](http://link.aps.org/doi/10.1103/Physics.19.167)**  
+   APS Physics · 2026-12-07  
+   Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately. [Physics 19, 167] Published Mon Dec 07, 2026
 - **[极端偏心双中子星系统中的毫秒脉冲星](https://www.nature.com/articles/s41567-026-03535-6)**  
    Nature Physics · 2026-12-04  
    双中子星系统在彼此绕转时发射引力波。我们在此报告对毫秒脉冲星 PSR J0653+0443 的观测，该脉冲星位于一个由两颗中子星组成的双星系统中，每颗中子星的质量约为 1.4 M⊙，并处于极端偏心的轨道上。该脉冲星经历一次持续 85 s 的合相食，这表明双星轨道几乎为侧向。近星点进动的短期变化对脉冲到达时间的调制至少比任何其他双中子星系统中的相应调制大一个数量级。我们将这种轨道偏心率归因于第二颗中子星的前身星在铁核坍缩超新星过程中获得的巨大踢速度。预测具有与我们所观测的 PSR J0653+0443 相似性质的双中子星系统被探测到的概率很小，这可能会影响我们对双星演化的理解。该脉冲星发射的周期性引力波暴使其成为未来 LISAmax 任务的理想目标。脉冲星 PSR J0653+0443 具有极端的轨道偏心率，这…
-- **[量子斯格明子拓扑比纠缠存续更久](https://www.nature.com/articles/s41567-026-03546-3)**  
-   Nature Physics · 2026-12-04  
-   集成纳米光子学可用于实现量子信息技术。具备片上量子斯格明子制备能力的集成平台，能够在存在噪声的情况下保持斯格明子性质，使其比纠缠存续更久。
-- **[笼目金属中环流有序的局域光谱学](https://www.nature.com/articles/s41567-026-03498-8)**  
-   Nature Physics · 2026-12-04  
-   隐有序态的特征在于其序参量不与常规探针耦合，因此难以在量子材料中识别。近期实验报告了一种此类隐有序的证据：笼目金属CsV3Sb5的电荷密度波态中存在破缺时间反演对称性的轨道磁有序。理论分析提出，环流有序可能作为这种电荷密度波的基态存在，但这一微观解释仍有争议。在此，我们提供了该化合物中环流有序态的光谱学证据。我们在扫描隧道显微镜中使用单个磁性原子作为局域量子传感器，探测CsV3Sb5中电荷密度波的准粒子激发。我们发现，Co的磁矩在费米能级附近的电荷密度波能隙内诱导出一个空间局域的微分电导峰。将我们的实验观测与理论计算进行比较表明，环流有序态中存在一个局域磁通缺陷，它源于Co磁矩与环流电子之间的近藤耦合。我们的结果为在这种笼目材料中观测到的破缺时间反演对称性的轨道磁性和反常输运特征提供了微观图景。环流有序是否是…
-- **[一个奇异系统](https://www.nature.com/articles/s41567-026-03549-0)**  
-   Nature Physics · 2026-12-04  
-   一个含有两颗中子星的系统具有一个勉强束缚的轨道，这为检验广义相对论提供了良好前景。在极近距离通过近星点期间，会发射可能被未来实验观测到的引力波。
 
 ## 科研通知
 
-- **[202612-Mechanical & Integretion Weekly meeting](https://indico.ihep.ac.cn/event/31706/)**  
-   高能所 Indico · 2026-12-07  
-   2026-12-07 — 2027-01-02
-- **[CEPC / AGORA Inner Tracker meeting](https://indico.ihep.ac.cn/event/31710/)**  
-   高能所 Indico · 2026-12-07  
-   2026-12-08 — 2026-12-08 Join Zoom Meeting https://cern.zoom.us/j/65113799897?pwd=r9rqHU2OULV0tuzN2PKEhsWCeGB7DJ.1 Meeting ID: 651 1379 9897 Passcode: 258765
+- **[核物理与核技术全国重点实验室学术报告会第540期](https://sklnpt.pku.edu.cn/info/1121/5031.htm)**  
+   核物理与核技术全国重点实验室会议 · 2026-12-08  
+   ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
+- **[核物理与核技术全国重点实验室学术报告— 核物理前沿与交叉专题（第七十一讲）](https://sklnpt.pku.edu.cn/info/1121/5021.htm)**  
+   核物理与核技术全国重点实验室会议 · 2026-12-08  
+   ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
 - **[关于发布原子级制造基础研究重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100397.html)**  
    国家自然科学基金委项目指南 · 2030-12-31  
    国科金发计〔2026〕12号 国家自然科学基金委员会现发布原子级制造基础研究重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请。 国家自然科学基金委员会 2026年1月26日 原子级制造基础研究重大研究计划 2026年度项目指南 原子级制造是指在原子尺度控制材料的结构与成分，其核心是通过原子的精确操控来获得特定功能，突破传统制造技术的精度极限，实现物质的原子级转化与高效利用。原子级制造的科学基础是在原子尺度下优化物质转化与能量利用，实现物质结构和材料性能的按需订制，为实现颠覆性技术、升级战略性产业和提升国家安全竞争力奠定科学与技术基础。 一、科学目标 本重大研究计划围绕批量原子操控这一核心目标，聚焦原子尺度下物质与能量的相互作用原理，实现材料成分和结构的原子级构筑和测量表征，…
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[AGORA/CEPC Software and Simulation Meeting](https://indico.ihep.ac.cn/event/31707/)**  
-   高能所 Indico · 2026-12-07  
-   2026-12-07 — 2026-12-07 会议主题：CEPC Software Meeting 会议时间：2026/07/06 15:00-17:00 (GMT+08:00) 中国标准时间 - 北京 重复周期：2026/07/06-2028/06/26 15:00-17:00, 每周 (周一) 点击链接入会，或添加至会议列表： https://meeting.tencent.com/dm/MMfHNXoYfHzv #腾讯会议：602-1530-9998
-- **[SCD_每周会议](https://indico.ihep.ac.cn/event/31701/)**  
-   高能所 Indico · 2026-12-06  
-   2026-12-07 — 2026-12-07
+- **[NK Weekly meeting](https://indico.ihep.ac.cn/event/31724/)**  
+   高能所 Indico · 2026-12-08  
+   2026-12-08 — 2026-12-08
+- **[省科技厅关于推荐申报国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目的通知](https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261208_6142555.shtml)**  
+   湖北省科技厅 · 2026-12-08  
+   --湖北省科学技术厅 6142555 省科技厅关于推荐申报国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目的通知 20 湖北省科学技术厅 2026-12-08 3824 通知公告 湖北政府网 | 科技部网 | 邮箱 | 计划管理 | 奖励评审 | 登录 | 注册 湖北省科学技术厅 搜 索 首页 政府信息公开 互动交流 办事服务 科技动态 科技一网通 当前位置： 首页 > 科技动态 > 通知公告 省科技厅关于推荐申报国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目的通知 2026-12-08 10:30 | 湖北省科学技术厅 各有关单位： 按照《工业和信息化部关于发布国家重点研发计划 “高端科研仪器研制”等9个重点专项2026年度项目申报指南的通知》要求，我厅拟组织开展相关领…
 
 [访问完整网站](https://code-world-kang.github.io/nuclear-frontier/)
