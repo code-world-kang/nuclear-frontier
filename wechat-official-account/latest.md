@@ -1,48 +1,48 @@
-# 小康康的物理世界 · 2026-12-04 科研简报
+# 小康康的物理世界 · 2026-12-09 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 13/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 1/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[与 229Th 同步的核钟](https://doi.org/10.1038/s41586-026-11122-1)**  
-   Nature · 2026-10-07  
-   摘要 原子钟已使时间和频率成为物理学中测量最精确的量，从实现 SI 秒 1 的微波基准发展到具有前所未有精度 2 的光钟。核钟将频率参考从电子跃迁转移至核跃迁，而 229 Th 中独特的低能、激光可访问的同质异能跃迁目前为实现紧凑、稳健的计时以及对基础物理学的灵敏检验提供了最切实可行的途径 3–8。实现这样的钟需要将 229 Th 核共振的光谱学研究 9–17 转化为一个稳定的鉴频器，以调控可溯源振荡器。在此，我们通过将连续波、窄线宽 148.4 nm 真空紫外（VUV）激光器 18 稳定到 229 Th:CaF 2 晶体 20–22 中一条已分辨、温度敏感性弱的核跃迁 17,19，实现了 229 Th 核钟。由镉蒸气中的四波混频 18,23,24 产生的 10-μW VUV 光源，以及基于光电管的频率调制吸…
-2. **[轻原子核从头算 β 衰变计算在探索超越标准模型物理中的作用](https://doi.org/10.1016/j.ppnp.2026.104260)**  
-   Progress in Particle and Nuclear Physics · 2026-09-01  
-   精密 β 衰变实验是探索超越标准模型物理的有力手段，能够对自然界的基本对称性进行严格检验。特别是，这些实验主要聚焦于精确确定 Cabibbo-Kobayashi-Maskawa 矩阵元 Vud 以及寻找奇异弱流，而这两者都关键依赖于对辐射修正、反冲阶修正和同位旋破缺修正进行具有量化不确定度的理论计算。近年来，以现实的核子-核子相互作用和可系统改进的近似为基础的从头算核多体方法，在计算各种原子核的这些高阶修正方面取得了长足进展。本综述全面概述了最先进的 β 衰变修正从头算计算，涵盖辐射修正和反冲阶项，并考察了它们对于精密检验标准模型的重要意义。我们讨论了所采用的理论形式体系，包括将有效场论框架与多体方法相结合。本文特别关注了超允许 Fermi 衰变（例如 10C ->10B 和 14O ->14C）以及允许的…
-3. **[线粒体裂变因子感知并调控铁死亡](https://doi.org/10.1038/s41586-026-11020-6)**  
-   Nature · 2026-09-16  
-   铁死亡是一种由铁依赖性脂质过氧化驱动的调控性细胞死亡形式，与多种病理状态1–4有关。尽管线粒体和其他细胞器日益被认为是铁死亡的重要调节因子5–7，但将细胞器动力学与铁死亡执行过程相耦联的统一机制仍难以捉摸。在此，我们利用定量磷酸化蛋白质组学，将线粒体裂变因子 (MFF) 鉴定为一种关键的铁死亡选择性调节因子。在机制上，脂质介质 17-HETE 促进 MFF 的 Ser155 位点磷酸化，从而触发线粒体和过氧化物酶体协调发生碎片化和功能障碍。这种重塑增强了细胞器间串扰、放大了氧化应激并加速了铁死亡。为了监测活细胞中的这一磷酸化事件，我们开发了 MFF–SPARK，这是一种基于相分离的生物传感器，可通过 MFF 激活实时追踪铁死亡。利用 MFF–SPARK，我们将 PKCβ 和 DUSP22 鉴定为共同调控 MF…
-4. **[钾-54的β 衰变揭示了双体流在富中子原子核中的作用](https://doi.org/10.1038/s41467-026-79731-y)**  
-   Nature Communications · 2026-12-04  
-   富中子原子核的β 衰变探测极端条件下核介质中弱相互作用的微观本质。此类弱衰变驱动天体物理环境中的重元素合成，但仍未得到充分理解。在远离稳定线的区域，实验数据稀缺，这对从头算核理论提出了很高要求。双体弱流被认为是造成理论预测的 Gamow-Teller 衰变强度普遍淬灭的主导机制。然而，在富中子原子核中一直缺乏直接的实验验证。在此，我们测量了 54K 的β 衰变，它是处于放射性离子束设施实验前沿的一种原子核。在本工作中，子核 54Ca 的双幻数性质产生了极其简单的衰变模式，该模式由向 6.2 MeV 处一个中子非束缚态的单一跃迁主导，其比较分支半衰期为 $$\log ft=4.4(1)$$，或 Gamow-Teller 衰变强度为 $$B({{{\rm{GT}}}})=0.2{6}_{-0.04}^{+0.08…
-5. **[基于 Gamow-Teller 联合测量对 Landau 参数 G 0 ′ 的贝叶斯推断](https://doi.org/10.1103/kn6h-dkxb)**  
-   Physical Review Letters · 2026-11-23  
-   $G'_0$ 是表征自旋-同位旋依赖核子-核子相互作用的最低阶 Landau-Migdal 参数。因此，$G'_0$ 与 Gamow-Teller 共振（GTR）、有限原子核的 β 衰变和双 β 衰变率、会改变核心坍缩超新星（CCSNe）和双中子星（BNS）并合中中微子-核子吸收率的高温致密核子物质响应，以及最终中子星中发生 π 介子凝聚的临界密度密切相关。本文首次报告了贝叶斯推断框架下具有量化不确定度的 $G'_0$，其中采用自洽的标准 Skyrme 随机相位近似（RPA）模型，并使用来自 $^{208}\mathrm{Pb}$、$^{132}\mathrm{Sn}$、$^{90}\mathrm{Zr}$ 的实验 GTR 测量进行联合约束。我们提取的饱和密度下的 $G_0'$ 为 $0.48\pm0.034…
-6. **[$^{76}$As 到 $^{76}$Ge 第一激发态的电子俘获测量](https://doi.org/10.1103/2w69-czyv)**  
-   Physical Review C · 2026-11-03  
-   大型实验 LEGEND 正在搜寻 $^{76}$Ge 的无中微子双 $β$ 衰变。测量该过程的半衰期可借助核矩阵元获得中微子质量。实验上，可通过其 $\beta^-$ 衰变和电子俘获衰变的分支比研究 $^{76}$As 基态对核矩阵元的贡献。尽管从能量上 $^{76}$As 到 $^{76}$Ge 第一激发态的电子俘获是可能的，且在本工作之前曾被测量过一次，但到 $^{76}$Ge 基态的电子俘获尚未被观测到。本研究考察由薄 As$_2$O$_3$ 样品上的 $^{75}$As(n,$\gamma$) 反应产生的 $^{76}$As 的分支。硅漂移探测器测量电子俘获后内层空位导致锗原子发出的特征 X 射线。高纯锗探测器用于测量电子俘获到激发态后发射的 562.9$\,$keV $\gamma$ 射线。对两台探…
-7. **[寻找超重核：实验视角](https://doi.org/10.1146/annurev-nucl-100324-103404)**  
-   Annual Review of Nuclear and Particle Science · 2026-09-21  
-   实验物理学家目前正致力于将周期表扩展至第八行，元素119和120的搜寻工作正在进行中，此时回顾合成元素发现近一个世纪的历史显得尤为及时。从最初生产铀以外的元素到最近完成第七行的探索，本综述全面概述了扩展周期表过程中的重要里程碑和进展。历史上，新元素的搜寻一直激发公众的想象力，同时也为基本科学提供了独特的窗口。这一点在超重元素的发现与研究中表现得尤为明显，这些元素使人们能够直接进行核科学和化学极端情况的实验探索。本综述探讨了合成元素发现中的主要发展和突破，展示了科学好奇心、创新研究与不断拓展我们对周期表理解之间的复杂关系。
-8. **[在s = 200 GeV的横向极化质子-质子碰撞中喷注内的能量相关子](https://doi.org/10.1103/fgsf-gx2q)**  
-   Physical Review Letters · 2026-09-08  
-   我们报告了在横向极化的质子-质子碰撞中，s = 200 GeV 条件下，利用相对论重离子对撞机上的STAR探测器首次测量了单点和双点能量相关函数。这些可观测量分别量化了单个强子和强子对在喷注内的能量加权角分布。对于π⁺、π⁻以及π⁺π⁻对，观察到显著的自旋依赖不对称性，揭示了在特定角尺度下非微扰动力学的出现。通过将碎片化动力学投影到梅林矩上，这些测量对核子的横向不对称性具有敏感性，同时最小化了来自非微扰碎片化函数的不确定性。这些结果确立了能量相关函数作为探测核子结构的一种新颖且精确的手段，并为未来电子-离子对撞机上的三维核子断层成像开辟了有前景的途径。
+1. **[Continuous High-Flux Offline Production of $^{229}$ThF$^+$](https://arxiv.org/abs/2612.13639)**  
+   arXiv nucl-ex · 2026-12-09  
+   We demonstrate a continuous offline source of $^{229}$ThF$^+$, a radioactive molecular ion with an octupole-enhanced nuclear Schiff moment, for searches for $CP$ violation beyond the standard model. We extract thorium recoil ions from a 100 kBq $^{233}$U source and convert them to $^{229}$ThF$^+$ with fluoromethane (CH$_3$F), reaching a detected rate of 500…
+2. **[Study of the astrophysical S-factor and the rate of proton radiative capture by 20Ne reaction with the use of ab initio based approach](https://arxiv.org/abs/2612.10636)**  
+   arXiv nucl-th · 2026-12-09  
+   The theoretical study of proton radiative capture by 21 Na reaction with the use of ab initio based Cluster Channel Orthogonal Functions Method was performed. In the framework of this investigation astrophysical S-factor from E=0 to 1.2 MeV and reaction rate up to 0.5 GK were obtained. The influence of individual bound states, resonances, and electromagneti…
+3. **[Radiative Neutron Capture on $^{16}$O from a Microscopic Self-Energy beyond the Mean Field](https://arxiv.org/abs/2612.13512)**  
+   arXiv nucl-th · 2026-12-09  
+   A microscopic self-energy beyond the mean field, without adjusted parameters, is applied to direct neutron capture. One particle-vibration coupling self-energy, computed on the radial mesh for six Skyrme interactions, gives the bound states and the $d_{3/2}$ resonance of $^{17}$O and the $^{16}$O$(n,\gamma)^{17}$O cross sections. The 30 keV Maxwellian-avera…
+4. **[Does a compound nucleus formed in a $(d,pX)$ surrogate reaction decay like one formed by a neutron?](https://arxiv.org/abs/2612.12783)**  
+   arXiv nucl-th · 2026-12-09  
+   The surrogate method assumes that a compound nucleus formed in a reaction such as (d,pX) decays like one formed by a neutron. Near the neutron separation energy this holds only if the surrogate reaction forms the compound levels with the weights of a neutron, in proportion to their neutron widths, because the decay probability is an average over levels whos…
+5. **[Multiscale jet morphology as a tool to reveal jet substructure](https://arxiv.org/abs/2612.11950)**  
+   arXiv nucl-ex · 2026-12-09  
+   We present a generic framework for studying the substructure of hadronic jets based on the \textit{Starlet} wavelet transform and computer vision techniques. Our algorithm determines the jet radius dynamically, which makes it a jet substructure observable that separates quark- from gluon-initiated jets, and it provides a multiscale event representation that…
+6. **[Angular Correlations from Explicit Magnetic-Substate Populations: The E1 1 -> 0 Sequence (Pedagogical Note)](https://arxiv.org/abs/2612.13656)**  
+   arXiv nucl-ex · 2026-12-09  
+   This brief note discusses $\gamma$-ray angular correlations for the simple sequence $J=1\rightarrow J_f=0$, restricting the treatment throughout to electric-dipole ($E1$) radiation. Three mechanisms for preparing the resonance $J=1$ state are considered: $\beta$ decay of an unpolarized parent, capture of a spin-zero projectile by a spin-zero target through…
+7. **[Twin stars with a spin condensate](https://arxiv.org/abs/2612.09944)**  
+   arXiv nucl-th · 2026-12-09  
+   The two-flavor Nambu--Jona-Lasinio model with a vector and a tensor term is considered to study hybrid stars and determine under which conditions twin stars arise. A spin condensate is formed after the chiral condensate dissolves. The spin condensate stiffens the equation of state, creating the necessary conditions for an independent stable branch of hybrid…
+8. **[Singlet-octet transitions of heavy quark-antiquark pairs in the evolving glasma](https://arxiv.org/abs/2612.13167)**  
+   arXiv nucl-th · 2026-12-09  
+   We study, by using an Open-Quantum-Systems approach, the time evolution of the density matrix of a heavy quark-antiquark pair immersed in the early stage of high energy nuclear collisions. The early stage is described in terms of an SU(3) evolving glasma, dominated by out-of-equilibrium gluon fields. We derive the evolution equations for the density matrix…
 
 ## 物理新闻
 
-- **[接近量子区域的机械振子的条件压缩](https://www.nature.com/articles/s41567-026-03537-4)**  
-   Nature Physics · 2026-12-07  
-   机械压缩态在一个自由度上的噪声减小，但代价是其共轭变量中的噪声增大。它们是量子增强传感的重要资源，也是一种易于获得的非经典态，可用于探测宏观物体中的基本退相干机制。据预测，如果以快于机械振子共振频率的速率对其进行连续测量，就可以将其制备成量子压缩态。然而，由于难以将低频振子与足够强的读出能力相结合，该方案在实验上的可行性一直尚不确定。在此，我们证明，在光机械系统中谨慎选择参数并结合最优滤波技术，能够将一个 50 ng GaAs 悬臂梁制备成条件经典压缩态。我们实现的最小不确定度为零点值的 1.07 ± 0.04 倍，比此前使用相同方案所实现的小 3 个数量级。尽管我们尚未完全达到量子压缩区域，但我们的演示表明，基于测量的方案是将宏观振子制备成量子压缩态的一种切实可行的方法。压缩态在一个自由度上的噪声减小，使其…
-- **[让量子世界易于理解：量子隧穿释义](http://link.aps.org/doi/10.1103/Physics.19.169)**  
-   APS Physics · 2026-12-07  
-   PHD漫画的创作者 Jorge Cham 以图示说明，微观世界的量子怪异性如何悄然进入一个你可以握在手中的电路。[Physics 19, 169] 发布于周一，2026年十二月07日
-- **[毫秒内的磁星](http://link.aps.org/doi/10.1103/Physics.19.167)**  
-   APS Physics · 2026-12-07  
-   作者：Ricard Aguilera Miret 高分辨率中子星并合模拟表明，这些碰撞几乎可以立即产生强度惊人的磁场。[Physics 19, 167] 发表于周一 2026年12月07日
-- **[极端偏心双中子星系统中的毫秒脉冲星](https://www.nature.com/articles/s41567-026-03535-6)**  
-   Nature Physics · 2026-12-04  
-   双中子星系统在彼此绕转时发射引力波。我们在此报告对毫秒脉冲星 PSR J0653+0443 的观测，该脉冲星位于一个由两颗中子星组成的双星系统中，每颗中子星的质量约为 1.4 M⊙，并处于极端偏心的轨道上。该脉冲星经历一次持续 85 s 的合相食，这表明双星轨道几乎为侧向。近星点进动的短期变化对脉冲到达时间的调制至少比任何其他双中子星系统中的相应调制大一个数量级。我们将这种轨道偏心率归因于第二颗中子星的前身星在铁核坍缩超新星过程中获得的巨大踢速度。预测具有与我们所观测的 PSR J0653+0443 相似性质的双中子星系统被探测到的概率很小，这可能会影响我们对双星演化的理解。该脉冲星发射的周期性引力波暴使其成为未来 LISAmax 任务的理想目标。脉冲星 PSR J0653+0443 具有极端的轨道偏心率，这…
+- **[Surface affairs in rhombohedral graphene](https://www.nature.com/articles/s41567-026-03545-4)**  
+   Nature Physics · 2026-12-08  
+   Electronic states on the top and bottom surfaces of thick rhombohedral graphene have now been probed experimentally. These states host magnetism and superconductivity, with evidence that both surfaces can become superconducting simultaneously.
+- **[Luck’s compounding effect](https://www.nature.com/articles/s41567-026-03555-2)**  
+   Nature Physics · 2026-12-08  
+   Along the way, Sapolsky notes that accepting biological determinism also entails accepting that people’s individual fates in life do not reliably reflect their efforts, but circumstances utterly beyond their control. As one philosopher frames the argument, life deals out luck to people at random, and most people get roughly the same mix of good and bad. Ima…
+- **[Hybridization-brightened interlayer 2p exciton state in bilayer MoS 2](https://www.nature.com/articles/s41567-026-03536-5)**  
+   Nature Physics · 2026-12-08  
+   Interlayer excitons—bound states with an electron and a hole residing in separate layers—exhibit long lifetimes and strong Stark shifts, which are promising for excitonic devices and dipolar quantum phenomena. Although most previous studies have focused on the 1s ground state, higher-lying states, such as the 2p state, have not been experimentally demonstra…
+- **[Dual flat-band surface states in thick rhombohedral graphene](https://www.nature.com/articles/s41567-026-03457-3)**  
+   Nature Physics · 2026-12-08  
+   Rhombohedral multilayer graphene has recently become a rich platform for studying correlation-driven magnetism, topology and superconductivity. Although theory predicts that the electronic structure of thick rhombohedral graphene features flat-band surface states even in the infinite layer limit, no direct experimental evidence for these states has been rep…
 
 ## 科研通知
 
