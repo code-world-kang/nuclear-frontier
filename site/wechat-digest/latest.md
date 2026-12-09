@@ -1,48 +1,48 @@
 # 小康康的物理世界 · 2026-12-09 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 1/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 13/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[Continuous High-Flux Offline Production of $^{229}$ThF$^+$](https://arxiv.org/abs/2612.13639)**  
+1. **[$^{229}$ThF$^+$ 的连续高通量离线制备](https://arxiv.org/abs/2612.13639)**  
    arXiv nucl-ex · 2026-12-09  
-   We demonstrate a continuous offline source of $^{229}$ThF$^+$, a radioactive molecular ion with an octupole-enhanced nuclear Schiff moment, for searches for $CP$ violation beyond the standard model. We extract thorium recoil ions from a 100 kBq $^{233}$U source and convert them to $^{229}$ThF$^+$ with fluoromethane (CH$_3$F), reaching a detected rate of 500…
-2. **[Study of the astrophysical S-factor and the rate of proton radiative capture by 20Ne reaction with the use of ab initio based approach](https://arxiv.org/abs/2612.10636)**  
+   我们展示了一种连续离线 $^{229}$ThF$^+$ 源；$^{229}$ThF$^+$ 是一种具有八极增强核 Schiff 矩的放射性分子离子，可用于搜寻标准模型之外的 $CP$ 破坏。我们从 100 kBq 的 $^{233}$U 源中提取钍反冲离子，并使用氟甲烷 (CH$_3$F) 将其转化为 $^{229}$ThF$^+$，在最佳流量下达到 500 s$^{-1}$ 的探测计数率，约为离开源的反冲离子的 5%。分子离子产额表现出接近俘获速率的连续氟化过程。所展示的通量将使超越当前限值的核 Schiff 矩搜寻成为可能。
+2. **[采用基于从头算的方法研究 20Ne 质子辐射俘获反应的天体物理 S 因子和反应率](https://arxiv.org/abs/2612.10636)**  
    arXiv nucl-th · 2026-12-09  
-   The theoretical study of proton radiative capture by 21 Na reaction with the use of ab initio based Cluster Channel Orthogonal Functions Method was performed. In the framework of this investigation astrophysical S-factor from E=0 to 1.2 MeV and reaction rate up to 0.5 GK were obtained. The influence of individual bound states, resonances, and electromagneti…
-3. **[Radiative Neutron Capture on $^{16}$O from a Microscopic Self-Energy beyond the Mean Field](https://arxiv.org/abs/2612.13512)**  
+   采用基于从头算的簇道正交函数方法，对 21 Na 质子辐射俘获反应进行了理论研究。在本项研究的框架内，获得了从 E=0 到 1.2 MeV 的天体物理 S 因子以及最高至 0.5 GK 的反应率。本研究分析了 21Na 中各个束缚态、共振和电磁跃迁对 20 Ne(p, {\gamma})21 Na 反应的天体物理 S 因子和反应率数值的影响。结果显著改进了低温区域中这些反应率的普遍公认估计。
+3. **[基于超越平均场的微观自能研究 $^{16}$O 上的辐射中子俘获](https://arxiv.org/abs/2612.13512)**  
    arXiv nucl-th · 2026-12-09  
-   A microscopic self-energy beyond the mean field, without adjusted parameters, is applied to direct neutron capture. One particle-vibration coupling self-energy, computed on the radial mesh for six Skyrme interactions, gives the bound states and the $d_{3/2}$ resonance of $^{17}$O and the $^{16}$O$(n,\gamma)^{17}$O cross sections. The 30 keV Maxwellian-avera…
-4. **[Does a compound nucleus formed in a $(d,pX)$ surrogate reaction decay like one formed by a neutron?](https://arxiv.org/abs/2612.12783)**  
+   将一种无调节参数、超越平均场的微观自能应用于直接中子俘获。在径向网格上针对六种 Skyrme 相互作用计算的一种粒子-振动耦合自能，给出了 $^{17}$O 的束缚态和 $d_{3/2}$ 共振以及 $^{16}$O$(n,\gamma)^{17}$O 截面。对于三种相互作用，30 keV Maxwell 平均截面为 30.4--34.3 $\mu$b，处于测得的非共振值 $32.4\pm3.2$ $\mu$b 范围内。$1d_{5/2}$ 轨道的过度束缚为 0.9--1.6 MeV，与一种 \textit{ab initio} 自能中的情况相同，这解释了其渐近归一化的过量。
+4. **[在 $(d,pX)$ 替代反应中形成的复合原子核是否像由中子形成的复合原子核那样衰变？](https://arxiv.org/abs/2612.12783)**  
    arXiv nucl-th · 2026-12-09  
-   The surrogate method assumes that a compound nucleus formed in a reaction such as (d,pX) decays like one formed by a neutron. Near the neutron separation energy this holds only if the surrogate reaction forms the compound levels with the weights of a neutron, in proportion to their neutron widths, because the decay probability is an average over levels whos…
-5. **[Multiscale jet morphology as a tool to reveal jet substructure](https://arxiv.org/abs/2612.11950)**  
+   替代方法假设，在诸如 (d,pX) 的反应中形成的复合原子核像由中子形成的复合原子核那样衰变。在中子分离能附近，仅当替代反应以中子的权重形成复合能级，即与其 neutron widths 成正比时，这一假设才成立，因为衰变概率是对宽度强烈涨落的能级取平均。我通过将非弹性破裂理论给出的 (d,pX) 中中子的能量平均波函数，与中子被吸收处自由中子的波函数进行比较，从而确定这些权重。对于 15 和 18 MeV 下的 238U(d,pX)，比较显示出由离心势垒分隔的两种区间。在低轨道角动量下，破裂源作用于核表面及其以外；在中子被吸收处，破裂波是自由中子波乘以一个常数；其形成过程与中子所致的形成过程相差约 1%。在高轨道角动量下，自由中子只能通过隧穿到达原子核，而氘核将中子携带过势垒，因而两者不同。同一势垒使这些能…
+5. **[以多尺度喷注形态揭示喷注子结构](https://arxiv.org/abs/2612.11950)**  
    arXiv nucl-ex · 2026-12-09  
-   We present a generic framework for studying the substructure of hadronic jets based on the \textit{Starlet} wavelet transform and computer vision techniques. Our algorithm determines the jet radius dynamically, which makes it a jet substructure observable that separates quark- from gluon-initiated jets, and it provides a multiscale event representation that…
-6. **[Angular Correlations from Explicit Magnetic-Substate Populations: The E1 1 -> 0 Sequence (Pedagogical Note)](https://arxiv.org/abs/2612.13656)**  
+   我们提出了一个基于\textit{Starlet}小波变换和计算机视觉技术研究强子喷注子结构的通用框架。我们的算法动态确定喷注半径，这使其成为一种能够区分夸克起始喷注与胶子起始喷注的喷注子结构可观测量，并提供了一种可分辨QCD喷注内部小尺度和大尺度结构的多尺度事例表示。我们认为，这种QCD喷注的多尺度表示能够支持多种类型的喷注子结构研究。为说明这一点，我们基于一组新的喷注子结构可观测量构建了高效的喷注标记器；这些可观测量借助小波分析构造，我们称之为“喷注形态”。通过同时考察夸克与胶子、轻味与重味以及粲与底喷注的判别，并识别由重质量高增能粒子强子衰变产生的双叉和三叉结构，我们展示了这种方法的效率。
+6. **[由显式磁子态布居得到的角关联：E1 1 -> 0序列（教学札记）](https://arxiv.org/abs/2612.13656)**  
    arXiv nucl-ex · 2026-12-09  
-   This brief note discusses $\gamma$-ray angular correlations for the simple sequence $J=1\rightarrow J_f=0$, restricting the treatment throughout to electric-dipole ($E1$) radiation. Three mechanisms for preparing the resonance $J=1$ state are considered: $\beta$ decay of an unpolarized parent, capture of a spin-zero projectile by a spin-zero target through…
-7. **[Twin stars with a spin condensate](https://arxiv.org/abs/2612.09944)**  
+   这篇简短札记讨论了简单序列$J=1\rightarrow J_f=0$的$\gamma$射线角关联，全文将讨论限制在电偶极（$E1$）辐射。考虑了制备共振$J=1$态的三种机制：非极化母核的$\beta$衰变、自旋为零的入射粒子通过$\ell=1$分波被自旋为零的靶核俘获，以及由非极化或线性极化光子束引发的核共振荧光。$\beta$衰变、粒子俘获和非极化光子情形可以通过对各个磁子态关联进行非相干求和来理解。线性极化情形需要使用振幅而非概率，因为$m=+1$和$m=-1$共振子态被相干布居。从光子螺旋度态出发，文中明确表明，水平极化束沿水平极化轴制备了一个$E1$跃迁矢量，并推导了相应的角关联。讨论强调了非相干混合与相干叠加之间的物理差异，同时避免采用一般角关联形式体系。
+7. **[具有自旋凝聚态的孪生星](https://arxiv.org/abs/2612.09944)**  
    arXiv nucl-th · 2026-12-09  
-   The two-flavor Nambu--Jona-Lasinio model with a vector and a tensor term is considered to study hybrid stars and determine under which conditions twin stars arise. A spin condensate is formed after the chiral condensate dissolves. The spin condensate stiffens the equation of state, creating the necessary conditions for an independent stable branch of hybrid…
-8. **[Singlet-octet transitions of heavy quark-antiquark pairs in the evolving glasma](https://arxiv.org/abs/2612.13167)**  
+   本文考虑带有矢量项和张量项的双味 Nambu--Jona-Lasinio 模型，以研究混合星并确定孪生星在何种条件下出现。手征凝聚态消解后形成自旋凝聚态。自旋凝聚态使状态方程变硬，从而为形成具有自旋极化夸克核心的独立稳定混合星分支创造必要条件。通过适当选择矢量道的强度，可产生约为两倍太阳质量量级的最大质量构型。矢量耦合和张量耦合的强度决定孪生星的质量：较小的矢量耦合或较大的张量耦合都会产生质量较小的孪生星。
+8. **[演化胶子玻璃中重夸克-反夸克对的单态-八重态跃迁](https://arxiv.org/abs/2612.13167)**  
    arXiv nucl-th · 2026-12-09  
-   We study, by using an Open-Quantum-Systems approach, the time evolution of the density matrix of a heavy quark-antiquark pair immersed in the early stage of high energy nuclear collisions. The early stage is described in terms of an SU(3) evolving glasma, dominated by out-of-equilibrium gluon fields. We derive the evolution equations for the density matrix…
+   我们采用开放量子系统方法，研究浸没于高能核碰撞早期阶段的重夸克-反夸克对的密度矩阵随时间的演化。该早期阶段用演化的 SU(3) 胶子玻璃描述，其中非平衡胶子场占主导。我们推导了静态夸克-反夸克对在色空间中的密度矩阵元演化方程，并将研究限制在非相对论极限。我们发现，密度算符的演化由该对的色电偶极矩与胶子整体中色电场涨落的耦合驱动。特别是，与演化胶子玻璃的相互作用会诱导重夸克对的色单态扇区与色八重态扇区之间发生跃迁，从而引起色解离（$S\to O$）与色中和（$O\to S$）之间的动力学相互作用。本工作为胶子玻璃中重夸克的单态-八重态跃迁动力学提供了见解，这可能有助于更好地理解物质后续各阶段的研究结果。
 
 ## 物理新闻
 
-- **[Surface affairs in rhombohedral graphene](https://www.nature.com/articles/s41567-026-03545-4)**  
+- **[菱方石墨烯的表面现象](https://www.nature.com/articles/s41567-026-03545-4)**  
    Nature Physics · 2026-12-08  
-   Electronic states on the top and bottom surfaces of thick rhombohedral graphene have now been probed experimentally. These states host magnetism and superconductivity, with evidence that both surfaces can become superconducting simultaneously.
-- **[Luck’s compounding effect](https://www.nature.com/articles/s41567-026-03555-2)**  
+   厚层菱方石墨烯顶部和底部表面的电子态现已得到实验探测。这些态承载磁性和超导性，并且有证据表明两个表面可以同时变为超导态。
+- **[运气的复合效应](https://www.nature.com/articles/s41567-026-03555-2)**  
    Nature Physics · 2026-12-08  
-   Along the way, Sapolsky notes that accepting biological determinism also entails accepting that people’s individual fates in life do not reliably reflect their efforts, but circumstances utterly beyond their control. As one philosopher frames the argument, life deals out luck to people at random, and most people get roughly the same mix of good and bad. Ima…
-- **[Hybridization-brightened interlayer 2p exciton state in bilayer MoS 2](https://www.nature.com/articles/s41567-026-03536-5)**  
+   在论述过程中，Sapolsky 指出，接受生物决定论也意味着承认，人们一生中的个人命运并不能可靠地反映其努力，而是反映完全超出其控制的环境因素。正如一位哲学家对这一论点的表述，生活随机地将运气分配给人们，而大多数人得到的好运与厄运大致相当。设想一场赛跑，其中一名跑者起跑时落后其他所有人几步。在短跑中，这会不公平，但在马拉松中，相对较小的初始优势并不重要，因为其他偶然的有利际遇很可能产生更大影响。这一论点认为，人的一生就像这样一场马拉松。这种想法令人宽慰，但正如 Sapolsky 所指出的，它也相当荒谬，因为在现实世界中，起步落后往往会使个人遭遇不断叠加的问题。用赛跑作比喻，这名从后面起跑的跑者在四分之一英里处被一条狗咬了脚踝，到第五英里时发现补水站空了，到第十英里时又出现胃痉挛。最初的不幸会使后续的不幸更有可…
+- **[双层 MoS 2 中由杂化增亮的层间 2p 激子态](https://www.nature.com/articles/s41567-026-03536-5)**  
    Nature Physics · 2026-12-08  
-   Interlayer excitons—bound states with an electron and a hole residing in separate layers—exhibit long lifetimes and strong Stark shifts, which are promising for excitonic devices and dipolar quantum phenomena. Although most previous studies have focused on the 1s ground state, higher-lying states, such as the 2p state, have not been experimentally demonstra…
-- **[Dual flat-band surface states in thick rhombohedral graphene](https://www.nature.com/articles/s41567-026-03457-3)**  
+   层间激子——电子和空穴分别位于不同层中的束缚态——表现出长寿命和强 Stark 位移，这对于激子器件和偶极量子现象颇具前景。尽管此前大多数研究都聚焦于 1s 基态，但更高能级的态（如 2p 态）尚未得到实验证实。在这里，我们在双层 MoS2 中观察到了层间 2p 态，以及从 1s 延伸至 4s 的层间 Rydberg 系列。2p 态在零场下为光学暗态，但在外加电场下通过与层内 A 激子杂化而获得振子强度。由于具有有限角动量，2p 态表现出独特的选择定则和与理论一致的 g 因子。我们发现，层内 Rydberg 系列在超过 2s 态后逐渐消失，而层间系列直至 4s 仍保持光学明亮。这种扩展的可见性源于与层内 B 激子的杂化，该杂化将振子强度转移至更高能级的层间态并使该系列增亮。模拟进一步表明，层间导带混合驱动了类…
+- **[厚菱方石墨烯中的双平带表面态](https://www.nature.com/articles/s41567-026-03457-3)**  
    Nature Physics · 2026-12-08  
-   Rhombohedral multilayer graphene has recently become a rich platform for studying correlation-driven magnetism, topology and superconductivity. Although theory predicts that the electronic structure of thick rhombohedral graphene features flat-band surface states even in the infinite layer limit, no direct experimental evidence for these states has been rep…
+   菱方多层石墨烯近来已成为研究关联驱动的磁性、拓扑和超导电性的丰富平台。尽管理论预测厚菱方石墨烯的电子结构即使在无限层极限下也具有平带表面态，但尚未有关于这些态的直接实验证据报道。在此，我们使用层分辨电容测量直接观测到厚菱方石墨烯中的这些表面态。我们展示了电荷向外层的自发极化，这使得菱方石墨在广泛的载流子密度和外加电位移场范围内表现为双量子阱系统。局域磁测量进一步表明存在单表面谷铁磁性和双表面自旋铁磁性。此外，低温输运测量揭示了若干违反 Pauli 极限且局域于表面磁性量子相变处的超导态。我们还发现，即使在零位移场下，超导电性也可以在两个表面上共存。能量方面的考量表明，该状态下的超导电性可由两个独立的表面超导体描述，它们通过穿越菱方石墨绝缘体相的隧穿相互耦合。据预测，菱方石墨烯中的超导电性源自在两个表面上局域的…
 
 ## 科研通知
 
