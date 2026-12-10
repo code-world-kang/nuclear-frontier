@@ -1,48 +1,48 @@
-# 小康康的物理世界 · 2026-12-09 科研简报
+# 小康康的物理世界 · 2026-12-10 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 13/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 2/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[$^{229}$ThF$^+$ 的连续高通量离线制备](https://arxiv.org/abs/2612.13639)**  
-   arXiv nucl-ex · 2026-12-09  
-   我们展示了一种连续离线 $^{229}$ThF$^+$ 源；$^{229}$ThF$^+$ 是一种具有八极增强核 Schiff 矩的放射性分子离子，可用于搜寻标准模型之外的 $CP$ 破坏。我们从 100 kBq 的 $^{233}$U 源中提取钍反冲离子，并使用氟甲烷 (CH$_3$F) 将其转化为 $^{229}$ThF$^+$，在最佳流量下达到 500 s$^{-1}$ 的探测计数率，约为离开源的反冲离子的 5%。分子离子产额表现出接近俘获速率的连续氟化过程。所展示的通量将使超越当前限值的核 Schiff 矩搜寻成为可能。
-2. **[采用基于从头算的方法研究 20Ne 质子辐射俘获反应的天体物理 S 因子和反应率](https://arxiv.org/abs/2612.10636)**  
-   arXiv nucl-th · 2026-12-09  
-   采用基于从头算的簇道正交函数方法，对 21 Na 质子辐射俘获反应进行了理论研究。在本项研究的框架内，获得了从 E=0 到 1.2 MeV 的天体物理 S 因子以及最高至 0.5 GK 的反应率。本研究分析了 21Na 中各个束缚态、共振和电磁跃迁对 20 Ne(p, {\gamma})21 Na 反应的天体物理 S 因子和反应率数值的影响。结果显著改进了低温区域中这些反应率的普遍公认估计。
-3. **[基于超越平均场的微观自能研究 $^{16}$O 上的辐射中子俘获](https://arxiv.org/abs/2612.13512)**  
-   arXiv nucl-th · 2026-12-09  
-   将一种无调节参数、超越平均场的微观自能应用于直接中子俘获。在径向网格上针对六种 Skyrme 相互作用计算的一种粒子-振动耦合自能，给出了 $^{17}$O 的束缚态和 $d_{3/2}$ 共振以及 $^{16}$O$(n,\gamma)^{17}$O 截面。对于三种相互作用，30 keV Maxwell 平均截面为 30.4--34.3 $\mu$b，处于测得的非共振值 $32.4\pm3.2$ $\mu$b 范围内。$1d_{5/2}$ 轨道的过度束缚为 0.9--1.6 MeV，与一种 \textit{ab initio} 自能中的情况相同，这解释了其渐近归一化的过量。
-4. **[在 $(d,pX)$ 替代反应中形成的复合原子核是否像由中子形成的复合原子核那样衰变？](https://arxiv.org/abs/2612.12783)**  
-   arXiv nucl-th · 2026-12-09  
-   替代方法假设，在诸如 (d,pX) 的反应中形成的复合原子核像由中子形成的复合原子核那样衰变。在中子分离能附近，仅当替代反应以中子的权重形成复合能级，即与其 neutron widths 成正比时，这一假设才成立，因为衰变概率是对宽度强烈涨落的能级取平均。我通过将非弹性破裂理论给出的 (d,pX) 中中子的能量平均波函数，与中子被吸收处自由中子的波函数进行比较，从而确定这些权重。对于 15 和 18 MeV 下的 238U(d,pX)，比较显示出由离心势垒分隔的两种区间。在低轨道角动量下，破裂源作用于核表面及其以外；在中子被吸收处，破裂波是自由中子波乘以一个常数；其形成过程与中子所致的形成过程相差约 1%。在高轨道角动量下，自由中子只能通过隧穿到达原子核，而氘核将中子携带过势垒，因而两者不同。同一势垒使这些能…
-5. **[以多尺度喷注形态揭示喷注子结构](https://arxiv.org/abs/2612.11950)**  
-   arXiv nucl-ex · 2026-12-09  
-   我们提出了一个基于\textit{Starlet}小波变换和计算机视觉技术研究强子喷注子结构的通用框架。我们的算法动态确定喷注半径，这使其成为一种能够区分夸克起始喷注与胶子起始喷注的喷注子结构可观测量，并提供了一种可分辨QCD喷注内部小尺度和大尺度结构的多尺度事例表示。我们认为，这种QCD喷注的多尺度表示能够支持多种类型的喷注子结构研究。为说明这一点，我们基于一组新的喷注子结构可观测量构建了高效的喷注标记器；这些可观测量借助小波分析构造，我们称之为“喷注形态”。通过同时考察夸克与胶子、轻味与重味以及粲与底喷注的判别，并识别由重质量高增能粒子强子衰变产生的双叉和三叉结构，我们展示了这种方法的效率。
-6. **[由显式磁子态布居得到的角关联：E1 1 -> 0序列（教学札记）](https://arxiv.org/abs/2612.13656)**  
-   arXiv nucl-ex · 2026-12-09  
-   这篇简短札记讨论了简单序列$J=1\rightarrow J_f=0$的$\gamma$射线角关联，全文将讨论限制在电偶极（$E1$）辐射。考虑了制备共振$J=1$态的三种机制：非极化母核的$\beta$衰变、自旋为零的入射粒子通过$\ell=1$分波被自旋为零的靶核俘获，以及由非极化或线性极化光子束引发的核共振荧光。$\beta$衰变、粒子俘获和非极化光子情形可以通过对各个磁子态关联进行非相干求和来理解。线性极化情形需要使用振幅而非概率，因为$m=+1$和$m=-1$共振子态被相干布居。从光子螺旋度态出发，文中明确表明，水平极化束沿水平极化轴制备了一个$E1$跃迁矢量，并推导了相应的角关联。讨论强调了非相干混合与相干叠加之间的物理差异，同时避免采用一般角关联形式体系。
-7. **[具有自旋凝聚态的孪生星](https://arxiv.org/abs/2612.09944)**  
-   arXiv nucl-th · 2026-12-09  
-   本文考虑带有矢量项和张量项的双味 Nambu--Jona-Lasinio 模型，以研究混合星并确定孪生星在何种条件下出现。手征凝聚态消解后形成自旋凝聚态。自旋凝聚态使状态方程变硬，从而为形成具有自旋极化夸克核心的独立稳定混合星分支创造必要条件。通过适当选择矢量道的强度，可产生约为两倍太阳质量量级的最大质量构型。矢量耦合和张量耦合的强度决定孪生星的质量：较小的矢量耦合或较大的张量耦合都会产生质量较小的孪生星。
-8. **[演化胶子玻璃中重夸克-反夸克对的单态-八重态跃迁](https://arxiv.org/abs/2612.13167)**  
-   arXiv nucl-th · 2026-12-09  
-   我们采用开放量子系统方法，研究浸没于高能核碰撞早期阶段的重夸克-反夸克对的密度矩阵随时间的演化。该早期阶段用演化的 SU(3) 胶子玻璃描述，其中非平衡胶子场占主导。我们推导了静态夸克-反夸克对在色空间中的密度矩阵元演化方程，并将研究限制在非相对论极限。我们发现，密度算符的演化由该对的色电偶极矩与胶子整体中色电场涨落的耦合驱动。特别是，与演化胶子玻璃的相互作用会诱导重夸克对的色单态扇区与色八重态扇区之间发生跃迁，从而引起色解离（$S\to O$）与色中和（$O\to S$）之间的动力学相互作用。本工作为胶子玻璃中重夸克的单态-八重态跃迁动力学提供了见解，这可能有助于更好地理解物质后续各阶段的研究结果。
+1. **[The Road towards a Microscopic Description of the Emergence and of the Evolution of a Compound Nucleus](https://arxiv.org/abs/2612.15226)**  
+   arXiv nucl-th · 2026-12-10  
+   The concept of a compound nucleus (CN) was introduced by Niels Bohr in 1936, inspired by the experimental results reported by Fermi and his collaborators in 1934. A quantum-microscopic framework for describing this remarkable quantum object has never been formulated and developed to the point of yielding verifiable predictions, particularly for heavy nuclei…
+2. **[Testing Lepton Wave Function Factorization in $^{71}\text{Ge}$ Electron Capture](https://arxiv.org/abs/2608.00120)**  
+   arXiv nucl-th · 2026-12-10  
+   Electron-capture ratios provide precision tests of atomic wave functions and of possible non-factorization effects in nuclear electron capture. By exploiting exact leptonic wave functions, we present a general framework for predicting the electron capture rates of $^{71}\mathrm{Ge}$. Adopting a non-factorized treatment of the transition matrix element, we i…
+3. **[Ultra-Peripheral Collisions as a Nuclear-Structure Interferometer with Interpretable Multitask Deep Learning](https://arxiv.org/abs/2606.23353)**  
+   arXiv nucl-th · 2026-12-10  
+   Precise knowledge of nuclear structure is essential across fundamental physics, yet probing these structures is notoriously difficult. To address this challenge, ultra-peripheral collisions (UPCs) offer a way to image nuclei at the femtometer scale. UPCs offer a pristine electromagnetic pathway: coherent vector-meson photoproduction generates patterns of di…
+4. **[质子发射中的相对论动力学效应：用于 1+1 维 Dirac 方程的 Wentzel-Kramers-Brillouin 方法](https://doi.org/10.1088/1674-1137/aeccab)**  
+   Chinese Physics C · 2026-12-10  
+   从 $1+1$ 维（一个空间维和一个时间维）Dirac 方程出发，我们采用 Wentzel-Kramers-Brillouin（WKB）近似推导相应的相对论穿透概率。推导表明，半经典动量由与 Schr\"odinger 方程等效的势 $ U_{\text{eff}}(r) = S(r) + \frac{E}{m}V(r) + \frac{S^{2}(r)-V^{2}(r)}{2m}$ 决定，而不是由标量势与矢量势的简单和 $S(r)+V(r)$ 决定；后者已被广泛用于相对论量子隧穿研究。随后，我们通过比较使用 $U_{\text{eff}}(r)$ 得到的结果与使用 $S(r)+V(r)$ 得到的结果，定量研究质子发射中的相对论动力学效应。引入 $U_{\text{eff}}(r)$ 会系统性地降低穿透概率和…
+5. **[The Direct Detection of Radiative Photons in Electron Scattering](https://arxiv.org/abs/2612.14072)**  
+   arXiv nucl-ex · 2026-12-10  
+   Radiative photon emission is an intrinsic feature of electron scattering and must be understood for precision studies of nuclear and hadronic structure. Yet, accuracy of the related radiative corrections has never been validated directly in experiment. We report the first direct measurement of radiative photons in Moller scattering at beam energies of 1.1 a…
+6. **[核形状演化中四极-十六极相关性的半经典描述](https://arxiv.org/abs/2609.36625)**  
+   arXiv nucl-th · 2026-12-10  
+   背景：采用现实有效相互作用或平均场势对核形状进行的理论研究表明，随粒子数变化的十六极形状演化具有显著的系统性：在每个单粒子壳层内，从一个球形幻数到下一个球形幻数，前半部分出现菱形类型 (beta_4>0)，随后在后半部分转变为长椭圆形类型 (beta_4<0)。目的：核形变本质上由单粒子壳结构支配。在半经典周期轨道理论 (POT) 中，能级密度表示为经典周期轨道贡献之和，而总体壳结构的起源可以通过一条或少数几条最短轨道的贡献来理解。我采用 POT，考察十六极自由度如何通过轨道的分岔影响其对形变壳结构的贡献，以解释上述形状演化的机制。方法：采用壳修正方法系统研究基态形变，并计及轴对称四极和十六极形状自由度。为简化起见，我采用两种最简单的平均场势来获得壳修正：振子势和空腔（无限深势阱）势。在确认这些最简单平均场模…
+7. **[Detecting Rabi ordinary-mirror ($n$--$n'$) neutron oscillations under oscillatory magnetic fields](https://arxiv.org/abs/2612.13921)**  
+   arXiv nucl-ex · 2026-12-10  
+   Mirror-matter theories extend the Standard Model with a hidden sector of particles and have been proposed to address open problems such as the nature of dark matter and the matter--antimatter asymmetry. In one phenomenological model, proposed also to explain the neutron-lifetime anomaly, ordinary and mirror neutrons mix with a mass-eigenstate splitting of a…
+8. **[Heavy-flavor hadrons in fluctuating radial flow](https://arxiv.org/abs/2612.14357)**  
+   arXiv nucl-th · 2026-12-10  
+   Event-by-event fluctuations of radial flow tilt the transverse-momentum spectra of hadrons. ATLAS and ALICE have measured this response, $v_0(p_T)$, for light hadrons. Heavy quarks are produced before the medium forms and only partially equilibrate with it, so the response of charm hadrons would probe how strongly heavy quarks couple to the medium. A previo…
 
 ## 物理新闻
 
-- **[菱方石墨烯的表面现象](https://www.nature.com/articles/s41567-026-03545-4)**  
-   Nature Physics · 2026-12-08  
-   厚层菱方石墨烯顶部和底部表面的电子态现已得到实验探测。这些态承载磁性和超导性，并且有证据表明两个表面可以同时变为超导态。
-- **[运气的复合效应](https://www.nature.com/articles/s41567-026-03555-2)**  
-   Nature Physics · 2026-12-08  
-   在论述过程中，Sapolsky 指出，接受生物决定论也意味着承认，人们一生中的个人命运并不能可靠地反映其努力，而是反映完全超出其控制的环境因素。正如一位哲学家对这一论点的表述，生活随机地将运气分配给人们，而大多数人得到的好运与厄运大致相当。设想一场赛跑，其中一名跑者起跑时落后其他所有人几步。在短跑中，这会不公平，但在马拉松中，相对较小的初始优势并不重要，因为其他偶然的有利际遇很可能产生更大影响。这一论点认为，人的一生就像这样一场马拉松。这种想法令人宽慰，但正如 Sapolsky 所指出的，它也相当荒谬，因为在现实世界中，起步落后往往会使个人遭遇不断叠加的问题。用赛跑作比喻，这名从后面起跑的跑者在四分之一英里处被一条狗咬了脚踝，到第五英里时发现补水站空了，到第十英里时又出现胃痉挛。最初的不幸会使后续的不幸更有可…
-- **[双层 MoS 2 中由杂化增亮的层间 2p 激子态](https://www.nature.com/articles/s41567-026-03536-5)**  
-   Nature Physics · 2026-12-08  
-   层间激子——电子和空穴分别位于不同层中的束缚态——表现出长寿命和强 Stark 位移，这对于激子器件和偶极量子现象颇具前景。尽管此前大多数研究都聚焦于 1s 基态，但更高能级的态（如 2p 态）尚未得到实验证实。在这里，我们在双层 MoS2 中观察到了层间 2p 态，以及从 1s 延伸至 4s 的层间 Rydberg 系列。2p 态在零场下为光学暗态，但在外加电场下通过与层内 A 激子杂化而获得振子强度。由于具有有限角动量，2p 态表现出独特的选择定则和与理论一致的 g 因子。我们发现，层内 Rydberg 系列在超过 2s 态后逐渐消失，而层间系列直至 4s 仍保持光学明亮。这种扩展的可见性源于与层内 B 激子的杂化，该杂化将振子强度转移至更高能级的层间态并使该系列增亮。模拟进一步表明，层间导带混合驱动了类…
-- **[厚菱方石墨烯中的双平带表面态](https://www.nature.com/articles/s41567-026-03457-3)**  
-   Nature Physics · 2026-12-08  
-   菱方多层石墨烯近来已成为研究关联驱动的磁性、拓扑和超导电性的丰富平台。尽管理论预测厚菱方石墨烯的电子结构即使在无限层极限下也具有平带表面态，但尚未有关于这些态的直接实验证据报道。在此，我们使用层分辨电容测量直接观测到厚菱方石墨烯中的这些表面态。我们展示了电荷向外层的自发极化，这使得菱方石墨在广泛的载流子密度和外加电位移场范围内表现为双量子阱系统。局域磁测量进一步表明存在单表面谷铁磁性和双表面自旋铁磁性。此外，低温输运测量揭示了若干违反 Pauli 极限且局域于表面磁性量子相变处的超导态。我们还发现，即使在零位移场下，超导电性也可以在两个表面上共存。能量方面的考量表明，该状态下的超导电性可由两个独立的表面超导体描述，它们通过穿越菱方石墨绝缘体相的隧穿相互耦合。据预测，菱方石墨烯中的超导电性源自在两个表面上局域的…
+- **[Observation of quantum entanglement between free electrons and photons](https://www.nature.com/articles/s41567-026-03508-9)**  
+   Nature Physics · 2026-12-09  
+   Quantum entanglement is a defining element of quantum mechanics that underpins emerging technologies in information processing, communication and sensing. Entanglement has been observed in various physical systems, including atoms, ions, photons, collective excitations and hybrid combinations of particles. However, entanglement between photons and free elec…
+- **[Experimental demonstration of electron–photon entanglement](https://www.nature.com/articles/s41567-026-03506-x)**  
+   Nature Physics · 2026-12-09  
+   Entanglement describes correlations between particles that defy classical physics, and is a key resource for emerging quantum technologies. Although entanglement is routinely generated in photonic systems, this phenomenon has not yet been observed in free-electron optics. Here we demonstrate entanglement in electron–photon pairs in a transmission electron m…
+- **[Snapshot: Roman’s Space Safari](http://link.aps.org/doi/10.1103/Physics.19.170)**  
+   APS Physics · 2026-12-09  
+   NASA’s Roman Space Telescope has released a first trove of images, featuring both wide views and closeups of stars and galaxies. [Physics 19, 170] Published Wed Dec 09, 2026
+- **[Coffee Droplets Form Rings, Dunes, and Disks](http://link.aps.org/doi/10.1103/Physics.19.s163)**  
+   APS Physics · 2026-12-09  
+   Author(s): David Ehrenstein Air blowing across an evaporating colloid droplet alters evaporation rates and internal fluid flows, which changes the resulting residue pattern. [Physics 19, s163] Published Wed Dec 09, 2026
 
 ## 科研通知
 
@@ -58,11 +58,11 @@
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[NK 周会](https://indico.ihep.ac.cn/event/31724/)**  
-   高能所 Indico · 2026-12-08  
-   2026-12-08 — 2026-12-08
-- **[省科技厅关于推荐申报国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目的通知](https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261208_6142555.shtml)**  
-   湖北省科技厅 · 2026-12-08  
-   --湖北省科学技术厅 6142555 省科技厅关于推荐申报国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目的通知 20 湖北省科学技术厅 2026-12-08 3824 通知公告 湖北政府网 | 科技部网 | 邮箱 | 计划管理 | 奖励评审 | 登录 | 注册 湖北省科学技术厅 搜 索 首页 政府信息公开 互动交流 办事服务 科技动态 科技一网通 当前位置： 首页 > 科技动态 > 通知公告 省科技厅关于推荐申报国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目的通知 2026-12-08 10:30 | 湖北省科学技术厅 各有关单位： 按照《工业和信息化部关于发布国家重点研发计划 “高端科研仪器研制”等9个重点专项2026年度项目申报指南的通知》要求，我厅拟组织开展相关领…
+- **[北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zcwj/202612/t20261210_4982109.html)**  
+   北京市科委 · 2026-12-10  
+   京科资发〔2026〕187号 各有关单位： 根据草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求： 一、申报要求 请有关单位严格按照草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。 网上填报申报书的受理时间为：2026年12月11日9:00至12月30日10:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统…
+- **[北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zwgksbrl/202612/t20261210_4982146.html)**  
+   北京市科委 · 2026-12-10  
+   京科资发〔2026〕187号 各有关单位： 根据草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求： 一、申报要求 请有关单位严格按照草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。 网上填报申报书的受理时间为：2026年12月11日9:00至12月30日10:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统…
 
 [访问完整网站](https://code-world-kang.github.io/nuclear-frontier/)
