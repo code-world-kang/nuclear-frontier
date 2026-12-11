@@ -1,54 +1,54 @@
 # 小康康的物理世界 · 2026-12-11 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 1/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 12/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[First Observation of $^{123}$Te L1-Shell and K-Shell Electron Capture](https://arxiv.org/abs/2612.07411)**  
+1. **[首次观测到 $^{123}$Te L1 壳层和 K 壳层电子俘获](https://arxiv.org/abs/2612.07411)**  
    arXiv nucl-ex · 2026-12-11  
-   The electron capture decay of $^{123}$Te to $^{123}$Sb is a second forbidden unique transition with a low Q-value of 51.912(67) keV. In this paper, we present the first observation of $^{123}$Te L1- and K-shell electron capture with the Cryogenic Underground Observatory for Rare Events (CUORE). CUORE uses natural TeO$_{2}$ crystals allowing for the investig…
-2. **[Detector-Aware Feature-Set-Embedding Attention Networks for Particle Identification in ALICE Run 3 Pb-Pb Collisions](https://arxiv.org/abs/2612.16384)**  
+   $^{123}$Te 到 $^{123}$Sb 的电子俘获衰变是 Q 值较低、为 51.912(67) keV 的二级禁戒唯一跃迁。本文介绍了利用稀有事件低温地下观测站（CUORE）首次观测到的 $^{123}$Te L1 壳层和 K 壳层电子俘获。CUORE 使用天然 TeO$_{2}$ 晶体，凭借 $^{123}$Te 的天然丰度，可以研究这种罕见的电子俘获。我们测得位于 4.70 $\pm$ 0.01 keV 和 30.6 $\pm$ 0.1 keV 的峰，其相应的分支半衰期分别为 $\mathrm{3.51 \pm 0.22(stat.)^{+0.32}_{-0.00}(sys.)\times10^{18}}$ 年和 $\mathrm{5.14\pm 0.33(stat.)^{+1.33}_{- 0.…
+2. **[用于 ALICE Run 3 Pb-Pb 碰撞中粒子鉴别的探测器感知特征集嵌入注意力网络](https://arxiv.org/abs/2612.16384)**  
    arXiv nucl-ex · 2026-12-11  
-   Accurate particle identification (PID) is fundamental to the ALICE physics programme, which studies the quark-gluon plasma produced in ultrarelativistic heavy-ion collisions. A simplified Bayesian baseline, which combines TPC and TOF $n_\sigma$ likelihoods with fixed priors, degrades sharply on tracks with incomplete detector information, a common situation…
-3. **[Shape evolution of the lowest collective states in the $^{94-104}$Zr even-even isotopic chain](https://arxiv.org/abs/2612.16570)**  
+   准确的粒子鉴别（PID）是 ALICE 物理研究计划的基础，该计划研究超相对论重离子碰撞中产生的夸克-胶子等离子体。一个将 TPC 和 TOF $n_\sigma$ 似然与固定先验相结合的简化贝叶斯基线，在探测器信息不完整的径迹上性能急剧下降，而这是 Run 3 中的常见情况。我们提出了一种将特征集嵌入与分组多头自注意力相结合的探测器感知神经网络：每个 PID 子探测器都是一个标记，缺失时会被掩蔽，并根据可用的探测器配置学习决策边界。该模型在 $\sqrt{s_{\mathrm{NN}}}$ = 5.36 TeV 的蒙特卡罗 Run 3 Pb-Pb 数据上进行训练，以分类 π 介子、K 介子、质子和电子；在经过质量筛选的径迹上，其准确率达到 95.2%，宏平均 ROC 曲线下面积（AUC）达到 0.986，各…
+3. **[$^{94-104}$Zr 偶偶同位素链中最低集体态的形状演化](https://arxiv.org/abs/2612.16570)**  
    arXiv nucl-th · 2026-12-11  
-   The $^{94-104}$Zr even-even isotopes are investigated using the Bohr-Mottelson Hamiltonian with octic potential and axially-symmetric deformation in relation to the change in shape of their lowest states, as well as for the presence of the shape coexistence and mixing. A ground-state phase transition, from an approximately spherical shape to an axially-symm…
-4. **[Neutron elastic scattering cross section data of $$^{\text {nat}}$$C with CoGNAC at LANSCE](https://doi.org/10.1140/epja/s10050-026-01985-3)**  
+   采用具有八次势和轴对称形变的 Bohr-Mottelson 哈密顿量，研究了 $^{94-104}$Zr 偶偶同位素最低态的形状变化以及形状共存和混合的存在情况。观测到从近似球形到轴对称形状的基态相变，其临界点位于 $^{100}$Zr，该核素的基态呈现两种形状的混合。另一方面，最低激发态的形状变化发生得更早，从 $^{96}$Zr 就已开始，因此该同位素链中的整体形状跃迁并非如此突变。后一种行为很好地解释了 $B(E2;2_1^+\rightarrow0_1^+)$ 跃迁沿同位素链的演化。该量在 $^{96}$Zr 处具有最小值；与仍保持近似球形的 $0_1^+$ 态相比，此处的 $2_1^+$ 态已呈轴对称形变。从这一点开始，一旦势能的形变极小值降至球形极小值以下，$B(E2;2_1^+\rightarr…
+4. **[利用 LANSCE 的 CoGNAC 测得的 $$^{\text {nat}}$$C 中子弹性散射截面数据](https://doi.org/10.1140/epja/s10050-026-01985-3)**  
    The European Physical Journal A · 2026-12-11  
-   Given the prevalence of carbon in everyday objects and uses in industry and scientific systems, knowledge of neutron interactions with carbon are valuable for neutron transport calculations and other nuclear physics studies and applications. While the elastic scattering cross sections of $$^{\text {nat}}$$ C are a Neutron Data Standard for incident neutron…
-5. **[Model-Independent Nuclear Level Densities and Constraints on the Spin Distribution from a Fluctuation Analysis of High-Resolution $(d,p\gamma)$ Spectra](https://arxiv.org/abs/2612.15794)**  
+   鉴于碳广泛存在于日常物品中，并广泛用于工业和科学系统，关于中子与碳相互作用的知识对于中子输运计算以及其他核物理研究和应用具有重要价值。尽管在入射中子能量 $$E_{n}^{inc}$$ = 10 eV–1.8 MeV 范围内，$$^{\text {nat}}$$ C 的弹性散射截面是中子数据标准，但在更高入射中子能量下，EXFOR 数据库中缺少实测的 $$^{\text {nat}}$$ C(n,n) 截面数据。本文工作介绍了利用 LANSCE 设施的 CoGNAC 装置测得的 $$^{\text {nat}}$$ C(n,n) 角度求和截面、微分截面和角分布。这些截面测量利用 $$^{252}$$ Cf 瞬发裂变中子谱作为参考测量，以确定在非中子数据标准区域 $$E_{n}^{inc}$$ = 1.8–7…
+5. **[通过高分辨率$(d,p\gamma)$谱的涨落分析获得的模型无关核能级密度及对自旋分布的约束](https://arxiv.org/abs/2612.15794)**  
    arXiv nucl-th · 2026-12-11  
-   We report a model-independent determination of nuclear level densities in the even-even tin isotopes $^{116,118,120}$Sn using a fluctuation analysis of high-resolution spectra from the $\mathrm{^{115,117,119}Sn(d,p\gamma)}$ reactions gated on $\gamma$ decays to the ground state. The method offers direct access to the density of $1^{-}$ states without assump…
-6. **[B$_{4/2}$异常与$^{94}$Zr中的形状共存有关](https://arxiv.org/abs/2610.29799)**  
+   我们利用以衰变至基态的$\gamma$衰变为门的$\mathrm{^{115,117,119}Sn(d,p\gamma)}$反应高分辨率谱的涨落分析，报告了对偶偶锡同位素$^{116,118,120}$Sn中核能级密度的模型无关测定。该方法无需对自旋分布函数作出假设，即可直接获得$1^{-}$态的密度。结果为绝对$1^-$能级密度、其能量依赖性以及微观模型所预测的自旋-宇称分解提供了实验约束。此外，所导出的这些锡同位素的能级密度与奥斯陆方法得到的相应数据高度一致，从而为其分析中所作的假设提供了独立支持。这些发现确立了$(d,p\gamma)$涨落方法作为检验微观核能级密度模型以及开展面向奇异核的实验研究的一种有前景的工具。
+6. **[与$^{94}$Zr中三重形状共存相关的B$_{4/2}$反常](https://arxiv.org/abs/2610.29799)**  
    arXiv nucl-th · 2026-12-11  
-   Bohr-Mottelson哈密顿量在六阶非谐振子势下的解，分别针对轴对称和$\gamma$-不稳定的形变情况，被应用于研究$^{94}$Zr原子核的最低能态。在当前方法中，实验观测到的$B_{4/2}$异常现象被解释为近似球形形状（$2_{1}^{+}$）与轴对称形变形状（$4_{1}^{+}$）之间的共存。另一方面，$0_{2}^{+}$和$2_{2}^{+}$能态的能量及其相关的电磁跃迁更符合动力学三轴形变构型（$\gamma$-不稳定的）的情况。$^{94}$Zr原子核最低能态的整体图景对应于一种三重形状共存情景。
-7. **[Chiral Magnetic effect as the anomaly in the transverse axial vector Ward Identity](https://arxiv.org/abs/2604.24410)**  
+   将具有六阶非谐振子势的Bohr-Mottelson哈密顿量的解应用于轴对称形变和$\gamma$-不稳定形变，以研究$^{94}$Zr原子核的最低态。在本方法中，实验观测到的$B_{4/2}$反常可由近似球形形状（$2_{1}^{+}$）与轴对称形变形状（$4_{1}^{+}$）之间的共存来解释。另一方面，$0_{2}^{+}$态和$2_{2}^{+}$态的能量及其相关的电磁跃迁与动力学三轴形变构型（$\gamma$-不稳定）符合得更好。$^{94}$Zr中最低态的这一整体图景对应于三重形状共存情景。
+7. **[作为横向轴矢量 Ward 恒等式反常的手征磁效应](https://arxiv.org/abs/2604.24410)**  
    arXiv nucl-ex · 2026-12-11  
-   Through analyzing the quark propagator under the magnetic field, we establish that the axial anomaly originates from an additional Dirac structure in quark propagator induced by the magnetic field. This Dirac structure also allows one to connect the axial anomaly with the topological properties of the system by checking the axial vector Ward identity. For t…
-8. **[Sampling correlated nucleons in $^{16}$O with flow matching generative model](https://arxiv.org/abs/2612.16201)**  
+   通过分析磁场下的夸克传播子，我们确定轴反常源于磁场在夸克传播子中诱导出的一种额外 Dirac 结构。通过检验轴矢量 Ward 恒等式，这一 Dirac 结构还使人们能够将轴反常与系统的拓扑性质联系起来。对于树级传播子，我们重现了 Dirac Hamiltonian 方法和动理学理论中的反常轴流结果。特别是，我们确认手征磁效应（CME）来自负责产生轴反常的同一项，具体而言，即作为横向轴矢量 Ward 恒等式的反常。该恒等式保证 CME 电导率 $C_{\rm CME}$ 是常数，即 $C_{\rm CME}=\frac{1}{2\pi^2}$，并且不受温度、化学势、磁场以及相互作用的影响。最后，我们通过应用由泛函 QCD 方法计算得到的磁场下完整夸克传播子，对此进行了数值验证。
+8. **[使用流匹配生成模型对 $^{16}$O 中的关联核子进行采样](https://arxiv.org/abs/2612.16201)**  
    arXiv nucl-th · 2026-12-11  
-   Correlated nucleon configurations are needed to describe the fluctuating geometry of nuclear collisions. Generative models have demonstrated potential in accelerating Monte Carlo sampling for physical simulations, yet their capability to handle strongly correlated point cloud data, such as atomic nuclei structures, remains unclear, which directly affects th…
+   描述核碰撞的涨落几何需要关联核子构型。生成模型已经展现出加速物理模拟中 Monte Carlo 采样的潜力，然而其处理原子核结构等强关联点云数据的能力仍不明确，这直接影响其在核物理模拟中的可靠性。本文以氧-16原子核为例，系统评估了包括归一化流、扩散模型和流匹配（FM）在内的生成模型在学习核结构方面的性能。为了构建合适的训练数据，我们开发了一种 Monte Carlo 采样器，用于提取并再现基于 VMC 的从头算构型中的二体和三体关联结构。通过分析单核子分布、双核子相对距离密度和三核子中点密度，我们发现传统模型难以精确再现核子之间的短程关联。相比之下，基于 Transformer 的流匹配模型能够有效捕捉核子关联的潜在模式。研究表明，神经网络架构的选择至关重要：Transformer 中的注意力机制为二体和三…
 
 ## 物理新闻
 
 - **[强流重离子加速器装置通过国家验收 正式开放运行](https://www.imp.cas.cn/hiaf/gcjz/202612/t20261211_8323957.html)**  
    强流重离子加速器 HIAF 动态 · 2026-12-11  
    12 月 9 日 ， 国家重大科技基础设施 —— 强流重离子加速器装置 （HIAF） 通过国家验收 ， 正式投入运行 。 作为世界上脉冲流强最高的大型全离子加速器 ，HIAF 将为我国在核科学前沿 、 重离子束应用等领域取得重大原创突破提供关键研究利 器 。 国家验收委员会认为 ， 项目法人单位中国科学院近代物理研究所全面 、 高质量完成了国家发展改革委批复的建设内容和任务 ， 国家要求的验收指标全部达到 ， 并优于设计指标 。 建设队伍坚持自主创新 ， 实现了强流重离子加速器和实验终端方法与技术的全链条自主可控 ， 装置整体性能达到国际同类装置领先水平 ， 实现了我国强流重离子加速器装置的跨越发展 ， 为满足国家重大战略需求 、 解决重大前沿科学问题和核心关键技术 、 促进相关产业发展等提供有力的科技支撑…
-- **[Quantum materials in a different light](https://www.nature.com/articles/s41567-026-03569-w)**  
+- **[不同视角下的量子材料](https://www.nature.com/articles/s41567-026-03569-w)**  
    Nature Physics · 2026-12-10  
-   This month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties.
-- **[Early-career researchers have a place in peer review](https://www.nature.com/articles/s41567-026-03568-x)**  
+   本月，我们发表了一篇综述，重点介绍通过真空涨落控制量子材料方面的最新进展，并概述了一套有助于设计定制腔体以调控材料性质的工具。
+- **[职业生涯早期研究人员在同行评审中占有一席之地](https://www.nature.com/articles/s41567-026-03568-x)**  
    Nature Physics · 2026-12-10  
-   As 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review.
-- **[Electrolyte Flow Gives Particles a Lift](http://link.aps.org/doi/10.1103/Physics.19.s154)**  
+   随着 2026 年接近尾声，我们重点介绍 Nature Portfolio 为认可职业生涯早期研究人员在同行评审中的贡献而开展的一项倡议。
+- **[电解质流动为粒子提供升力](http://link.aps.org/doi/10.1103/Physics.19.s154)**  
    APS Physics · 2026-12-10  
-   Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it glides along a wall. [Physics 19, s154] Published Thu Dec 10, 2026
+   作者：Rachel Berkowitz 实验证实，当带电粒子沿壁面滑行时，存在作用于该粒子的长程向外力。[Physics 19, s154] 发布于2026年12月10日星期四
 
 ## 科研通知
 
-- **[CEPC Physics Performance Group Meeting](https://indico.ihep.ac.cn/event/31752/)**  
+- **[CEPC物理性能组会议](https://indico.ihep.ac.cn/event/31752/)**  
    高能所 Indico · 2026-12-10  
-   2026-12-14 — 2026-12-14 Zoom link: https://cern.zoom.us/j/67746978760 meeting id: 677 4697 8760 密码: 六七五一八三 （ 675183 ）
+   Zoom link: https://cern.zoom.us/j/67746978760 meeting id: 677 4697 8760 密码: 六七五一八三 （ 675183 ）
 - **[关于发布原子级制造基础研究重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100397.html)**  
    国家自然科学基金委项目指南 · 2030-12-31  
    国科金发计〔2026〕12号 国家自然科学基金委员会现发布原子级制造基础研究重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请。 国家自然科学基金委员会 2026年1月26日 原子级制造基础研究重大研究计划 2026年度项目指南 原子级制造是指在原子尺度控制材料的结构与成分，其核心是通过原子的精确操控来获得特定功能，突破传统制造技术的精度极限，实现物质的原子级转化与高效利用。原子级制造的科学基础是在原子尺度下优化物质转化与能量利用，实现物质结构和材料性能的按需订制，为实现颠覆性技术、升级战略性产业和提升国家安全竞争力奠定科学与技术基础。 一、科学目标 本重大研究计划围绕批量原子操控这一核心目标，聚焦原子尺度下物质与能量的相互作用原理，实现材料成分和结构的原子级构筑和测量表征，…
