@@ -1,68 +1,68 @@
-# 小康康的物理世界 · 2026-12-10 科研简报
+# 小康康的物理世界 · 2026-12-11 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 2/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 1/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[The Road towards a Microscopic Description of the Emergence and of the Evolution of a Compound Nucleus](https://arxiv.org/abs/2612.15226)**  
-   arXiv nucl-th · 2026-12-10  
-   The concept of a compound nucleus (CN) was introduced by Niels Bohr in 1936, inspired by the experimental results reported by Fermi and his collaborators in 1934. A quantum-microscopic framework for describing this remarkable quantum object has never been formulated and developed to the point of yielding verifiable predictions, particularly for heavy nuclei…
-2. **[Testing Lepton Wave Function Factorization in $^{71}\text{Ge}$ Electron Capture](https://arxiv.org/abs/2608.00120)**  
-   arXiv nucl-th · 2026-12-10  
-   Electron-capture ratios provide precision tests of atomic wave functions and of possible non-factorization effects in nuclear electron capture. By exploiting exact leptonic wave functions, we present a general framework for predicting the electron capture rates of $^{71}\mathrm{Ge}$. Adopting a non-factorized treatment of the transition matrix element, we i…
-3. **[Ultra-Peripheral Collisions as a Nuclear-Structure Interferometer with Interpretable Multitask Deep Learning](https://arxiv.org/abs/2606.23353)**  
-   arXiv nucl-th · 2026-12-10  
-   Precise knowledge of nuclear structure is essential across fundamental physics, yet probing these structures is notoriously difficult. To address this challenge, ultra-peripheral collisions (UPCs) offer a way to image nuclei at the femtometer scale. UPCs offer a pristine electromagnetic pathway: coherent vector-meson photoproduction generates patterns of di…
-4. **[质子发射中的相对论动力学效应：用于 1+1 维 Dirac 方程的 Wentzel-Kramers-Brillouin 方法](https://doi.org/10.1088/1674-1137/aeccab)**  
-   Chinese Physics C · 2026-12-10  
-   从 $1+1$ 维（一个空间维和一个时间维）Dirac 方程出发，我们采用 Wentzel-Kramers-Brillouin（WKB）近似推导相应的相对论穿透概率。推导表明，半经典动量由与 Schr\"odinger 方程等效的势 $ U_{\text{eff}}(r) = S(r) + \frac{E}{m}V(r) + \frac{S^{2}(r)-V^{2}(r)}{2m}$ 决定，而不是由标量势与矢量势的简单和 $S(r)+V(r)$ 决定；后者已被广泛用于相对论量子隧穿研究。随后，我们通过比较使用 $U_{\text{eff}}(r)$ 得到的结果与使用 $S(r)+V(r)$ 得到的结果，定量研究质子发射中的相对论动力学效应。引入 $U_{\text{eff}}(r)$ 会系统性地降低穿透概率和…
-5. **[The Direct Detection of Radiative Photons in Electron Scattering](https://arxiv.org/abs/2612.14072)**  
-   arXiv nucl-ex · 2026-12-10  
-   Radiative photon emission is an intrinsic feature of electron scattering and must be understood for precision studies of nuclear and hadronic structure. Yet, accuracy of the related radiative corrections has never been validated directly in experiment. We report the first direct measurement of radiative photons in Moller scattering at beam energies of 1.1 a…
-6. **[核形状演化中四极-十六极相关性的半经典描述](https://arxiv.org/abs/2609.36625)**  
-   arXiv nucl-th · 2026-12-10  
-   背景：采用现实有效相互作用或平均场势对核形状进行的理论研究表明，随粒子数变化的十六极形状演化具有显著的系统性：在每个单粒子壳层内，从一个球形幻数到下一个球形幻数，前半部分出现菱形类型 (beta_4>0)，随后在后半部分转变为长椭圆形类型 (beta_4<0)。目的：核形变本质上由单粒子壳结构支配。在半经典周期轨道理论 (POT) 中，能级密度表示为经典周期轨道贡献之和，而总体壳结构的起源可以通过一条或少数几条最短轨道的贡献来理解。我采用 POT，考察十六极自由度如何通过轨道的分岔影响其对形变壳结构的贡献，以解释上述形状演化的机制。方法：采用壳修正方法系统研究基态形变，并计及轴对称四极和十六极形状自由度。为简化起见，我采用两种最简单的平均场势来获得壳修正：振子势和空腔（无限深势阱）势。在确认这些最简单平均场模…
-7. **[Detecting Rabi ordinary-mirror ($n$--$n'$) neutron oscillations under oscillatory magnetic fields](https://arxiv.org/abs/2612.13921)**  
-   arXiv nucl-ex · 2026-12-10  
-   Mirror-matter theories extend the Standard Model with a hidden sector of particles and have been proposed to address open problems such as the nature of dark matter and the matter--antimatter asymmetry. In one phenomenological model, proposed also to explain the neutron-lifetime anomaly, ordinary and mirror neutrons mix with a mass-eigenstate splitting of a…
-8. **[Heavy-flavor hadrons in fluctuating radial flow](https://arxiv.org/abs/2612.14357)**  
-   arXiv nucl-th · 2026-12-10  
-   Event-by-event fluctuations of radial flow tilt the transverse-momentum spectra of hadrons. ATLAS and ALICE have measured this response, $v_0(p_T)$, for light hadrons. Heavy quarks are produced before the medium forms and only partially equilibrate with it, so the response of charm hadrons would probe how strongly heavy quarks couple to the medium. A previo…
+1. **[First Observation of $^{123}$Te L1-Shell and K-Shell Electron Capture](https://arxiv.org/abs/2612.07411)**  
+   arXiv nucl-ex · 2026-12-11  
+   The electron capture decay of $^{123}$Te to $^{123}$Sb is a second forbidden unique transition with a low Q-value of 51.912(67) keV. In this paper, we present the first observation of $^{123}$Te L1- and K-shell electron capture with the Cryogenic Underground Observatory for Rare Events (CUORE). CUORE uses natural TeO$_{2}$ crystals allowing for the investig…
+2. **[Detector-Aware Feature-Set-Embedding Attention Networks for Particle Identification in ALICE Run 3 Pb-Pb Collisions](https://arxiv.org/abs/2612.16384)**  
+   arXiv nucl-ex · 2026-12-11  
+   Accurate particle identification (PID) is fundamental to the ALICE physics programme, which studies the quark-gluon plasma produced in ultrarelativistic heavy-ion collisions. A simplified Bayesian baseline, which combines TPC and TOF $n_\sigma$ likelihoods with fixed priors, degrades sharply on tracks with incomplete detector information, a common situation…
+3. **[Shape evolution of the lowest collective states in the $^{94-104}$Zr even-even isotopic chain](https://arxiv.org/abs/2612.16570)**  
+   arXiv nucl-th · 2026-12-11  
+   The $^{94-104}$Zr even-even isotopes are investigated using the Bohr-Mottelson Hamiltonian with octic potential and axially-symmetric deformation in relation to the change in shape of their lowest states, as well as for the presence of the shape coexistence and mixing. A ground-state phase transition, from an approximately spherical shape to an axially-symm…
+4. **[Neutron elastic scattering cross section data of $$^{\text {nat}}$$C with CoGNAC at LANSCE](https://doi.org/10.1140/epja/s10050-026-01985-3)**  
+   The European Physical Journal A · 2026-12-11  
+   Given the prevalence of carbon in everyday objects and uses in industry and scientific systems, knowledge of neutron interactions with carbon are valuable for neutron transport calculations and other nuclear physics studies and applications. While the elastic scattering cross sections of $$^{\text {nat}}$$ C are a Neutron Data Standard for incident neutron…
+5. **[Model-Independent Nuclear Level Densities and Constraints on the Spin Distribution from a Fluctuation Analysis of High-Resolution $(d,p\gamma)$ Spectra](https://arxiv.org/abs/2612.15794)**  
+   arXiv nucl-th · 2026-12-11  
+   We report a model-independent determination of nuclear level densities in the even-even tin isotopes $^{116,118,120}$Sn using a fluctuation analysis of high-resolution spectra from the $\mathrm{^{115,117,119}Sn(d,p\gamma)}$ reactions gated on $\gamma$ decays to the ground state. The method offers direct access to the density of $1^{-}$ states without assump…
+6. **[B$_{4/2}$异常与$^{94}$Zr中的形状共存有关](https://arxiv.org/abs/2610.29799)**  
+   arXiv nucl-th · 2026-12-11  
+   Bohr-Mottelson哈密顿量在六阶非谐振子势下的解，分别针对轴对称和$\gamma$-不稳定的形变情况，被应用于研究$^{94}$Zr原子核的最低能态。在当前方法中，实验观测到的$B_{4/2}$异常现象被解释为近似球形形状（$2_{1}^{+}$）与轴对称形变形状（$4_{1}^{+}$）之间的共存。另一方面，$0_{2}^{+}$和$2_{2}^{+}$能态的能量及其相关的电磁跃迁更符合动力学三轴形变构型（$\gamma$-不稳定的）的情况。$^{94}$Zr原子核最低能态的整体图景对应于一种三重形状共存情景。
+7. **[Chiral Magnetic effect as the anomaly in the transverse axial vector Ward Identity](https://arxiv.org/abs/2604.24410)**  
+   arXiv nucl-ex · 2026-12-11  
+   Through analyzing the quark propagator under the magnetic field, we establish that the axial anomaly originates from an additional Dirac structure in quark propagator induced by the magnetic field. This Dirac structure also allows one to connect the axial anomaly with the topological properties of the system by checking the axial vector Ward identity. For t…
+8. **[Sampling correlated nucleons in $^{16}$O with flow matching generative model](https://arxiv.org/abs/2612.16201)**  
+   arXiv nucl-th · 2026-12-11  
+   Correlated nucleon configurations are needed to describe the fluctuating geometry of nuclear collisions. Generative models have demonstrated potential in accelerating Monte Carlo sampling for physical simulations, yet their capability to handle strongly correlated point cloud data, such as atomic nuclei structures, remains unclear, which directly affects th…
 
 ## 物理新闻
 
-- **[Observation of quantum entanglement between free electrons and photons](https://www.nature.com/articles/s41567-026-03508-9)**  
-   Nature Physics · 2026-12-09  
-   Quantum entanglement is a defining element of quantum mechanics that underpins emerging technologies in information processing, communication and sensing. Entanglement has been observed in various physical systems, including atoms, ions, photons, collective excitations and hybrid combinations of particles. However, entanglement between photons and free elec…
-- **[Experimental demonstration of electron–photon entanglement](https://www.nature.com/articles/s41567-026-03506-x)**  
-   Nature Physics · 2026-12-09  
-   Entanglement describes correlations between particles that defy classical physics, and is a key resource for emerging quantum technologies. Although entanglement is routinely generated in photonic systems, this phenomenon has not yet been observed in free-electron optics. Here we demonstrate entanglement in electron–photon pairs in a transmission electron m…
-- **[Snapshot: Roman’s Space Safari](http://link.aps.org/doi/10.1103/Physics.19.170)**  
-   APS Physics · 2026-12-09  
-   NASA’s Roman Space Telescope has released a first trove of images, featuring both wide views and closeups of stars and galaxies. [Physics 19, 170] Published Wed Dec 09, 2026
-- **[Coffee Droplets Form Rings, Dunes, and Disks](http://link.aps.org/doi/10.1103/Physics.19.s163)**  
-   APS Physics · 2026-12-09  
-   Author(s): David Ehrenstein Air blowing across an evaporating colloid droplet alters evaporation rates and internal fluid flows, which changes the resulting residue pattern. [Physics 19, s163] Published Wed Dec 09, 2026
+- **[强流重离子加速器装置通过国家验收 正式开放运行](https://www.imp.cas.cn/hiaf/gcjz/202612/t20261211_8323957.html)**  
+   强流重离子加速器 HIAF 动态 · 2026-12-11  
+   12 月 9 日 ， 国家重大科技基础设施 —— 强流重离子加速器装置 （HIAF） 通过国家验收 ， 正式投入运行 。 作为世界上脉冲流强最高的大型全离子加速器 ，HIAF 将为我国在核科学前沿 、 重离子束应用等领域取得重大原创突破提供关键研究利 器 。 国家验收委员会认为 ， 项目法人单位中国科学院近代物理研究所全面 、 高质量完成了国家发展改革委批复的建设内容和任务 ， 国家要求的验收指标全部达到 ， 并优于设计指标 。 建设队伍坚持自主创新 ， 实现了强流重离子加速器和实验终端方法与技术的全链条自主可控 ， 装置整体性能达到国际同类装置领先水平 ， 实现了我国强流重离子加速器装置的跨越发展 ， 为满足国家重大战略需求 、 解决重大前沿科学问题和核心关键技术 、 促进相关产业发展等提供有力的科技支撑…
+- **[Quantum materials in a different light](https://www.nature.com/articles/s41567-026-03569-w)**  
+   Nature Physics · 2026-12-10  
+   This month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties.
+- **[Early-career researchers have a place in peer review](https://www.nature.com/articles/s41567-026-03568-x)**  
+   Nature Physics · 2026-12-10  
+   As 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review.
+- **[Electrolyte Flow Gives Particles a Lift](http://link.aps.org/doi/10.1103/Physics.19.s154)**  
+   APS Physics · 2026-12-10  
+   Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it glides along a wall. [Physics 19, s154] Published Thu Dec 10, 2026
 
 ## 科研通知
 
-- **[核物理与核技术全国重点实验室学术报告会第540期](https://sklnpt.pku.edu.cn/info/1121/5031.htm)**  
-   核物理与核技术全国重点实验室会议 · 2026-12-08  
-   ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
-- **[核物理与核技术全国重点实验室学术报告— 核物理前沿与交叉专题（第七十一讲）](https://sklnpt.pku.edu.cn/info/1121/5021.htm)**  
-   核物理与核技术全国重点实验室会议 · 2026-12-08  
-   ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
+- **[CEPC Physics Performance Group Meeting](https://indico.ihep.ac.cn/event/31752/)**  
+   高能所 Indico · 2026-12-10  
+   2026-12-14 — 2026-12-14 Zoom link: https://cern.zoom.us/j/67746978760 meeting id: 677 4697 8760 密码: 六七五一八三 （ 675183 ）
 - **[关于发布原子级制造基础研究重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100397.html)**  
    国家自然科学基金委项目指南 · 2030-12-31  
    国科金发计〔2026〕12号 国家自然科学基金委员会现发布原子级制造基础研究重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请。 国家自然科学基金委员会 2026年1月26日 原子级制造基础研究重大研究计划 2026年度项目指南 原子级制造是指在原子尺度控制材料的结构与成分，其核心是通过原子的精确操控来获得特定功能，突破传统制造技术的精度极限，实现物质的原子级转化与高效利用。原子级制造的科学基础是在原子尺度下优化物质转化与能量利用，实现物质结构和材料性能的按需订制，为实现颠覆性技术、升级战略性产业和提升国家安全竞争力奠定科学与技术基础。 一、科学目标 本重大研究计划围绕批量原子操控这一核心目标，聚焦原子尺度下物质与能量的相互作用原理，实现材料成分和结构的原子级构筑和测量表征，…
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zcwj/202612/t20261210_4982109.html)**  
-   北京市科委 · 2026-12-10  
-   京科资发〔2026〕187号 各有关单位： 根据草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求： 一、申报要求 请有关单位严格按照草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。 网上填报申报书的受理时间为：2026年12月11日9:00至12月30日10:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统…
-- **[北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zwgksbrl/202612/t20261210_4982146.html)**  
-   北京市科委 · 2026-12-10  
-   京科资发〔2026〕187号 各有关单位： 根据草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求： 一、申报要求 请有关单位严格按照草业国家技术创新中心《关于组织推荐国家重点研发计划现代草业关键技术攻关与产业化应用”重点专项2026年度（竞争择优）项目申报指南的通知》要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。 网上填报申报书的受理时间为：2026年12月11日9:00至12月30日10:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统…
+- **[省科技厅关于推荐申报国家重点研发计划“资源循环利用”重点专项2026年度项目的通知](https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261211_6145059.shtml)**  
+   湖北省科技厅 · 2026-12-11  
+   --湖北省科学技术厅 6145059 省科技厅关于推荐申报国家重点研发计划“资源循环利用”重点专项2026年度项目的通知 20 湖北省科学技术厅 2026-12-11 3824 通知公告 湖北政府网 | 科技部网 | 邮箱 | 计划管理 | 奖励评审 | 登录 | 注册 湖北省科学技术厅 搜 索 首页 政府信息公开 互动交流 办事服务 科技动态 科技一网通 当前位置： 首页 > 科技动态 > 通知公告 省科技厅关于推荐申报国家重点研发计划“资源循环利用”重点专项2026年度项目的通知 2026-12-11 14:17 | 湖北省科学技术厅 各有关单位： 按照《中国资源循环集团有限公司关于发布国家重点研发计划 “资源循环利用”重点专项2026年度“揭榜挂帅”榜单任务的通知》和《中国资源循环集团有限公司关于发布国…
+- **[关于2026年度基础研究计划“上海市自然科学基金（重点支撑类—第一批）”项目立项的通知](https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261211/d40cd65895b7470aa4b52882159d49ab.html)**  
+   上海市科委 · 2026-12-11  
+   _科技计划项目结果公布_上海市科学技术委员会 当前位置： 首页 > 政务公开> 通知告示> 办事通知告示> 正文 关于2026年度基础研究计划“上海市自然科学基金（重点支撑类—第一批）”项目立项的通知 发布日期：2026-12-11 文号：沪科〔2026〕391号 各有关单位： 根据《关于发布2026年度基础研究计划“上海市自然科学基金（重点支撑类—第一批）”项目申报指南的通知》（沪科指南〔2026〕25号）要求，经单位申报、形式审查、专家评审等程序，现对《聋盲综合症的精准基因编辑与基因治疗核心技术体系构建及应用》等52个项目予以立项，市科委资助10400万元，其中2026年拨款6240万元。请各项目承担单位做好项目组织实施和管理工作，确保按期完成项目研究任务。 特此通知。 上海市科学技术委员会 2026年1…
+- **[关于2026年度基础研究计划“上海市自然科学基金（引领培育类）”项目立项的通知](https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261211/cc20708c561f4d48974eff546141de4d.html)**  
+   上海市科委 · 2026-12-11  
+   _科技计划项目结果公布_上海市科学技术委员会 当前位置： 首页 > 政务公开> 通知告示> 办事通知告示> 正文 关于2026年度基础研究计划“上海市自然科学基金（引领培育类）”项目立项的通知 发布日期：2026-12-11 文号：沪科〔2026〕394号 各有关单位： 根据《关于发布2026年度基础研究计划“上海市自然科学基金（引领培育类）”项目申报指南的通知》（沪科指南〔2026〕35号）要求，经单位申报、形式审查、专家评审等程序，现对《高阶交互下数字生命智能体智能涌现的动力学数学基础》等101个项目予以立项，市科委资助10100万元，其中2026年拨款8080万元。请各项目承担单位做好项目组织实施和管理工作，确保按期完成项目研究任务。 特此通知。 上海市科学技术委员会 2026年12月7日 【相关附件】…
 
 [访问完整网站](https://code-world-kang.github.io/nuclear-frontier/)
