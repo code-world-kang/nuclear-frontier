@@ -1,27 +1,39 @@
-# 小康康的物理世界 · 2026-12-12 科研简报
+# 小康康的物理世界 · 2026-12-14 科研简报
 
->今日精选 5 篇论文、4 条新闻、6 条通知；其中 7/15 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 4/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[在浅层地下利用反应堆反中微子-电子散射测量弱混合角需要满足哪些条件？](https://arxiv.org/abs/2612.16336)**  
-   arXiv hep-ex · 2026-12-12  
-   反应堆反中微子-电子散射可在几 MeV 的动量转移下测量弱混合角，但在距反应堆堆芯数十米的探测器中，本底比信号高出若干数量级。早期研究针对假定的本底抑制水平预测了灵敏度；我们则确定达到给定精度所需的探测器性能。我们考虑一个位于 2.8 GW$_{\rm th}$ 堆芯外 24 m、约 20 m.w.e. 覆盖层之下的富氢有机闪烁体。此时，在 10 t$\cdot$yr 下，要使 $\sin^2\theta_W$ 的不确定度达到 0.006，即所有中微子数据综合起来的精度，需要一种电子筛选方法，使通过筛选的 $\gamma$ 射线不超过数倍 $10^{-4}$。在我们的本底模型下，同一筛选还必须以比正电子素标记所能达到的更强程度，排除来自宇生 $^{11}$C 以及未标记逆 β 衰变事件的正电子。当 $\gam…
-2. **[银河系中类似 PSR J0653+0443 的极端偏心双中子星的形成与可探测性](https://doi.org/10.1093/mnras/stag2371)**  
-   Monthly Notices of the Royal Astronomical Society · 2026-12-12  
-   最近，五百米口径球面射电望远镜（FAST）银道面脉冲星快照（GPPS）巡天发现了一个非同寻常的双中子星（BNS）系统 PSR\,J0653+0443，它具有银河系 BNS 中已知最高的轨道偏心率（$e\approx0.992$），为探究 BNS 的形成和演化提供了独特手段。本文采用包含自洽中子星自旋演化的致密双星种群综合计算，对 FAST GPPS 巡天可探测的极端偏心 BNS 种群进行建模，明确纳入观测选择效应，并依据已观测到的银河系 BNS 和本地 BNS 并合率校准种群模型。对于我们的最佳拟合模型，我们发现，$e>0.99$ 的 BNS 仅占可探测种群的 $\sim0.7\%$，在全部规划覆盖区域内的预期探测数量为 $\lambda_{\mathrm{GPPS}}\approx0.41$。因此，尽管罕见…
-3. **[Global impurity detection in the HL-3 tokamak using in situ fibered laser-induced breakdown spectroscopy](https://doi.org/10.1007/s41365-026-02098-8)**  
-   Nuclear Science and Techniques · 2026-12-12  
-   Investigating global impurity deposition on the plasma-facing components (PFCs) of fusion devices is crucial for their high-performance operation. In this study, an in situ fibered laser-induced breakdown spectroscopy (IF-LIBS) system with a large-scale scanning capability was developed and employed for in situ diagnosis of the surface impurities on PFCs in…
-4. **[由轻子 $g-2$ 推断的 X17 耦合是否与加速器约束及 ATOMKI 的 2026 年寿命测量一致？](https://arxiv.org/abs/2601.05288)**  
-   arXiv hep-ex · 2026-12-12  
-   一个质量接近 17 MeV、电子耦合处于区间 $6.8\times10^{-4}\lesssim|\varepsilon_e|\lesssim9.6\times10^{-4}$ 的疏质子矢量粒子，与采用铷测定的精细结构常数所得的电子 $g-2$ 以及 NA64 和 PADME 的可见衰变限制一致。这样的矢量粒子衰变过快，无法解释 ATOMKI 报告的 $4.9\pm1.2$ ps 寿命。其双电子部分寿命为 $0.017$--$0.034$ ps，从上方限制了总寿命。如果电子对是唯一的衰变模式，则 ATOMKI 寿命的中心值要求 $|\varepsilon_e|=5.7\times10^{-5}$。对于 $\varepsilon_n=10^{-2}$ 且质子和中微子耦合为零的情形，较高耦合区间也高于 FASER…
-5. **[用于在模拟荧光探测器数据中识别稀有 PeV 宇宙线光子的机器学习方法比较](https://arxiv.org/abs/2612.15858)**  
-   arXiv hep-ex · 2026-12-12  
-   近期对来自银河系源的 PeV 伽马射线的探测，推动了在荧光探测器（FD）数据中搜寻以光子为初级粒子的宇宙线。然而，由于光子诱发的簇射与强子空气簇射在重建观测量上存在重叠，在数据集中识别这些稀有事件具有挑战性。机器学习方法使我们能够组合彼此相关的簇射特征，但在将这些模型应用于真实数据之前，必须验证其分类性能和可复现性。在本工作中，我们创建了一个模拟 FD 数据集，旨在于受控条件下再现重建特征的分布。我们在该数据集上训练了决策树、集成方法（随机森林和 AdaBoost）以及两个全连接神经网络（FCNN），其中一个 FCNN 借助生成式人工智能开发，另一个则未借助人工智能。随后，我们在一个独立的计算环境中评估了它们的性能和可复现性。我们发现，随机森林具有最高的精确率和较强的背景排除能力，并且在不同硬件上重复运行时，…
+1. **[与$^{94}$Zr中三重形状共存相关的B$_{4/2}$反常](https://arxiv.org/abs/2610.29799)**  
+   arXiv nucl-th · 2026-12-14  
+   将具有六阶非谐振子势的Bohr-Mottelson哈密顿量的解应用于轴对称形变和$\gamma$-不稳定形变，以研究$^{94}$Zr原子核的最低态。在本方法中，实验观测到的$B_{4/2}$反常可由近似球形形状（$2_{1}^{+}$）与轴对称形变形状（$4_{1}^{+}$）之间的共存来解释。另一方面，$0_{2}^{+}$态和$2_{2}^{+}$态的能量及其相关的电磁跃迁与动力学三轴形变构型（$\gamma$-不稳定）符合得更好。$^{94}$Zr中最低态的这一整体图景对应于三重形状共存情景。
+2. **[Probing the $N=40$ Shell Closure Near $^{60}$Ca with $g_{9/2}$ Particle-Hole Excitations](https://arxiv.org/abs/2612.18753)**  
+   arXiv nucl-th · 2026-12-14  
+   A new microsecond isomer in $^{59}_{21}$Sc$_{38}$ has been observed by the decay of three coincident $\gamma$-ray transitions at the Facility for Rare Isotope Beams (FRIB), and a previously known isomer in $^{58}_{21}$Sc$_{37}$ is reinterpreted using $\gamma$-$\gamma$ coincidences. Both states are interpreted as neutron excitations across $N=40$ from the ne…
+3. **[Thermal NRQCD Corrections to the Heavy-Quark Potential and Their Implications for Quarkonium in Quark-gluon-plasma](https://arxiv.org/abs/2612.18325)**  
+   arXiv nucl-th · 2026-12-14  
+   To account for finite heavy-quark mass effects in a thermal medium, we derive and incorporate nonrelativistic QCD (NRQCD) corrections up to $\mathcal{O}(1/m_Q^2)$ in both the real and imaginary parts of the interquark potential. To investigate the effects of these corrections on the in-medium properties of quarkonia, we numerically solve the radial Schr\"od…
+4. **[Gluon Wigner Distributions from Impact Parameter Dependent Dipole Amplitudes in Small-x QCD](https://arxiv.org/abs/2612.08426)**  
+   arXiv nucl-th · 2026-12-14  
+   In quantum chromodynamics (QCD), the Wigner distribution provides a phase-space representation of hadron structure, offering a framework for multidimensional hadron tomography. In this work, we investigate the gluon Wigner distribution in the small-x regime, extracting it from impact-parameter-dependent dipole amplitudes. We consider analytical parametrizat…
+5. **[Comprehensive study of reaction mechanisms in $$^{9}\text {Be}$$ interactions on $$^{141}\text {Pr}$$ near the Coulomb barrier](https://doi.org/10.1140/epja/s10050-026-02006-z)**  
+   The European Physical Journal A · 2026-12-14  
+   The $$\gamma $$ -ray spectroscopic technique has been employed to measure the residual cross sections from the $$^{9}$$ Be + $$^{141}$$ Pr reaction over an energy range of 33–46 MeV. The measured channels include complete fusion products populated via ( $$^{9}$$ Be, 4n) and ( $$^{9}$$ Be, 3n) reactions, as well as the one-neutron transfer channel. To unders…
+6. **[CREMA： exotic 分子和原子的平行共振](https://arxiv.org/abs/2610.30522)**  
+   arXiv nucl-ex · 2026-12-14  
+   Collinear Resonance for Exotic Molecules and Atoms (CREMA) 设备已在麻省理工学院核科学实验室开发并投入使用。该仪器结合了共线快束几何结构的多普勒抑制分辨率与共振电离的选择性，用于精确测量原子和分子的超精细结构及同位素位移。我们描述了该设备的配置，包括离子光学模拟，其中多目标进化算法为束流传输提供了初始设置，并报告了对 133Cs 超精细结构的调试测量结果。提取出的超精细常数与文献值在标准差范围内一致，证明了该设备的运行可靠性。CREMA 与设施稀有同位素束流（Facility for Rare Isotope Beams）上的共振电离光谱实验相呼应，并作为其离线配套，用于未来 exotic 原子和分子研究中激光电离方案和技术的开发。
+7. **[跨越 QCD 渡越区的奇异度熵比](https://arxiv.org/abs/2611.22986)**  
+   arXiv nucl-th · 2026-12-14  
+   我们研究守恒荷化学势为零时强相互作用物质的绝对开放奇异度密度 $n_{|S|}$。与净奇异度磁化率 $\chi_2^S$ 不同，该量不是 QCD 配分函数的导数，并且需要对奇异度载体作微观规定。我们采用一种在相互作用强子共振气体与夸克-胶子等离子体之间插值的状态方程，其参数先前已由格点 QCD 体热力学确定。$n_{|S|}$ 与熵密度 $s$ 的比值在 $T\simeq120$ MeV 以下遵循强子气体行为，在整个渡越区上升至高于约为 $0.053$ 的理想无质量 $2+1$ 味极限，并在高温下从上方趋近该极限。同一状态方程经最小扩展至有限 $\mu_S$ 后，可描述格点 QCD $\chi_2^S$ 的温度依赖性。对于不相关的单奇异玻尔兹曼粒子，奇异度涨落因子 $F_S=\chi_2^S/(n_{|S|}…
+8. **[Probing high-mass hyperon resonances with the $K^{-}p \to \bar{K}_{2}^{*0}(1430)n$ reaction](https://arxiv.org/abs/2612.18164)**  
+   arXiv nucl-th · 2026-12-14  
+   In this work, we employ an effective Lagrangian approach to examine the production mechanism of the reaction $K^{-}p \to \bar{K}_{2}^{*0}(1430)n$ and the role of intermediate high-mass hyperon resonances. Specifically, by performing a combined fit to the cross-section and polarization data for this reaction, we investigated two alternative scenarios with a…
 
 ## 物理新闻
 
+- **[上海应物所在 Physical Review Letters 期刊报道质子导体燃料电池重要研究进展](https://sinap.cas.cn/xwzx/kydt/202612/t20261214_8324616.html)**  
+   上海应用物理所科研动态 · 2026-12-14  
+   近日，中国科学院上海应用物理研究所钍基核裂变能全国重点实验室联合德国马普化学物理固体研究所等单位，揭示了钴离子自旋态如何同时影响质子陶瓷燃料电池的功率输出和耐久性。研究团队依托上海应物所特色电子束辐照实验平台，调控钴基空气电极中三价钴的自旋态，改善了电极的电子传输及其与电解质的晶格匹配。论文“Lifting the Spin-Blockade Effect in Co-Based Electrode to Boost Fuel Cell Performance”已被理论物理领域国际顶级期刊Physical Review Letters接收。 核能可为高温蒸汽电解制氢提供电力和热量。可逆质子陶瓷电池既能电解水蒸气制氢，也能利用储存的氢气发电。空气电极在两种模式下分别催化析氧和氧还原反应，两种反应均依赖电极内的电…
 - **[强流重离子加速器装置通过国家验收 正式开放运行](https://www.imp.cas.cn/hiaf/gcjz/202612/t20261211_8323957.html)**  
    强流重离子加速器 HIAF 动态 · 2026-12-11  
    12 月 9 日 ， 国家重大科技基础设施 —— 强流重离子加速器装置 （HIAF） 通过国家验收 ， 正式投入运行 。 作为世界上脉冲流强最高的大型全离子加速器 ，HIAF 将为我国在核科学前沿 、 重离子束应用等领域取得重大原创突破提供关键研究利 器 。 国家验收委员会认为 ， 项目法人单位中国科学院近代物理研究所全面 、 高质量完成了国家发展改革委批复的建设内容和任务 ， 国家要求的验收指标全部达到 ， 并优于设计指标 。 建设队伍坚持自主创新 ， 实现了强流重离子加速器和实验终端方法与技术的全链条自主可控 ， 装置整体性能达到国际同类装置领先水平 ， 实现了我国强流重离子加速器装置的跨越发展 ， 为满足国家重大战略需求 、 解决重大前沿科学问题和核心关键技术 、 促进相关产业发展等提供有力的科技支撑…
@@ -31,29 +43,26 @@
 - **[不同视角下的量子材料](https://www.nature.com/articles/s41567-026-03569-w)**  
    Nature Physics · 2026-12-10  
    本月，我们发表了一篇综述，重点介绍通过真空涨落控制量子材料方面的最新进展，并概述了一套有助于设计定制腔体以调控材料性质的工具。
-- **[职业生涯早期研究人员在同行评审中占有一席之地](https://www.nature.com/articles/s41567-026-03568-x)**  
-   Nature Physics · 2026-12-10  
-   随着 2026 年接近尾声，我们重点介绍 Nature Portfolio 为认可职业生涯早期研究人员在同行评审中的贡献而开展的一项倡议。
 
 ## 科研通知
 
+- **[首届东北三省一区核物理及相关学科学术前沿研讨会](https://indico.ihep.ac.cn/event/31771/)**  
+   高能所 Indico 核物理全量 · 2026-12-14  
+   首届东北三省一区核物理及相关学科学术前沿研讨会 第一轮通知 东北三省一区是我国核科学教育与核工业布局的重要区域。为凝聚区域内核物理及相关学科的研究力量，促进优势互补与协同创新，构建常态化交流平台，由大连理工大学、东北大学、辽宁师范大学、吉林大学、东北师范大学、哈尔滨工业大学、哈尔滨工程大学、内蒙古民族大学和中国原子能科学研究院等高校及科研院所共同发起的 “首届东北三省一区核物理及相关学科学术前沿研讨会” ，拟于 2027 年 1 月 28—31 日 在吉林省长春市召开。诚邀东北三省一区及全国核物理及相关学科的专家学者参会交流，共谋区域核学科协同发展。现将有关事项通知如下： 一、会议宗旨与议题 本次会议旨在探索建立东北三省一区核物理及相关学科的年度交流机制，促进区域各单位在核物理及相关学科领域的相互了解、优势互…
 - **[SCD_WeeklyMeeting](https://indico.ihep.ac.cn/event/31763/)**  
    高能所 Indico · 2026-12-13  
    2026-12-14 — 2026-12-14
-- **[CEPC物理性能组会议](https://indico.ihep.ac.cn/event/31752/)**  
-   高能所 Indico · 2026-12-10  
-   Zoom link: https://cern.zoom.us/j/67746978760 meeting id: 677 4697 8760 密码: 六七五一八三 （ 675183 ）
 - **[关于发布原子级制造基础研究重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100397.html)**  
    国家自然科学基金委项目指南 · 2030-12-31  
    国科金发计〔2026〕12号 国家自然科学基金委员会现发布原子级制造基础研究重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请。 国家自然科学基金委员会 2026年1月26日 原子级制造基础研究重大研究计划 2026年度项目指南 原子级制造是指在原子尺度控制材料的结构与成分，其核心是通过原子的精确操控来获得特定功能，突破传统制造技术的精度极限，实现物质的原子级转化与高效利用。原子级制造的科学基础是在原子尺度下优化物质转化与能量利用，实现物质结构和材料性能的按需订制，为实现颠覆性技术、升级战略性产业和提升国家安全竞争力奠定科学与技术基础。 一、科学目标 本重大研究计划围绕批量原子操控这一核心目标，聚焦原子尺度下物质与能量的相互作用原理，实现材料成分和结构的原子级构筑和测量表征，…
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[2026年度数理科学部专项项目（指南引导类原创探索计划项目）资助结果公示 2026-12-11](https://www.nsfc.gov.cn/p1/2851/3084/147433.html)**  
-   国家自然科学基金委数理科学部 · 2026-12-11  
-   数据源暂未提供详细介绍。
-- **[省科技厅关于推荐申报国家重点研发计划“资源循环利用”重点专项2026年度项目的通知](https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261211_6145059.shtml)**  
-   湖北省科技厅 · 2026-12-11  
-   --湖北省科学技术厅 6145059 省科技厅关于推荐申报国家重点研发计划“资源循环利用”重点专项2026年度项目的通知 20 湖北省科学技术厅 2026-12-11 3824 通知公告 湖北政府网 | 科技部网 | 邮箱 | 计划管理 | 奖励评审 | 登录 | 注册 湖北省科学技术厅 搜 索 首页 政府信息公开 互动交流 办事服务 科技动态 科技一网通 当前位置： 首页 > 科技动态 > 通知公告 省科技厅关于推荐申报国家重点研发计划“资源循环利用”重点专项2026年度项目的通知 2026-12-11 14:17 | 湖北省科学技术厅 各有关单位： 按照《中国资源循环集团有限公司关于发布国家重点研发计划 “资源循环利用”重点专项2026年度“揭榜挂帅”榜单任务的通知》和《中国资源循环集团有限公司关于发布国…
+- **[关于2026年度基础研究计划“上海市自然科学基金（启明星计划）”项目立项的通知](https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261214/1d597318ad084878a4248bd03961f91b.html)**  
+   上海市科委 · 2026-12-14  
+   _科技计划项目结果公布_上海市科学技术委员会 当前位置： 首页 > 政务公开> 通知告示> 办事通知告示> 正文 关于2026年度基础研究计划“上海市自然科学基金（启明星计划）”项目立项的通知 发布日期：2026-12-14 文号：沪科〔2026〕399号 各有关单位： 根据《关于发布2026年度基础研究计划“上海市自然科学基金（启明星计划）”项目申报指南的通知》（沪科指南〔2026〕29号）要求，经单位申报、形式审查、专家评审等程序，现对《基于锰卤化物的力致发光纤维构筑与多模智能感知应用研究》等300个项目予以立项，市科委资助15000万元，其中2026年拨款12000万元。请各项目承担单位做好项目组织实施和管理工作，确保按期完成项目研究任务。 特此通知。 上海市科学技术委员会 2026年12月9日 【相关…
+- **[Cherenkov Detector Biweekly Meeting](https://indico.ihep.ac.cn/event/31762/)**  
+   高能所 Indico · 2026-12-12  
+   2026-12-15 — 2026-12-15
 
 [访问完整网站](https://code-world-kang.github.io/nuclear-frontier/)
