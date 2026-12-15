@@ -30,7 +30,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-12-14T09:48:49+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "nuclear-data-applications",
     "methods": [
@@ -40,7 +40,111 @@
     "classification_evidence": [
       "核能",
       "核裂变"
+    ],
+    "arxiv_id": "",
+    "pdf_url": "",
+    "doi": "",
+    "citation_authors": [],
+    "journal_abbrev": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "numpages": "",
+    "publisher": "",
+    "publisher_url": "",
+    "citation_metadata_checked": false,
+    "abstract": "",
+    "abstract_status": "missing",
+    "abstract_source": "",
+    "license": "",
+    "publisher_licenses": [],
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "rights_status": "unknown"
+  },
+  {
+    "id": "7db21261628e7578",
+    "type": "news",
+    "title": "User-aligned optimization of a compact particle accelerator",
+    "summary": "The automation of experimental science promises to accelerate discovery by delegating complex tuning tasks to autonomous agents. However, the efficacy of these agents is fundamentally limited by the difficulty of defining ‘utility’: explicit objective functions are prone to reward hacking and fail to capture the tacit, intuition-driven judgement of human experts. Here we introduce a preference-aligned Bayesian optimization framework that transcends the need for rigid scalar objectives by learning a probabilistic digital twin of the expert’s intent. Rather than forcing scientists to articulate opaque decision rules, our method infers a utility landscape directly from sparse, pairwise comparisons of experimental outcomes. We achieve this by decoupling learning the scope of possible features from inferring valuation: a deep generative model first captures the low-dimensional manifold of outcomes the user considers through self-supervision, upon which a Bayesian preference model discriminates decision-relevant features based on human feedback. Our doubly stochastic approach then combines this ‘honest’ preference model with a ‘humble’ Bayesian optimizer that more faithfully pursues the user’s goals while avoiding excessive exploitation. We demonstrate this approach on a laser wakefield acceleration experiment. The system successfully navigated the complex control space to produce electron energy spectra aligned with expert intuition, effectively cloning the researcher’s nuanced criteria and autonomously tuned the accelerator to regimes aligned with their unwritten preferences. In generalizing common single- and multi-objective methodologies, this work provides a blueprint for human-centric automation, opening up avenues for future self-driving laboratories that are effective",
+    "published": "2026-12-14",
+    "source": "Nature Machine Intelligence",
+    "url": "https://www.nature.com/articles/s42256-026-01341-6",
+    "categories": [
+      "accelerators"
+    ],
+    "tags": [
+      "accelerator"
+    ],
+    "importance": 52,
+    "score_reasons": [
+      "来源权重 +32",
+      "核物理研究侧重 +10",
+      "突破性表述 +8",
+      "完整摘要 +2"
+    ],
+    "first_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "content_status": "available",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
+    "primary_topic": "accelerators",
+    "methods": [
+      "experimental"
+    ],
+    "classification_confidence": 0.56,
+    "classification_evidence": [
+      "accelerator"
     ]
+  },
+  {
+    "id": "e4ca4129547aace8",
+    "type": "news",
+    "title": "The Dawn of Nuclear Timekeeping",
+    "summary": "Author(s): Sandro Kraemer This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision timekeeping and tests of fundamental physics. [Physics 19, 172] Published Mon Dec 14, 2026",
+    "published": "2026-12-14",
+    "source": "APS Physics",
+    "url": "http://link.aps.org/doi/10.1103/Physics.19.172",
+    "categories": [
+      "frontiers"
+    ],
+    "tags": [],
+    "importance": 34,
+    "score_reasons": [
+      "来源权重 +32",
+      "完整摘要 +2"
+    ],
+    "first_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "content_status": "available",
+    "primary_topic": "frontiers",
+    "methods": [],
+    "classification_confidence": 0.38,
+    "classification_evidence": []
+  },
+  {
+    "id": "039cc0fe5c4677cc",
+    "type": "news",
+    "title": "Highlights of the Year",
+    "summary": "Physics Magazine Editors pick their favorite stories from 2026. [Physics 19, 174] Published Mon Dec 14, 2026",
+    "published": "2026-12-14",
+    "source": "APS Physics",
+    "url": "http://link.aps.org/doi/10.1103/Physics.19.174",
+    "categories": [
+      "frontiers"
+    ],
+    "tags": [],
+    "importance": 34,
+    "score_reasons": [
+      "来源权重 +32",
+      "完整摘要 +2"
+    ],
+    "first_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "content_status": "available",
+    "primary_topic": "frontiers",
+    "methods": [],
+    "classification_confidence": 0.38,
+    "classification_evidence": []
   },
   {
     "id": "9b07db516d4bc7ff",
@@ -79,7 +183,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "accelerators",
     "methods": [],
@@ -129,7 +233,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-12T11:40:43+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [
@@ -179,7 +283,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-11T11:26:22+00:00",
     "primary_topic": "frontiers",
@@ -230,7 +334,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-11T11:26:22+00:00",
     "primary_topic": "frontiers",
@@ -279,7 +383,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -325,7 +429,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -374,7 +478,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-10T10:07:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-10T10:13:21+00:00",
     "primary_topic": "frontiers",
@@ -426,7 +530,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-10T10:07:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-10T10:13:21+00:00",
     "primary_topic": "frontiers",
@@ -475,7 +579,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-10T10:07:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -521,7 +625,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-10T10:07:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -550,73 +654,6 @@
     "rights_status": "unknown"
   },
   {
-    "id": "5cbdadcad9127e6f",
-    "type": "news",
-    "title": "核物理与核技术全国重点实验室学术报告会第540期",
-    "summary": "",
-    "published": "2026-12-08",
-    "deadline": "",
-    "source": "北大核物理与核技术全国重点实验室",
-    "source_url": "https://sklnpt.pku.edu.cn/",
-    "url": "https://sklnpt.pku.edu.cn/info/1121/5031.htm",
-    "notice_category": "meetings-nuclear",
-    "scope": "核结构·核反应·核技术·北京ISOL",
-    "categories": [
-      "nuclear-data-applications",
-      "nuclear-general"
-    ],
-    "tags": [
-      "核物理",
-      "核技术"
-    ],
-    "importance": 86,
-    "score_reasons": [
-      "来源权重 +72",
-      "核物理研究侧重 +12",
-      "跨领域关联 +2"
-    ],
-    "organizations": [],
-    "meeting_series": [
-      "HIAF 科学",
-      "全国重点实验室"
-    ],
-    "first_seen": "2026-12-08T07:23:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
-    "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
-    "news_detail_error": "empty_description",
-    "primary_topic": "nuclear-data-applications",
-    "methods": [],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "核物理",
-      "核技术"
-    ],
-    "arxiv_id": "",
-    "pdf_url": "",
-    "doi": "",
-    "citation_authors": [],
-    "journal_abbrev": "",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "numpages": "",
-    "publisher": "",
-    "publisher_url": "",
-    "citation_metadata_checked": false,
-    "abstract": "",
-    "content": "----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn",
-    "abstract_status": "missing",
-    "abstract_source": "",
-    "license": "",
-    "publisher_licenses": [],
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "rights_status": "unknown",
-    "event_start": "",
-    "event_end": ""
-  },
-  {
     "id": "bccd7dc893699405",
     "type": "news",
     "title": "Surface affairs in rhombohedral graphene",
@@ -634,7 +671,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-09T06:20:41+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-09T06:26:40+00:00",
     "primary_topic": "frontiers",
@@ -681,7 +718,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-09T06:20:41+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-09T06:26:40+00:00",
     "primary_topic": "frontiers",
@@ -730,7 +767,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-09T06:20:41+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-09T06:26:40+00:00",
     "primary_topic": "frontiers",
@@ -783,7 +820,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-09T06:20:41+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "news_detail_checked_at": "2026-12-09T06:26:40+00:00",
     "primary_topic": "frontiers",
@@ -837,7 +874,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-09T06:20:41+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "ai-science",
     "methods": [
@@ -942,7 +979,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-08T07:23:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -990,7 +1027,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-08T07:23:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -1017,6 +1054,55 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown"
+  },
+  {
+    "id": "9b4845481617b02b",
+    "type": "news",
+    "title": "第二届高能缪子散射物理研讨会成功举办",
+    "summary": "2026年12月4日至6日，第二届高能缪子散射物理研讨会在北京大学举行。本次研讨会由北京大学、中国科学院近代物理研究所、先进能源科学与技术广东省实验室、南方核科学理论中心、上海交通大学、华中师范大学、山东大学、中山大学联合主办，并得到北京大学高能物理研究中心和深势科技的支持。赵光达、罗民兴、高原宁、赵红卫、邹冰松等多位院士以及来自国内外多家科研机构的100余位专家学者通过线上或线下方式参会。12月5日上午，会议开幕。...",
+    "published": "2026-12-04",
+    "deadline": "",
+    "source": "北大核物理与核技术全国重点实验室",
+    "source_url": "https://sklnpt.pku.edu.cn/",
+    "url": "https://sklnpt.pku.edu.cn/info/1120/5061.htm",
+    "notice_category": "meetings-nuclear",
+    "scope": "核结构·核反应·核技术·北京ISOL",
+    "categories": [
+      "nuclear-data-applications",
+      "nuclear-general"
+    ],
+    "tags": [
+      "核物理",
+      "核科学",
+      "核技术"
+    ],
+    "importance": 88,
+    "score_reasons": [
+      "来源权重 +72",
+      "核物理研究侧重 +12",
+      "跨领域关联 +2",
+      "完整摘要 +2"
+    ],
+    "organizations": [],
+    "meeting_series": [
+      "HIAF 科学",
+      "全国重点实验室"
+    ],
+    "content": "----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn",
+    "event_start": "",
+    "event_end": "",
+    "first_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "content_status": "available",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
+    "primary_topic": "nuclear-data-applications",
+    "methods": [],
+    "classification_confidence": 0.72,
+    "classification_evidence": [
+      "核物理",
+      "核科学",
+      "核技术"
+    ]
   },
   {
     "id": "153e86388c1b8751",
@@ -1244,7 +1330,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-06T02:56:00+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -1398,7 +1484,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-04T10:54:14+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "fusion",
     "methods": [],
@@ -1448,7 +1534,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-04T10:54:14+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [
@@ -1598,7 +1684,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -1646,7 +1732,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -1692,7 +1778,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -1738,7 +1824,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -1784,7 +1870,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -1877,7 +1963,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2121,7 +2207,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2169,7 +2255,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2217,7 +2303,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [
@@ -2320,7 +2406,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2368,7 +2454,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2414,7 +2500,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2472,7 +2558,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-11-24T05:42:54+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "detectors-daq",
     "methods": [],
@@ -2534,7 +2620,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-11-24T05:42:54+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "accelerators",
     "methods": [],
@@ -2582,7 +2668,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-24T05:42:54+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2628,7 +2714,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-24T05:42:54+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2692,9 +2778,9 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.64,
@@ -2743,7 +2829,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-22T01:52:07+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2792,7 +2878,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-21T02:57:39+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2838,7 +2924,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2884,7 +2970,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2933,7 +3019,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -2984,7 +3070,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3190,7 +3276,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-18T03:16:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3240,7 +3326,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-18T03:16:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3394,7 +3480,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-14T01:56:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3487,7 +3573,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-12T02:39:57+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3533,7 +3619,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-12T02:39:57+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3833,7 +3919,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-11T01:40:22+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3879,7 +3965,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-11T01:40:22+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -3976,7 +4062,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-09T01:22:03+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [
@@ -4026,7 +4112,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-09T01:22:03+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4076,7 +4162,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-09T01:22:03+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4126,7 +4212,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-06T01:57:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4174,7 +4260,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-06T01:57:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4220,7 +4306,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-05T01:57:11+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4323,7 +4409,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-04T01:50:20+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4618,7 +4704,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-31T01:22:08+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4664,7 +4750,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-11-01T00:37:12+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4761,7 +4847,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-31T01:22:08+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4807,7 +4893,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-31T01:22:08+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4853,7 +4939,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-30T01:30:20+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [
@@ -4901,7 +4987,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-30T01:30:20+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -4998,7 +5084,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-28T00:54:05+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -5185,7 +5271,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-28T00:54:05+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -5231,7 +5317,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-27T01:03:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -5293,7 +5379,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-10-24T23:56:50+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "detectors-daq",
     "methods": [],
@@ -5501,7 +5587,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-24T23:56:50+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -5559,7 +5645,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-10-23T00:21:25+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
@@ -5710,7 +5796,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-23T00:21:25+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -5765,7 +5851,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-22T00:22:02+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "accelerators",
     "methods": [
@@ -5922,7 +6008,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-22T00:22:02+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -6068,7 +6154,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-22T00:22:02+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -6128,7 +6214,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-10-20T00:52:38+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "accelerators",
     "methods": [],
@@ -6284,7 +6370,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-20T00:52:38+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [
@@ -6631,7 +6717,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-16T00:00:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -6773,7 +6859,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-15T00:15:33+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -6879,7 +6965,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-14T00:49:00+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -6929,7 +7015,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-14T00:49:00+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -6989,7 +7075,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-10-13T02:48:31+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "high-energy-nuclear",
     "methods": [],
@@ -7571,7 +7657,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-10T01:26:47+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -7619,7 +7705,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-10T01:26:47+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -7824,7 +7910,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-08T01:30:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -7874,7 +7960,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-08T01:30:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -7922,7 +8008,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-09T01:39:44+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -8075,7 +8161,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-08T01:30:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "particle-cross",
     "methods": [
@@ -8125,7 +8211,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-07T01:10:59+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [
@@ -8173,7 +8259,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-07T01:10:59+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -8219,7 +8305,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-06T02:01:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -8265,7 +8351,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-04T00:18:33+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -8311,7 +8397,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-03T00:53:03+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -8357,7 +8443,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-03T00:53:03+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -8403,7 +8489,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-03T00:53:03+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -8547,7 +8633,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-10-20T00:52:38+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "nuclear-structure",
     "methods": [],
@@ -8579,7 +8665,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00"
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00"
   },
   {
     "id": "52ca6189c87576f2",
@@ -8730,7 +8816,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-10-02T01:15:29+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -9695,7 +9781,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-09-24T00:11:08+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "frontiers",
     "methods": [],
@@ -10112,7 +10198,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-09-18T23:48:40+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "experimental-nuclear",
     "methods": [],
@@ -11389,7 +11475,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-09-09T23:46:01+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "accelerators",
     "methods": [],
@@ -18132,7 +18218,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.56,
@@ -20804,7 +20890,7 @@
     "event_start": "",
     "event_end": "",
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-structure",
     "methods": [],
     "classification_confidence": 0.88,
@@ -22160,7 +22246,7 @@
       "全国重点实验室"
     ],
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.8,
@@ -22194,7 +22280,7 @@
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
     "content_status": "available",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00"
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00"
   },
   {
     "id": "bdc6e5e3381be608",
@@ -22231,7 +22317,7 @@
     "organizations": [],
     "meeting_series": [],
     "first_seen": "2026-09-17T00:01:04+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "available",
     "primary_topic": "nuclear-reactions",
     "methods": [],
@@ -22815,8 +22901,74 @@
       "核技术"
     ],
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "URLError"
+  },
+  {
+    "id": "5cbdadcad9127e6f",
+    "type": "news",
+    "title": "核物理与核技术全国重点实验室学术报告会第540期",
+    "summary": "",
+    "published": "",
+    "deadline": "",
+    "source": "北大核物理与核技术全国重点实验室",
+    "source_url": "https://sklnpt.pku.edu.cn/",
+    "url": "https://sklnpt.pku.edu.cn/info/1121/5031.htm",
+    "notice_category": "meetings-nuclear",
+    "scope": "核结构·核反应·核技术·北京ISOL",
+    "categories": [
+      "nuclear-data-applications",
+      "nuclear-general"
+    ],
+    "tags": [
+      "核物理",
+      "核技术"
+    ],
+    "importance": 86,
+    "score_reasons": [
+      "来源权重 +72",
+      "核物理研究侧重 +12",
+      "跨领域关联 +2"
+    ],
+    "organizations": [],
+    "meeting_series": [
+      "全国重点实验室"
+    ],
+    "first_seen": "2026-12-08T07:23:10+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "content_status": "source_unavailable",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
+    "news_detail_error": "empty_description",
+    "primary_topic": "nuclear-data-applications",
+    "methods": [],
+    "classification_confidence": 0.64,
+    "classification_evidence": [
+      "核物理",
+      "核技术"
+    ],
+    "arxiv_id": "",
+    "pdf_url": "",
+    "doi": "",
+    "citation_authors": [],
+    "journal_abbrev": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "numpages": "",
+    "publisher": "",
+    "publisher_url": "",
+    "citation_metadata_checked": false,
+    "abstract": "",
+    "content": "----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn",
+    "abstract_status": "missing",
+    "abstract_source": "",
+    "license": "",
+    "publisher_licenses": [],
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "rights_status": "unknown",
+    "event_start": "",
+    "event_end": ""
   },
   {
     "id": "71ded2e49988a395",
@@ -22879,7 +23031,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -22943,7 +23095,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23007,7 +23159,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23073,7 +23225,7 @@
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23137,7 +23289,7 @@
     "rights_status": "unknown",
     "content_status": "source_unavailable",
     "content": "",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23201,7 +23353,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23265,7 +23417,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23329,7 +23481,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23365,7 +23517,7 @@
     "first_seen": "2026-11-24T05:42:54+00:00",
     "last_seen": "2026-12-07T02:58:31+00:00",
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
@@ -23457,7 +23609,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23521,7 +23673,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -23555,9 +23707,9 @@
       "全国重点实验室"
     ],
     "first_seen": "2026-11-28T03:41:23+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
@@ -23779,7 +23931,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -24007,9 +24159,9 @@
       "全国重点实验室"
     ],
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
@@ -24071,7 +24223,7 @@
       "全国重点实验室"
     ],
     "first_seen": "2026-12-08T07:23:10+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "content_status": "source_unavailable",
     "news_detail_checked_at": "2026-12-14T09:54:57+00:00",
     "news_detail_error": "empty_description",
@@ -24133,7 +24285,7 @@
     "organizations": [],
     "meeting_series": [],
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.64,
@@ -24163,7 +24315,7 @@
     "rights_status": "unknown",
     "content_status": "source_unavailable",
     "content": "",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -24195,7 +24347,7 @@
     "organizations": [],
     "meeting_series": [],
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.64,
@@ -24257,7 +24409,7 @@
     "organizations": [],
     "meeting_series": [],
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.64,
@@ -24287,7 +24439,7 @@
     "rights_status": "unknown",
     "content_status": "source_unavailable",
     "content": "",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -24319,7 +24471,7 @@
     "organizations": [],
     "meeting_series": [],
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.64,
@@ -24349,7 +24501,7 @@
     "rights_status": "unknown",
     "content_status": "source_unavailable",
     "content": "",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -24381,7 +24533,7 @@
     "organizations": [],
     "meeting_series": [],
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.64,
@@ -24411,7 +24563,7 @@
     "rights_status": "unknown",
     "content_status": "source_unavailable",
     "content": "",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -24443,7 +24595,7 @@
     "organizations": [],
     "meeting_series": [],
     "first_seen": "2026-08-26T17:09:39+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "primary_topic": "nuclear-data-applications",
     "methods": [],
     "classification_confidence": 0.64,
@@ -24473,7 +24625,7 @@
     "rights_status": "unknown",
     "content_status": "source_unavailable",
     "content": "",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -24516,7 +24668,7 @@
       "核技术"
     ],
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "empty_description"
   },
   {
@@ -24914,7 +25066,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "HTTPError HTTP 403"
   },
   {
@@ -24960,7 +25112,7 @@
     "figure_status": "rights_unknown",
     "rights_status": "unknown",
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "HTTPError HTTP 403"
   },
   {
@@ -25261,7 +25413,7 @@
     "first_seen": "2026-12-01T10:20:46+00:00",
     "last_seen": "2026-12-11T11:21:30+00:00",
     "content_status": "source_unavailable",
-    "news_detail_checked_at": "2026-12-13T09:30:15+00:00",
+    "news_detail_checked_at": "2026-12-15T16:00:57+00:00",
     "news_detail_error": "HTTPError HTTP 403",
     "primary_topic": "frontiers",
     "methods": [],

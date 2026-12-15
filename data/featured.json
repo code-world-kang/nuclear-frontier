@@ -153,7 +153,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-79731-y",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-04T10:54:14+00:00",
-    "last_seen": "2026-12-13T09:24:30+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-04T10:54:14+00:00",
@@ -324,7 +324,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/gl6b-2lbg",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "35204eef270426b7103304873a774fb0cb1d32cb02dd9cfb771a20d7cbe147c8",
     "record_aliases": [],
@@ -469,13 +469,6 @@
     "source_type": "journal",
     "doi": "10.1103/fyv5-zmx4",
     "arxiv_id": "2603.21997",
-    "publication_links": [
-      {
-        "relation": "has-preprint",
-        "id": "10.48550/arXiv.2603.21997",
-        "id_type": "doi"
-      }
-    ],
     "url": "https://doi.org/10.1103/fyv5-zmx4",
     "pdf_url": "https://arxiv.org/pdf/2603.21997",
     "categories": [
@@ -508,13 +501,22 @@
       "完整摘要 +2"
     ],
     "open_access": null,
-    "license": "",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
     "publisher_licenses": [
       "https://creativecommons.org/licenses/by/4.0/"
     ],
-    "rights_status": "unknown",
+    "rights_status": "reusable",
     "figures": [],
     "figure_status": "rights_unknown",
+    "first_seen": "2026-12-11T11:21:30+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "publication_links": [
+      {
+        "relation": "has-preprint",
+        "id": "10.48550/arXiv.2603.21997",
+        "id_type": "doi"
+      }
+    ],
     "citation_authors": [
       "Lenske, H.",
       "Cappuzzello, F.",
@@ -528,18 +530,19 @@
     "publisher": "American Physical Society (APS)",
     "publisher_url": "https://link.aps.org/doi/10.1103/fyv5-zmx4",
     "citation_metadata_checked": true,
-    "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "fe3fa6dad30f8ed7745d8014a5747d8af2f9c73c45695caf2e11559aee3fa186",
-    "record_aliases": [],
+    "record_aliases": [
+      "3b6340ce4bd47beb"
+    ],
     "arxiv_url": "https://arxiv.org/abs/2603.21997",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2603.21997",
     "abstract_source_type": "journal",
     "figure_enrichment": "",
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
-      "dd1cb19430c7912e": "fe3fa6dad30f8ed7745d8014a5747d8af2f9c73c45695caf2e11559aee3fa186"
+      "dd1cb19430c7912e": "fe3fa6dad30f8ed7745d8014a5747d8af2f9c73c45695caf2e11559aee3fa186",
+      "3b6340ce4bd47beb": "272cb8c75e1413ef9f7a2184504e0080a734362896dca6d8706ab49e34931993"
     },
     "versions": [
       {
@@ -574,12 +577,35 @@
         "citation_metadata_checked": true,
         "translation_source_hash": "fe3fa6dad30f8ed7745d8014a5747d8af2f9c73c45695caf2e11559aee3fa186",
         "pdf_url": "https://arxiv.org/pdf/2603.21997"
+      },
+      {
+        "id": "3b6340ce4bd47beb",
+        "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
+        "abstract": "Lepton number violating (LNV) $A(e^-,e^+)X$ double charge exchange (LDCE) reactions on nuclei at accelerator facilities with multi-GeV beams are proposed as a probe for physics beyond the Standard Model (BSM). A second order formalism is presented including LNV dynamics by the left-right symmetric model (LRSM). For practical studies a phenomenological model is used to estimate LDCE cross sections numerically. Sizable cross sections are predicted for multi-GeV beam energies. LDCE reactions proceed preferentially by the energy-momentum dependent left-right mixing terms. While Majorana mass terms are negligible for light neutrinos, they may become sizable for heavy neutral leptons at higher beam energies. In the ~10 GeV region inclusive total LDCE cross sections of about $100\\times|\\Gamma_{BSM}|^2$~fb in units of the BSM vertices are predicted, increasing strongly with energy and target mass. LDCE experiments seem to be feasible with existing equipment under full laboratory control and free of the constraints imposed on decay or capture experiments of nuclear and hadronic systems.",
+        "abstract_source": "arXiv RSS",
+        "authors": [
+          "H. Lenske",
+          "F. Cappuzzello",
+          "A. Spatafora"
+        ],
+        "published": "2026-12-15",
+        "updated": "2026-12-15",
+        "source": "arXiv nucl-th",
+        "source_short": "nucl-th",
+        "source_type": "preprint",
+        "arxiv_id": "2603.21997",
+        "url": "https://arxiv.org/abs/2603.21997",
+        "pdf_url": "https://arxiv.org/pdf/2603.21997",
+        "translation_source_hash": "272cb8c75e1413ef9f7a2184504e0080a734362896dca6d8706ab49e34931993"
       }
     ],
     "journal_published": "2026-12-10",
     "merge_evidence": [
-      "record-id"
-    ]
+      "record-id",
+      "arxiv-id"
+    ],
+    "preprint_published": "2026-12-15",
+    "publication_status": "published"
   },
   {
     "id": "bd0681e3e5269bf2",
@@ -699,7 +725,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/3rxj-2hpp",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-24T00:11:45+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "history_month": "2026-10",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -807,7 +833,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/4wg7-vjj3",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-03T03:15:49+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -849,6 +875,237 @@
     "merge_evidence": [
       "record-id"
     ]
+  },
+  {
+    "id": "5079d25075eadf60",
+    "type": "paper",
+    "title": "High-Density Ultracold Neutron Source for Low-Energy Particle Physics Experiments",
+    "abstract": "SuperSUN, a new superthermal source of ultracold neutrons (UCNs) at the Institut Laue-Langevin, exploits inelastic scattering of neutrons in isotopically pure superfluid He 4 at temperatures below 0.6 K. For the first time, continuous operation with an intense broad-spectrum cold neutron beam is demonstrated over 60 days. We observe continuous UCN extraction rates of 21 000 s − 1 , and storage in the source with saturated density 273 cm − 3 . The low-energy UCN spectrum is alterable via accumulation and holding delays, opening new possibilities in fundamental and applied physics.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "Skyler Degenkolb",
+      "Estelle Chanel",
+      "Simon Baudoin",
+      "Marie-Hélène Baurand",
+      "Douglas H. Beck",
+      "Juliette Blé",
+      "Eric Bourgeat-Lami",
+      "Zeus Castillo",
+      "Peter Fierlinger",
+      "Hanno Filter-Pieler",
+      "Maurits van der Grinten",
+      "Thomas Hepworth",
+      "Tobias Jenke",
+      "Michael Jentschel",
+      "Victorien Joyet",
+      "Eddy Lelièvre-Berna",
+      "Husain Manasawala",
+      "Thomas Neulinger",
+      "Ulrich Schmidt",
+      "Kseniia Svirina",
+      "Xavier Tonon",
+      "Oliver Zimmer"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "source": "Physical Review Letters",
+    "source_short": "PRL",
+    "source_type": "journal",
+    "doi": "10.1103/r7s2-rsgb",
+    "arxiv_id": "2504.13030",
+    "url": "https://doi.org/10.1103/r7s2-rsgb",
+    "pdf_url": "https://arxiv.org/pdf/2504.13030",
+    "categories": [
+      "nuclear-reactions",
+      "particle-cross"
+    ],
+    "tags": [
+      "inelastic scattering",
+      "particle physics"
+    ],
+    "primary_topic": "nuclear-reactions",
+    "methods": [
+      "review"
+    ],
+    "classification_confidence": 0.64,
+    "classification_evidence": [
+      "inelastic scattering",
+      "particle physics"
+    ],
+    "importance": 70,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +18",
+      "跨领域关联 +2",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://link.aps.org/licenses/aps-default-license",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Degenkolb, Skyler",
+      "Chanel, Estelle",
+      "Baudoin, Simon",
+      "Baurand, Marie-Hélène",
+      "Beck, Douglas H.",
+      "Blé, Juliette",
+      "Bourgeat-Lami, Eric",
+      "Castillo, Zeus",
+      "Fierlinger, Peter",
+      "Filter-Pieler, Hanno",
+      "van der Grinten, Maurits",
+      "Hepworth, Thomas",
+      "Jenke, Tobias",
+      "Jentschel, Michael",
+      "Joyet, Victorien",
+      "Lelièvre-Berna, Eddy",
+      "Manasawala, Husain",
+      "Neulinger, Thomas",
+      "Schmidt, Ulrich",
+      "Svirina, Kseniia",
+      "Tonon, Xavier",
+      "Zimmer, Oliver"
+    ],
+    "journal_abbrev": "Phys. Rev. Lett.",
+    "volume": "137",
+    "issue": "25",
+    "pages": "255001",
+    "numpages": "",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/r7s2-rsgb",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-10-08T01:30:34+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "publisher_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-10-23T00:21:25+00:00",
+      "source": "Publisher",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/r7s2-rsgb"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "ready",
+      "checked_at": "2026-11-09T01:22:03+00:00",
+      "source": "OpenAlex"
+    },
+    "semantic_scholar_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-10-08T01:30:34+00:00",
+      "source": "Semantic Scholar"
+    },
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-10-08T01:30:34+00:00",
+      "source": "INSPIRE"
+    },
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "Semantic Scholar",
+      "INSPIRE"
+    ],
+    "summary": "",
+    "content": "",
+    "history_month": "2026-10",
+    "record_aliases": [],
+    "abstract_source_type": "journal",
+    "publication_links": [
+      {
+        "relation": "has-preprint",
+        "id": "10.48550/arXiv.2504.13030",
+        "id_type": "doi"
+      }
+    ],
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "5079d25075eadf60": "1b782e4add5de660c48346f35c737ea5d35aeff32cf1ba663fb3c421ef38afbf"
+    },
+    "merge_evidence": [
+      "record-id"
+    ],
+    "translation_source_hash": "67bd0b8f551468c1d8b2312c173801e057087efc21254336a811f81bcf8bfcc2",
+    "arxiv_url": "https://arxiv.org/abs/2504.13030",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2504.13030",
+    "versions": [
+      {
+        "id": "5079d25075eadf60",
+        "title": "High-Density Ultracold Neutron Source for Low-Energy Particle Physics Experiments",
+        "abstract": "SuperSUN, a new superthermal source of ultracold neutrons (UCNs) at the Institut Laue-Langevin, exploits inelastic scattering of neutrons in isotopically pure superfluid He 4 at temperatures below 0.6 K. For the first time, continuous operation with an intense broad-spectrum cold neutron beam is demonstrated over 60 days. We observe continuous UCN extraction rates of 21 000 s − 1 , and storage in the source with saturated density 273 cm − 3 . The low-energy UCN spectrum is alterable via accumulation and holding delays, opening new possibilities in fundamental and applied physics.",
+        "abstract_source": "Crossref",
+        "authors": [
+          "Skyler Degenkolb",
+          "Estelle Chanel",
+          "Simon Baudoin",
+          "Marie-Hélène Baurand",
+          "Douglas H. Beck",
+          "Juliette Blé",
+          "Eric Bourgeat-Lami",
+          "Zeus Castillo",
+          "Peter Fierlinger",
+          "Hanno Filter-Pieler",
+          "Maurits van der Grinten",
+          "Thomas Hepworth",
+          "Tobias Jenke",
+          "Michael Jentschel",
+          "Victorien Joyet",
+          "Eddy Lelièvre-Berna",
+          "Husain Manasawala",
+          "Thomas Neulinger",
+          "Ulrich Schmidt",
+          "Kseniia Svirina",
+          "Xavier Tonon",
+          "Oliver Zimmer"
+        ],
+        "citation_authors": [
+          "Degenkolb, Skyler",
+          "Chanel, Estelle",
+          "Baudoin, Simon",
+          "Baurand, Marie-Hélène",
+          "Beck, Douglas H.",
+          "Blé, Juliette",
+          "Bourgeat-Lami, Eric",
+          "Castillo, Zeus",
+          "Fierlinger, Peter",
+          "Filter-Pieler, Hanno",
+          "van der Grinten, Maurits",
+          "Hepworth, Thomas",
+          "Jenke, Tobias",
+          "Jentschel, Michael",
+          "Joyet, Victorien",
+          "Lelièvre-Berna, Eddy",
+          "Manasawala, Husain",
+          "Neulinger, Thomas",
+          "Schmidt, Ulrich",
+          "Svirina, Kseniia",
+          "Tonon, Xavier",
+          "Zimmer, Oliver"
+        ],
+        "published": "2026-12-15",
+        "updated": "2026-12-15",
+        "source": "Physical Review Letters",
+        "source_short": "PRL",
+        "source_type": "journal",
+        "doi": "10.1103/r7s2-rsgb",
+        "url": "https://doi.org/10.1103/r7s2-rsgb",
+        "journal_abbrev": "Phys. Rev. Lett.",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/r7s2-rsgb",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "67bd0b8f551468c1d8b2312c173801e057087efc21254336a811f81bcf8bfcc2",
+        "arxiv_id": "2504.13030",
+        "volume": "137",
+        "issue": "25",
+        "pages": "255001"
+      }
+    ],
+    "journal_published": "2026-12-15"
   },
   {
     "id": "1261b88301a9ae80",
@@ -937,7 +1194,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005711",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -1020,193 +1277,6 @@
     ]
   },
   {
-    "id": "7e54ca2771a33ec2",
-    "type": "paper",
-    "title": "First Evidence of Neutrino Absorption on Argon Using B 8 Solar Neutrinos in DEAP-3600",
-    "abstract": "We report experimental evidence for electron neutrino charged-current interactions (neutrino absorption, CC~ ν e ) from 8 B solar neutrinos on 40 Ar using an exposure of (7.29 ± 0.05)~tonne ⋅ years in the DEAP-3600 detector. A region of interest (ROI) of 10.5–13.0~MeV reconstructed energy calibrated on single-peak events, corresponding to incident neutrino energy in 12.0–14.5~MeV, is used for this measurement. We observe 5 single-peak and 1 double-peak neutrino-like events consistent with the 8 B solar neutrino energy spectrum in the ROI after correcting for nonlinearities in the detector response at high energies. With an expected background of 0.48 − 0.15 + 0.16 events, the background-only hypothesis is rejected at 4.0~ σ . We report an energy-averaged cross section of ( 4.0 − 1.6 + 2.0 ( s t a t ) − 0.7 + 0.8 ( s y s ) ) × 10 − 41 c m 2 in the ROI for the CC~ ν e signal, a factor ( 2.4 − 1.0 + 1.3 ) higher than predicted by Bhattacharya, Goodman and Garc´ia (2009).",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "P. Adhikari",
-      "P.-A. Amaudruz",
-      "D. J. Auty",
-      "M. Batygov",
-      "B. Beltran",
-      "M. A. Bigentini",
-      "C. E. Bina",
-      "W. Bonivento",
-      "M. G. Boulay",
-      "J. Brachman",
-      "B. Broerman",
-      "J. F. Bueno",
-      "M. Cadeddu",
-      "B. Cai",
-      "M. Cárdenas-Montes",
-      "N. Cargioli",
-      "S. Cavuoti",
-      "S. Choudhary",
-      "B. T. Cleveland",
-      "R. Crampton",
-      "S. Daugherty",
-      "P. Di Stefano",
-      "G. Dolganov",
-      "L. Doria",
-      "F. A. Duncan",
-      "M. Dunford",
-      "E. Ellingwood",
-      "A. Erlandson",
-      "S. S. Farahani",
-      "N. Fatemighomi",
-      "L. Ferro",
-      "G. Fiorillo",
-      "R. J. Ford",
-      "A. Garai",
-      "P. García Abia",
-      "S. Garg",
-      "P. Giampa",
-      "D. Goeldi",
-      "P. Gorel",
-      "K. Graham"
-    ],
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "source": "Physical Review Letters",
-    "source_short": "PRL",
-    "source_type": "journal",
-    "doi": "10.1103/ss4t-vqxr",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1103/ss4t-vqxr",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "detector response",
-      "neutrino"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental",
-      "review"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "detector response",
-      "neutrino"
-    ],
-    "importance": 69,
-    "score_reasons": [
-      "来源权重 +48",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://link.aps.org/licenses/aps-default-license",
-      "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Adhikari, P.",
-      "Amaudruz, P.-A.",
-      "Auty, D. J.",
-      "Batygov, M.",
-      "Beltran, B.",
-      "Bigentini, M. A.",
-      "Bina, C. E.",
-      "Bonivento, W.",
-      "Boulay, M. G.",
-      "Brachman, J.",
-      "Broerman, B.",
-      "Bueno, J. F.",
-      "Cadeddu, M.",
-      "Cai, B.",
-      "Cárdenas-Montes, M.",
-      "Cargioli, N.",
-      "Cavuoti, S.",
-      "Choudhary, S.",
-      "Cleveland, B. T.",
-      "Crampton, R.",
-      "Daugherty, S.",
-      "Di Stefano, P.",
-      "Dolganov, G.",
-      "Doria, L.",
-      "Duncan, F. A.",
-      "Dunford, M.",
-      "Ellingwood, E.",
-      "Erlandson, A.",
-      "Farahani, S. S.",
-      "Fatemighomi, N.",
-      "Ferro, L.",
-      "Fiorillo, G.",
-      "Ford, R. J.",
-      "Garai, A.",
-      "García Abia, P.",
-      "Garg, S.",
-      "Giampa, P.",
-      "Goeldi, D.",
-      "Gorel, P.",
-      "Graham, K."
-    ],
-    "journal_abbrev": "Phys. Rev. Lett.",
-    "volume": "137",
-    "issue": "23",
-    "pages": "231001",
-    "numpages": "",
-    "publisher": "American Physical Society (APS)",
-    "publisher_url": "https://link.aps.org/doi/10.1103/ss4t-vqxr",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-09-26T00:19:26+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
-    "history_month": "2026-11",
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-10-11T00:37:58+00:00",
-      "source": "Publisher",
-      "url": "https://journals.aps.org/prl/accepted/10.1103/ss4t-vqxr"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-11-26T03:54:29+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-10-27T01:03:10+00:00",
-      "source": "INSPIRE"
-    },
-    "summary": "",
-    "content": "",
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-10-29T01:29:13+00:00",
-      "source": "Semantic Scholar"
-    },
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "7e54ca2771a33ec2": "eefe3e28f06074881e064dd287c31f1111f1e0938b927ba28dad79cd10eb3afe"
-    },
-    "merge_evidence": [
-      "record-id"
-    ],
-    "translation_source_hash": "a1f744045ed566747816267329d500ee049aa929d7ba7c193dceb535bae54a70"
-  },
-  {
     "id": "23a73b139cf4f184",
     "type": "paper",
     "title": "Transcription termination safeguards quiescent chromatin for faithful cell-cycle reentry",
@@ -1270,7 +1340,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei0720",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-12T11:40:43+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "cd27fd15255c69ccca8a3ae9e03ca36b16f8a11ffd3f5a854c4c2c3301941192",
     "record_aliases": [],
@@ -1395,7 +1465,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005152",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -1547,7 +1617,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005917",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -1701,7 +1771,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005358",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -1786,7 +1856,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-08-08T00:07:32+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_status": "full",
     "abstract_source": "INSPIRE",
     "primary_topic": "nuclear-reactions",
@@ -1984,7 +2054,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005279",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -2086,7 +2156,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006303",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -2185,7 +2255,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006029",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -2296,7 +2366,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006133",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -2427,7 +2497,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-06T02:01:34+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "cbd51b16426f78da386e89877c97b9096bd25f8493e659cbe936ad6c69991615",
     "arxiv_publication_checked": "2026-11-29T02:46:39+00:00",
@@ -2723,7 +2793,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005772",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -2851,7 +2921,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226004973",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3030,7 +3100,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005899",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3179,7 +3249,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005292",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3263,7 +3333,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-08-08T00:07:32+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_status": "full",
     "abstract_source": "OpenAlex",
     "primary_topic": "detectors-daq",
@@ -3409,7 +3479,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600519X",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3527,7 +3597,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005462",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3699,7 +3769,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226004936",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3797,7 +3867,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005784",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3884,7 +3954,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005905",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -3995,7 +4065,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006248",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -4105,7 +4175,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005723",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -4286,7 +4356,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600608X",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -4383,7 +4453,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005826",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -4502,7 +4572,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005887",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -4676,7 +4746,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/y4fg-ltwl",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-24T00:11:45+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "history_month": "2026-10",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -4944,7 +5014,7 @@
     "publisher_url": "https://www.nature.com/articles/s41567-026-03535-6",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-05T03:16:43+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "publisher_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-05T03:16:43+00:00",
@@ -5037,7 +5107,7 @@
     "publisher_url": "https://www.nature.com/articles/s42005-026-02977-x",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "60a139f05e54c7a33d761cde0ee7cee1884b674ae8146a4a3144752562ce5cec",
     "record_aliases": [],
@@ -5050,292 +5120,6 @@
     "merge_evidence": [
       "record-id"
     ]
-  },
-  {
-    "id": "e557d35eb96342f7",
-    "type": "paper",
-    "title": "Evidence for Parton Energy Loss in Oxygen-Oxygen Collisions at s NN = 5.36 TeV",
-    "abstract": "Ultrarelativistic heavy-ion collisions create a hot and dense medium of deconfined quarks and gluons, the quark-gluon plasma, in which parton energy loss (“jet quenching”) is a key probe of hot medium properties. While parton energy loss has been firmly established in large systems such as Pb-Pb and Au-Au collisions, no unambiguous direct evidence exists in smaller systems such as high-multiplicity p-Pb and pp collisions. To probe the onset of parton energy loss at intermediate system size, measurements of neutral-pion production are presented in this Letter for oxygen-oxygen (OO) and proton-oxygen collisions recorded with the ALICE detector in July 2025, relative to a pp baseline. The nuclear modification factor R OO is suppressed relative to unity with a transverse-momentum dependence similar to that observed in Pb-Pb collisions, consistent with a previous CMS measurement in OO collisions with charged particles. As R OO contains contributions from both cold and hot nuclear matter effects, R pO is also presented in order to constrain cold nuclear matter (CNM) contributions. R pO is found to be compatible with unity, indicating that CNM effects alone cannot account for the suppression observed in R OO . Final-state effects are isolated using the measured double ratio R OO / R pO 2 , which largely cancels CNM contributions and exhibits a significant suppression relative to expectations without energy loss at a 4.9 σ level. Theoretical models incorporating parton energy loss via different mechanisms predict a significant suppression of the R OO / R pO 2 relative to unity, consistent with the data. These findings establish parton energy loss in OO collisions, extending experimental evidence for jet quenching to the smallest nuclear system studied to date.",
-    "abstract_status": "full",
-    "abstract_source": "Crossref",
-    "authors": [
-      "D. A. H. Abdallah",
-      "I. J. Abualrob",
-      "S. Acharya",
-      "K. Agarwal",
-      "G. Aglieri Rinella",
-      "L. Aglietta",
-      "N. Agrawal",
-      "Z. Ahammed",
-      "S. Ahmad",
-      "Z. Akbar",
-      "V. Akishina",
-      "M. Al-Turany",
-      "B. Alessandro",
-      "A. R. Alfarasyi",
-      "R. Alfaro Molina",
-      "B. Ali",
-      "A. Alici",
-      "J. Alme",
-      "G. Alocco",
-      "T. Alt",
-      "I. Altsybeev",
-      "C. Andrei",
-      "N. Andreou",
-      "A. Andronic",
-      "M. Angeletti",
-      "V. Anguelov",
-      "F. Antinori",
-      "P. Antonioli",
-      "N. Apadula",
-      "H. Appelshäuser",
-      "S. Arcelli",
-      "R. Arnaldi",
-      "I. C. Arsene",
-      "M. Arslandok",
-      "A. Augustinus",
-      "R. Averbeck",
-      "M. D. Azmi",
-      "B. Kong",
-      "H. Baba",
-      "A. R. J. Babu"
-    ],
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "source": "Physical Review Letters",
-    "source_short": "PRL",
-    "source_type": "journal",
-    "doi": "10.1103/d4vl-88fl",
-    "arxiv_id": "2606.19967",
-    "publication_links": [
-      {
-        "relation": "has-preprint",
-        "id": "10.48550/arXiv.2606.19967",
-        "id_type": "doi"
-      }
-    ],
-    "url": "https://doi.org/10.1103/d4vl-88fl",
-    "pdf_url": "https://arxiv.org/pdf/2606.19967",
-    "categories": [
-      "high-energy-nuclear",
-      "nuclear-general",
-      "particle-cross"
-    ],
-    "tags": [
-      "quark-gluon plasma",
-      "ALICE",
-      "jet quenching",
-      "nuclear matter",
-      "nuclear system",
-      "CMS"
-    ],
-    "primary_topic": "high-energy-nuclear",
-    "methods": [
-      "experimental",
-      "theoretical",
-      "review"
-    ],
-    "classification_confidence": 0.96,
-    "classification_evidence": [
-      "quark-gluon plasma",
-      "ALICE",
-      "jet quenching",
-      "nuclear matter",
-      "nuclear system",
-      "CMS"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +48",
-      "核物理研究侧重 +9",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Abdallah, D. A. H.",
-      "Abualrob, I. J.",
-      "Acharya, S.",
-      "Agarwal, K.",
-      "Aglieri Rinella, G.",
-      "Aglietta, L.",
-      "Agrawal, N.",
-      "Ahammed, Z.",
-      "Ahmad, S.",
-      "Akbar, Z.",
-      "Akishina, V.",
-      "Al-Turany, M.",
-      "Alessandro, B.",
-      "Alfarasyi, A. R.",
-      "Alfaro Molina, R.",
-      "Ali, B.",
-      "Alici, A.",
-      "Alme, J.",
-      "Alocco, G.",
-      "Alt, T.",
-      "Altsybeev, I.",
-      "Andrei, C.",
-      "Andreou, N.",
-      "Andronic, A.",
-      "Angeletti, M.",
-      "Anguelov, V.",
-      "Antinori, F.",
-      "Antonioli, P.",
-      "Apadula, N.",
-      "Appelshäuser, H.",
-      "Arcelli, S.",
-      "Arnaldi, R.",
-      "Arsene, I. C.",
-      "Arslandok, M.",
-      "Augustinus, A.",
-      "Averbeck, R.",
-      "Azmi, M. D.",
-      "Kong, B.",
-      "Baba, H.",
-      "Babu, A. R. J."
-    ],
-    "journal_abbrev": "Phys. Rev. Lett.",
-    "volume": "137",
-    "issue": "23",
-    "pages": "231901",
-    "numpages": "",
-    "publisher": "American Physical Society (APS)",
-    "publisher_url": "https://link.aps.org/doi/10.1103/d4vl-88fl",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
-    "history_month": "2026-11",
-    "abstract_checked_sources": [],
-    "record_aliases": [],
-    "arxiv_url": "https://arxiv.org/abs/2606.19967",
-    "arxiv_pdf_url": "https://arxiv.org/pdf/2606.19967",
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "e557d35eb96342f7": "476e71b074836b479ed796ae5931d0582a96729d600647f3c64de7c5b536a575"
-    },
-    "versions": [
-      {
-        "id": "e557d35eb96342f7",
-        "title": "Evidence for Parton Energy Loss in Oxygen-Oxygen Collisions at s NN = 5.36 TeV",
-        "abstract": "Ultrarelativistic heavy-ion collisions create a hot and dense medium of deconfined quarks and gluons, the quark-gluon plasma, in which parton energy loss (“jet quenching”) is a key probe of hot medium properties. While parton energy loss has been firmly established in large systems such as Pb-Pb and Au-Au collisions, no unambiguous direct evidence exists in smaller systems such as high-multiplicity p-Pb and pp collisions. To probe the onset of parton energy loss at intermediate system size, measurements of neutral-pion production are presented in this Letter for oxygen-oxygen (OO) and proton-oxygen collisions recorded with the ALICE detector in July 2025, relative to a pp baseline. The nuclear modification factor R OO is suppressed relative to unity with a transverse-momentum dependence similar to that observed in Pb-Pb collisions, consistent with a previous CMS measurement in OO collisions with charged particles. As R OO contains contributions from both cold and hot nuclear matter effects, R pO is also presented in order to constrain cold nuclear matter (CNM) contributions. R pO is found to be compatible with unity, indicating that CNM effects alone cannot account for the suppression observed in R OO . Final-state effects are isolated using the measured double ratio R OO / R pO 2 , which largely cancels CNM contributions and exhibits a significant suppression relative to expectations without energy loss at a 4.9 σ level. Theoretical models incorporating parton energy loss via different mechanisms predict a significant suppression of the R OO / R pO 2 relative to unity, consistent with the data. These findings establish parton energy loss in OO collisions, extending experimental evidence for jet quenching to the smallest nuclear system studied to date.",
-        "abstract_source": "Crossref",
-        "authors": [
-          "D. A. H. Abdallah",
-          "I. J. Abualrob",
-          "S. Acharya",
-          "K. Agarwal",
-          "G. Aglieri Rinella",
-          "L. Aglietta",
-          "N. Agrawal",
-          "Z. Ahammed",
-          "S. Ahmad",
-          "Z. Akbar",
-          "V. Akishina",
-          "M. Al-Turany",
-          "B. Alessandro",
-          "A. R. Alfarasyi",
-          "R. Alfaro Molina",
-          "B. Ali",
-          "A. Alici",
-          "J. Alme",
-          "G. Alocco",
-          "T. Alt",
-          "I. Altsybeev",
-          "C. Andrei",
-          "N. Andreou",
-          "A. Andronic",
-          "M. Angeletti",
-          "V. Anguelov",
-          "F. Antinori",
-          "P. Antonioli",
-          "N. Apadula",
-          "H. Appelshäuser",
-          "S. Arcelli",
-          "R. Arnaldi",
-          "I. C. Arsene",
-          "M. Arslandok",
-          "A. Augustinus",
-          "R. Averbeck",
-          "M. D. Azmi",
-          "B. Kong",
-          "H. Baba",
-          "A. R. J. Babu"
-        ],
-        "citation_authors": [
-          "Abdallah, D. A. H.",
-          "Abualrob, I. J.",
-          "Acharya, S.",
-          "Agarwal, K.",
-          "Aglieri Rinella, G.",
-          "Aglietta, L.",
-          "Agrawal, N.",
-          "Ahammed, Z.",
-          "Ahmad, S.",
-          "Akbar, Z.",
-          "Akishina, V.",
-          "Al-Turany, M.",
-          "Alessandro, B.",
-          "Alfarasyi, A. R.",
-          "Alfaro Molina, R.",
-          "Ali, B.",
-          "Alici, A.",
-          "Alme, J.",
-          "Alocco, G.",
-          "Alt, T.",
-          "Altsybeev, I.",
-          "Andrei, C.",
-          "Andreou, N.",
-          "Andronic, A.",
-          "Angeletti, M.",
-          "Anguelov, V.",
-          "Antinori, F.",
-          "Antonioli, P.",
-          "Apadula, N.",
-          "Appelshäuser, H.",
-          "Arcelli, S.",
-          "Arnaldi, R.",
-          "Arsene, I. C.",
-          "Arslandok, M.",
-          "Augustinus, A.",
-          "Averbeck, R.",
-          "Azmi, M. D.",
-          "Kong, B.",
-          "Baba, H.",
-          "Babu, A. R. J."
-        ],
-        "published": "2026-11-30",
-        "updated": "2026-11-30",
-        "source": "Physical Review Letters",
-        "source_short": "PRL",
-        "source_type": "journal",
-        "doi": "10.1103/d4vl-88fl",
-        "arxiv_id": "2606.19967",
-        "url": "https://doi.org/10.1103/d4vl-88fl",
-        "journal_abbrev": "Phys. Rev. Lett.",
-        "volume": "137",
-        "issue": "23",
-        "pages": "231901",
-        "publisher": "American Physical Society (APS)",
-        "publisher_url": "https://link.aps.org/doi/10.1103/d4vl-88fl",
-        "citation_metadata_checked": true,
-        "translation_source_hash": "476e71b074836b479ed796ae5931d0582a96729d600647f3c64de7c5b536a575",
-        "pdf_url": "https://arxiv.org/pdf/2606.19967"
-      }
-    ],
-    "journal_published": "2026-11-30",
-    "merge_evidence": [
-      "record-id"
-    ],
-    "translation_source_hash": "476e71b074836b479ed796ae5931d0582a96729d600647f3c64de7c5b536a575"
   },
   {
     "id": "f1353b4f3b203f4e",
@@ -5422,7 +5206,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80211-6",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-13T09:24:30+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "ae667b3c92978f432783929700de7a0d565b90b787e80b9eb1bde8d5f77a0708",
     "record_aliases": [],
@@ -5506,7 +5290,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005991",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -5575,7 +5359,7 @@
       "完整摘要 +2"
     ],
     "first_seen": "2026-08-08T00:07:32+08:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "abstract_status": "full",
     "abstract_source": "INSPIRE",
     "primary_topic": "detectors-daq",
@@ -5746,7 +5530,7 @@
     "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005875",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-14T09:48:49+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
     "openalex_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-01T10:20:46+00:00",
@@ -5768,6 +5552,111 @@
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
       "be923471f162620e": "60d835f95e3479816ca650603234247584451aaf088f706e153897a0aa3f4893"
+    },
+    "merge_evidence": [
+      "record-id"
+    ]
+  },
+  {
+    "id": "1b7152536c5fbe9b",
+    "type": "paper",
+    "title": "Rapid neutron and gamma-ray source localization using machine learning",
+    "abstract": "Rapid localization of radiation sources is critical for applications including nuclear emergency response, safeguards, and security. However, conventional imaging systems such as neutron scatter cameras and Compton cameras depend on rare coincidence events, which often result in long acquisition times. In this work, we address the challenge of rapid source localization by developing a machine learning approach to predict the direction of a single radiation source using only count rates from an array of neutron and gamma-ray detectors. The proposed model is a full y connected neural network (FCNN) trained using Monte Carlo simulation data from a 252 Cf source. The model hyperparameters are optimized with a small set of routine 252 Cf measurements. We benchmarked the performance of the trained and optimized machine learning model using additional 252 Cf , 137 Cs , and PuBe measurements under laboratory conditions with varying source-detector configurations. For these measurements, the machine learning model achieved a mean localization error smaller than 30° with 3 × 1 0 3 system counts, corresponding to 8 s measurement time for the imaging system used in this work. In this low-statistics regime, the method outperformed traditional scatter-based imaging by more than 75% in localization accuracy for the evaluated measurement configurations. These results demonstrate that a machine learning-based approach can significantly reduce the time required for accurate single-source localization, providing a robust and computationally efficient alternative to traditional imaging systems in time-critical nuclear security and emergency response scenarios.",
+    "abstract_status": "full",
+    "abstract_source": "OpenAlex",
+    "authors": [
+      "Dhruv Garg",
+      "David Breitenmoser",
+      "Oskari Pakari",
+      "Ricardo Lopez",
+      "Shaun D. Clarke",
+      "Sara A. Pozzi"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "source": "Nuclear Instruments and Methods in Physics Research A",
+    "source_short": "NIMA",
+    "source_type": "journal",
+    "doi": "10.1016/j.nima.2026.171815",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1016/j.nima.2026.171815",
+    "pdf_url": "",
+    "categories": [
+      "detectors-daq",
+      "ai-science"
+    ],
+    "tags": [
+      "machine learning",
+      "neural network"
+    ],
+    "primary_topic": "detectors-daq",
+    "methods": [
+      "experimental",
+      "theoretical"
+    ],
+    "classification_confidence": 0.64,
+    "classification_evidence": [
+      "machine learning",
+      "neural network"
+    ],
+    "importance": 61,
+    "score_reasons": [
+      "来源权重 +40",
+      "核物理研究侧重 +17",
+      "跨领域关联 +2",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "https://www.elsevier.com/legal/tdmrep-license",
+      "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Garg, Dhruv",
+      "Breitenmoser, David",
+      "Pakari, Oskari",
+      "Lopez, Ricardo",
+      "Clarke, Shaun D.",
+      "Pozzi, Sara A."
+    ],
+    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+    "volume": "1092",
+    "issue": "",
+    "pages": "171815",
+    "numpages": "",
+    "publisher": "Elsevier BV",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005413",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-01T10:20:46+00:00",
+    "last_seen": "2026-12-15T15:54:40+00:00",
+    "publisher_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-01T10:20:46+00:00",
+      "source": "Publisher",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005413"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "ready",
+      "checked_at": "2026-12-01T10:20:46+00:00",
+      "source": "OpenAlex"
+    },
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex"
+    ],
+    "translation_source_hash": "099581b60bc22b3515995042f8e2378198d6bc6b67df8880eb2fb09ecda354db",
+    "record_aliases": [],
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "1b7152536c5fbe9b": "099581b60bc22b3515995042f8e2378198d6bc6b67df8880eb2fb09ecda354db"
     },
     "merge_evidence": [
       "record-id"
