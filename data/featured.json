@@ -153,7 +153,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-79731-y",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-04T10:54:14+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "publisher_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-04T10:54:14+00:00",
@@ -324,7 +324,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/gl6b-2lbg",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "35204eef270426b7103304873a774fb0cb1d32cb02dd9cfb771a20d7cbe147c8",
     "record_aliases": [],
@@ -451,6 +451,91 @@
     ]
   },
   {
+    "id": "b0e57418236df4eb",
+    "type": "paper",
+    "title": "Detecting traces of light-quark Yukawa couplings to the Higgs boson in fragmentation products",
+    "abstract": "We point out that Yukawa interactions of light quarks with the Higgs boson are imprinted as unique azimuthal modulations in the density of fragmentation hadrons relative to the Higgs pT. We introduce Yukawa Fragmentation Asymmetries (YFAs), interference observables that are linearly proportional to real (Standard Model) or CP-odd Yukawa couplings, respectively. The chiral suppression is lifted nonperturbatively by chiral-odd multi-hadron fragmentation functions. As a simple example process, we consider V H production with a tagged target fragmentation hadron at the HL-LHC. We find promising projected sensitivities to first and second-generation couplings while maintaining superior control over theory systematics, flavor separation, and model independence compared to present methods. Our results point to deep synergies between precision studies of confinement and the in-depth exploration of the Higgs sector.",
+    "abstract_status": "full",
+    "abstract_source": "OpenAlex",
+    "authors": [
+      "Johannes K. L. Michel"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "source": "Physical Review Letters",
+    "source_short": "PRL",
+    "source_type": "journal",
+    "doi": "10.1103/t24f-3ym7",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1103/t24f-3ym7",
+    "pdf_url": "",
+    "categories": [
+      "nuclear-reactions",
+      "high-energy-nuclear",
+      "particle-cross"
+    ],
+    "tags": [
+      "fragmentation",
+      "hadron",
+      "standard model"
+    ],
+    "primary_topic": "nuclear-reactions",
+    "methods": [
+      "theoretical",
+      "review"
+    ],
+    "classification_confidence": 0.72,
+    "classification_evidence": [
+      "fragmentation",
+      "hadron",
+      "standard model"
+    ],
+    "importance": 72,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +18",
+      "跨领域关联 +4",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://link.aps.org/licenses/aps-default-license"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Michel, Johannes K. L."
+    ],
+    "journal_abbrev": "Phys. Rev. Lett.",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "numpages": "",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/t24f-3ym7",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-16T09:41:33+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
+    "publisher_abstract_enrichment": {
+      "status": "blocked",
+      "checked_at": "2026-12-16T09:41:33+00:00",
+      "source": "Publisher",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "ready",
+      "checked_at": "2026-12-16T09:41:33+00:00",
+      "source": "OpenAlex"
+    },
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex"
+    ]
+  },
+  {
     "id": "dd1cb19430c7912e",
     "type": "paper",
     "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
@@ -509,7 +594,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "publication_links": [
       {
         "relation": "has-preprint",
@@ -725,7 +810,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/3rxj-2hpp",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-24T00:11:45+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "history_month": "2026-10",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -768,113 +853,6 @@
       "record-id"
     ],
     "translation_source_hash": "99a95081a60148c528cd783895688285cb558e89b8a04203540eb295d5e21535"
-  },
-  {
-    "id": "3af3e221ce808172",
-    "type": "paper",
-    "title": "Non-Efimovian Two-Neutron Halos with an s -Wave Core-Neutron Resonance",
-    "abstract": "We consider two-neutron halo nuclei in which the neutron core subsystem displays a resonance close to threshold. Such resonances can be generated in an effective field theory in which the scattering length and effective range are summed to all orders. We show that no three-body parameter is required to make predictions in this case and map out the universal features of such systems. We furthermore study the dependence of these universal features on the core mass. We apply our framework to the two-neutron halo nucleus [22]C.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Lucas Platter",
-      "Dam Thanh Son"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Physical Review Letters",
-    "source_short": "PRL",
-    "source_type": "journal",
-    "doi": "10.1103/4wg7-vjj3",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1103/4wg7-vjj3",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-structure"
-    ],
-    "tags": [
-      "halo nucleus"
-    ],
-    "primary_topic": "nuclear-structure",
-    "methods": [
-      "theoretical",
-      "review"
-    ],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "halo nucleus"
-    ],
-    "importance": 70,
-    "score_reasons": [
-      "来源权重 +48",
-      "核物理研究侧重 +20",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://link.aps.org/licenses/aps-default-license",
-      "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Platter, Lucas",
-      "Son, Dam Thanh"
-    ],
-    "journal_abbrev": "Phys. Rev. Lett.",
-    "volume": "137",
-    "issue": "23",
-    "pages": "232501",
-    "numpages": "",
-    "publisher": "American Physical Society (APS)",
-    "publisher_url": "https://link.aps.org/doi/10.1103/4wg7-vjj3",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-11-03T03:15:49+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "history_month": "2026-11",
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-11-11T01:40:22+00:00",
-      "source": "Publisher",
-      "url": "https://journals.aps.org/prl/accepted/10.1103/4wg7-vjj3"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-03T21:18:11+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-11-03T03:15:49+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-11-03T03:15:49+00:00",
-      "source": "INSPIRE"
-    },
-    "summary": "",
-    "content": "",
-    "translation_source_hash": "d64ec4be345a91ede1387744a860bfd23b8cf4ef00af76e9b01a361d71338a86",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "3af3e221ce808172": "7fd7119a3f8295e8c4e169b5dac3c73f2cbb54e52a67c054b47f1fa9c252ca3f"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
   },
   {
     "id": "5079d25075eadf60",
@@ -982,7 +960,14 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/r7s2-rsgb",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-08T01:30:34+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
+    "history_month": "2026-10",
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "Semantic Scholar",
+      "INSPIRE"
+    ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-10-23T00:21:25+00:00",
@@ -1004,15 +989,8 @@
       "checked_at": "2026-10-08T01:30:34+00:00",
       "source": "INSPIRE"
     },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
     "summary": "",
     "content": "",
-    "history_month": "2026-10",
     "record_aliases": [],
     "abstract_source_type": "journal",
     "publication_links": [
@@ -1102,179 +1080,11 @@
         "arxiv_id": "2504.13030",
         "volume": "137",
         "issue": "25",
-        "pages": "255001"
+        "pages": "255001",
+        "pdf_url": "https://arxiv.org/pdf/2504.13030"
       }
     ],
     "journal_published": "2026-12-15"
-  },
-  {
-    "id": "1261b88301a9ae80",
-    "type": "paper",
-    "title": "Environmental stabilization of perfect-crystal neutron interferometry using a large vacuum chamber with cryogenic sample access",
-    "abstract": "Perfect-crystal neutron interferometry has been a useful tool in measuring nuclear-interactions, probing fundamental physics, and exploring quantum phenomenon. Historically, neutron interferometry experiments have been carried out at room temperature and standard atmospheric pressure. However, neutron interferometry is sensitive to changes in the local environment, especially thermal gradients across the crystal, resulting in phase drifts and systematic uncertainty. A need for measurements performed in different sample environments compound these issues. Fortunately, the use of a vacuum chamber has been shown to be an effective method of environmental isolation for perfect-crystal neutron interferometers. A large volume, highly versatile vacuum chamber has been installed at the Neutron Interferometry and Optics Facility at the NIST Center for Neutron Research to isolate interferometry from local temperature and pressure deviations as well as allowing for the introduction of cryogenically cooled samples. The prospect of incorporating a cryostat within a neutron interferometer opens up new areas of investigation, such as superconductivity. In addition to describing the vacuum chamber, we report on the first measurement of a cryogenic-cooled sample by a neutron interferometer. For this demonstration contrast was measured with a Ni 60 Cu 40 sample between 4K to 300K.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "R. Valdillez",
-      "D.G. Cory",
-      "R.W. Haun",
-      "B. Heacock",
-      "C. Heikes",
-      "S.F. Hoogerheide",
-      "M.G. Huber",
-      "T. Mineeva",
-      "J.W. Paster",
-      "D. Sarenac",
-      "D.A. Pushin",
-      "A.R. Young"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171845",
-    "arxiv_id": "2605.18874",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171845",
-    "pdf_url": "https://arxiv.org/pdf/2605.18874",
-    "categories": [
-      "detectors-daq",
-      "frontiers"
-    ],
-    "tags": [
-      "quantum"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "quantum"
-    ],
-    "importance": 69,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "突破性表述 +8",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://www.elsevier.com/open-access/userlicense/1.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Valdillez, R.",
-      "Cory, D.G.",
-      "Haun, R.W.",
-      "Heacock, B.",
-      "Heikes, C.",
-      "Hoogerheide, S.F.",
-      "Huber, M.G.",
-      "Mineeva, T.",
-      "Paster, J.W.",
-      "Sarenac, D.",
-      "Pushin, D.A.",
-      "Young, A.R."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171845",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005711",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "ec3aebd8a45eeaf09bf80523cf648fb801b1c4b83c56e706b982e2592001c2d4",
-    "record_aliases": [],
-    "arxiv_url": "https://arxiv.org/abs/2605.18874",
-    "arxiv_pdf_url": "https://arxiv.org/pdf/2605.18874",
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "1261b88301a9ae80": "ec3aebd8a45eeaf09bf80523cf648fb801b1c4b83c56e706b982e2592001c2d4"
-    },
-    "versions": [
-      {
-        "id": "1261b88301a9ae80",
-        "title": "Environmental stabilization of perfect-crystal neutron interferometry using a large vacuum chamber with cryogenic sample access",
-        "abstract": "Perfect-crystal neutron interferometry has been a useful tool in measuring nuclear-interactions, probing fundamental physics, and exploring quantum phenomenon. Historically, neutron interferometry experiments have been carried out at room temperature and standard atmospheric pressure. However, neutron interferometry is sensitive to changes in the local environment, especially thermal gradients across the crystal, resulting in phase drifts and systematic uncertainty. A need for measurements performed in different sample environments compound these issues. Fortunately, the use of a vacuum chamber has been shown to be an effective method of environmental isolation for perfect-crystal neutron interferometers. A large volume, highly versatile vacuum chamber has been installed at the Neutron Interferometry and Optics Facility at the NIST Center for Neutron Research to isolate interferometry from local temperature and pressure deviations as well as allowing for the introduction of cryogenically cooled samples. The prospect of incorporating a cryostat within a neutron interferometer opens up new areas of investigation, such as superconductivity. In addition to describing the vacuum chamber, we report on the first measurement of a cryogenic-cooled sample by a neutron interferometer. For this demonstration contrast was measured with a Ni 60 Cu 40 sample between 4K to 300K.",
-        "abstract_source": "INSPIRE",
-        "authors": [
-          "R. Valdillez",
-          "D.G. Cory",
-          "R.W. Haun",
-          "B. Heacock",
-          "C. Heikes",
-          "S.F. Hoogerheide",
-          "M.G. Huber",
-          "T. Mineeva",
-          "J.W. Paster",
-          "D. Sarenac",
-          "D.A. Pushin",
-          "A.R. Young"
-        ],
-        "citation_authors": [
-          "Valdillez, R.",
-          "Cory, D.G.",
-          "Haun, R.W.",
-          "Heacock, B.",
-          "Heikes, C.",
-          "Hoogerheide, S.F.",
-          "Huber, M.G.",
-          "Mineeva, T.",
-          "Paster, J.W.",
-          "Sarenac, D.",
-          "Pushin, D.A.",
-          "Young, A.R."
-        ],
-        "published": "2026-12-01",
-        "updated": "2026-12-01",
-        "source": "Nuclear Instruments and Methods in Physics Research A",
-        "source_short": "NIMA",
-        "source_type": "journal",
-        "doi": "10.1016/j.nima.2026.171845",
-        "arxiv_id": "2605.18874",
-        "url": "https://doi.org/10.1016/j.nima.2026.171845",
-        "pdf_url": "https://arxiv.org/pdf/2605.18874",
-        "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-        "volume": "1092",
-        "pages": "171845",
-        "publisher": "Elsevier BV",
-        "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005711",
-        "citation_metadata_checked": true,
-        "translation_source_hash": "3e3c3c0394c9229811acb6f43d94e3fe0da659c70f2169c954bead91799b84cc"
-      }
-    ],
-    "journal_published": "2026-12-01",
-    "merge_evidence": [
-      "record-id"
-    ]
   },
   {
     "id": "23a73b139cf4f184",
@@ -1340,7 +1150,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei0720",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-12T11:40:43+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "cd27fd15255c69ccca8a3ae9e03ca36b16f8a11ffd3f5a854c4c2c3301941192",
     "record_aliases": [],
@@ -1349,3257 +1159,6 @@
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
       "23a73b139cf4f184": "cd27fd15255c69ccca8a3ae9e03ca36b16f8a11ffd3f5a854c4c2c3301941192"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "0d206fb3c2553f68",
-    "type": "paper",
-    "title": "Coupling of TIGRESS and EMMA with auxiliary array TIP at TRIUMF",
-    "abstract": "The combination of a germanium detector array and recoil mass spectrometer allows for high-sensitivity experiments in nuclear structure and astrophysics by enabling high-energy-resolution γ -ray spectroscopy and reaction measurements of weak fusion-evaporation, transfer or radiative-capture reactions in the presence of dominant background reaction channels. The TIGRESS γ -ray spectrometer with an upgraded data acquisition system has been coupled with the EMMA mass spectrometer alongside a suite of auxiliary detectors housed within TIGRESS such as TIP. This paper reviews the unique combination of radioactive beams at TRIUMF with the capabilities of TIGRESS and EMMA in the context of fusion-evaporation with TIP and radiative-capture reactions without an auxiliary array.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "H. Asch",
-      "S.A. Gillespie",
-      "K. Starosta",
-      "G. Hackman",
-      "B. Davids",
-      "M. Alcorta",
-      "S.S. Bhattacharjee",
-      "N. Esker",
-      "A.B. Garnsworthy",
-      "S. Georges",
-      "P. Machule",
-      "M.S. Martin",
-      "K. Olchanski",
-      "C. Pearson",
-      "A. Redey",
-      "C.E. Svensson",
-      "K. van Wieren",
-      "J. Williams",
-      "M. Williams",
-      "A. Woinoski",
-      "Z. Yu"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171789",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171789",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-structure",
-      "nuclear-reactions",
-      "detectors-daq"
-    ],
-    "tags": [
-      "nuclear structure",
-      "fusion-evaporation",
-      "data acquisition",
-      "germanium detector"
-    ],
-    "primary_topic": "nuclear-structure",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.8,
-    "classification_evidence": [
-      "nuclear structure",
-      "fusion-evaporation",
-      "data acquisition",
-      "germanium detector"
-    ],
-    "importance": 66,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +20",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by-nc-nd/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Asch, H.",
-      "Gillespie, S.A.",
-      "Starosta, K.",
-      "Hackman, G.",
-      "Davids, B.",
-      "Alcorta, M.",
-      "Bhattacharjee, S.S.",
-      "Esker, N.",
-      "Garnsworthy, A.B.",
-      "Georges, S.",
-      "Machule, P.",
-      "Martin, M.S.",
-      "Olchanski, K.",
-      "Pearson, C.",
-      "Redey, A.",
-      "Svensson, C.E.",
-      "van Wieren, K.",
-      "Williams, J.",
-      "Williams, M.",
-      "Woinoski, A.",
-      "Yu, Z."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171789",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005152",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex"
-    ],
-    "translation_source_hash": "ab676d883a95bf9b75e1ebb2d50754d82102efce931921a8dd1baba3519de5a9",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "0d206fb3c2553f68": "ab676d883a95bf9b75e1ebb2d50754d82102efce931921a8dd1baba3519de5a9"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "93dee407df38449c",
-    "type": "paper",
-    "title": "Study of the identification efficiency of the FAZIA array CsI(Tl) crystals for energetic helium ions",
-    "abstract": "The identification efficiency of selected thallium-doped CsI crystals (100 mm thick) of the Fazia array has been measured for helium ions with energies ranging from about 20 to 150 MeV/u exploiting the fragmentation of energetic 12 C beams delivered by the synchrotron of the CNAO medical facility in Pavia. Nuclear interactions of energetic He ions occurring within the crystal influence the energy deposition and the light response of the scintillator thus reducing its identification efficiency. As done in previous studies on protons, the measured efficiency is compared with dedicated GEANT4 simulations and a good agreement (within 2%–4%) has been found, confirming the quality of the procedure and the model description. This study complements the rather scarce literature on systematic experimental investigations on the response of CsI(Tl) scintillators to 3 He and 4 He ions and thus is also valuable for heavy-ion experiments at intermediate energies where energetic light ions, which are important probes to study the details of nuclear interaction, are abundantly produced.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "L. Baldesi",
-      "C. Frosin",
-      "S. Barlini",
-      "A.A. Stefanini",
-      "A. Camaiani",
-      "G. Casini",
-      "S. Piantelli",
-      "S. Valdré",
-      "M. Pullia",
-      "M. Donetti",
-      "S. Savazzi",
-      "R. Bougault",
-      "A. Chibhi",
-      "C. Ciampi",
-      "I. Dekhissi",
-      "D. Dell’Aquila",
-      "J.A. Dueñas",
-      "F. Gramegna",
-      "D. Gruyer",
-      "A. Hocine",
-      "B. Hong",
-      "S. Kim",
-      "T. Kozik",
-      "N. Le Neindre",
-      "K. Mazurek",
-      "S.H. Nam",
-      "M. Pârlog",
-      "J. Park",
-      "G. Pasquali",
-      "G. Verde"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171865",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171865",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq",
-      "accelerators"
-    ],
-    "tags": [
-      "fragmentation",
-      "scintillator",
-      "synchrotron"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.72,
-    "classification_evidence": [
-      "fragmentation",
-      "scintillator",
-      "synchrotron"
-    ],
-    "importance": 64,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Baldesi, L.",
-      "Frosin, C.",
-      "Barlini, S.",
-      "Stefanini, A.A.",
-      "Camaiani, A.",
-      "Casini, G.",
-      "Piantelli, S.",
-      "Valdré, S.",
-      "Pullia, M.",
-      "Donetti, M.",
-      "Savazzi, S.",
-      "Bougault, R.",
-      "Chibhi, A.",
-      "Ciampi, C.",
-      "Dekhissi, I.",
-      "Dell’Aquila, D.",
-      "Dueñas, J.A.",
-      "Gramegna, F.",
-      "Gruyer, D.",
-      "Hocine, A.",
-      "Hong, B.",
-      "Kim, S.",
-      "Kozik, T.",
-      "Le Neindre, N.",
-      "Mazurek, K.",
-      "Nam, S.H.",
-      "Pârlog, M.",
-      "Park, J.",
-      "Pasquali, G.",
-      "Verde, G."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171865",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005917",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "09172972e9a0b54f3dd8741e714c50fbe4fec813cc6b4c74c6f9cb6e903dd804",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "93dee407df38449c": "09172972e9a0b54f3dd8741e714c50fbe4fec813cc6b4c74c6f9cb6e903dd804"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "6987e52b08088db5",
-    "type": "paper",
-    "title": "Fast residual gas ionization profile monitor for bunch-by-bunch beam profile measurements in the CSNS rapid cycling synchrotron",
-    "abstract": "Understanding the evolution of transverse beam profiles in high-intensity proton synchrotrons is crucial for stable, high-power operation. A residual gas ionization profile monitor (IPM) has been developed and commissioned for the Rapid Cycling Synchrotron (RCS) at the China Spallation Neutron Source (CSNS) to enable non-invasive, bunch-by-bunch horizontal beam profile measurements. During commissioning, key challenges such as electromagnetic interference (EMI) from the high-intensity proton beam and accelerator components, insufficient microchannel plate (MCP) gain due to power supply limitations, and elevated vacuum pressure were addressed through RF shielding and an enhanced Faraday cage for EMI suppression, a pull-down resistor for optimal MCP gain, and an additional vacuum pump for pressure reduction. These improvements enabled successful commissioning, with a peak-finding algorithm and RF-synchronized window technique developed to identify individual bunches and reconstruct profiles. Measurements were performed in both ion and electron collection modes, revealing beam position and horizontal size distributions during the injection painting process. This paper details the IPM’s design, commissioning strategies, and data analysis methods for achieving bunch-by-bunch non-invasive beam profile observations.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "Muhammad Abdul Rehman",
-      "Xu Zhihong",
-      "Peter Forck",
-      "Nie Xiaojun",
-      "Mengyu Liu",
-      "Yufei Guo",
-      "Qiu Ruiyang",
-      "Rui Yang",
-      "Fang Li",
-      "Changdong Deng",
-      "Pengcheng Wang",
-      "Yuntao Liu",
-      "Anxin Wang",
-      "Haibo Li",
-      "Weiwen Chen",
-      "Biao Zhang",
-      "Dongcang Li",
-      "Lei Yang",
-      "Kai Pan",
-      "Jilei Sun",
-      "Renjun Yang",
-      "Taoguang Xu",
-      "Huachang Liu",
-      "Xin Qi",
-      "Xiao Li",
-      "Sheng Wang"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171809",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171809",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq",
-      "accelerators"
-    ],
-    "tags": [
-      "spallation",
-      "accelerator",
-      "synchrotron"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [],
-    "classification_confidence": 0.72,
-    "classification_evidence": [
-      "spallation",
-      "accelerator",
-      "synchrotron"
-    ],
-    "importance": 64,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Rehman, Muhammad Abdul",
-      "Zhihong, Xu",
-      "Forck, Peter",
-      "Xiaojun, Nie",
-      "Liu, Mengyu",
-      "Guo, Yufei",
-      "Ruiyang, Qiu",
-      "Yang, Rui",
-      "Li, Fang",
-      "Deng, Changdong",
-      "Wang, Pengcheng",
-      "Liu, Yuntao",
-      "Wang, Anxin",
-      "Li, Haibo",
-      "Chen, Weiwen",
-      "Zhang, Biao",
-      "Li, Dongcang",
-      "Yang, Lei",
-      "Pan, Kai",
-      "Sun, Jilei",
-      "Yang, Renjun",
-      "Xu, Taoguang",
-      "Liu, Huachang",
-      "Qi, Xin",
-      "Li, Xiao",
-      "Wang, Sheng"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171809",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005358",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005358"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "ca3f9f5d93505de6ec5ee1e51e8580042cbca39e2861989c62cc846ae135342d",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "6987e52b08088db5": "ca3f9f5d93505de6ec5ee1e51e8580042cbca39e2861989c62cc846ae135342d"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "64ef12f87f6eb59a",
-    "type": "paper",
-    "title": "Effects of 80MeV proton irradiation on IHEP-IME LGAD sensors",
-    "abstract": "The shallow-carbon co-implanted Low Gain Avalanche Detector (LGAD), with excellent timing resolution better than 35ps, satisfies the upgrade requirements for ATLAS. To verify the effects of proton irradiation, LGAD with 50µm epitaxy, designed by the Institute of High Energy Physics (IHEP) and fabricated at the Institute of Microelectronics (IME), has been irradiated with 80MeV protons at the China Spallation Neutron Source (CSNS) at three different fluences ranging from 0.8 × 10 15 neq/cm 2 to 2.5 × 10 15 neq/cm 2 . The acceptor removal constant after proton irradiation is measured at ( 3.01 ± 0.45 ) × 1 0 − 16 cm 2 , demonstrating strong irradiation resistance of the sensor. Measurements of the I–V and C–V characteristics, collected charge, and timing resolution after irradiation are also presented.",
-    "authors": [
-      "Tianyuan Zhang",
-      "Yuan Feng",
-      "Mengzhao Li",
-      "Weiyi Sun",
-      "Yunyun Fan",
-      "Zhijun Liang",
-      "Zhixin Tan",
-      "Mei Zhao",
-      "Yuekun Heng",
-      "Gaobo Xu",
-      "João Guimaraes da Costa"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171910",
-    "arxiv_id": "",
-    "url": "https://doi.org/10.1016/j.nima.2026.171910",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "spallation",
-      "ATLAS"
-    ],
-    "importance": 64,
-    "open_access": null,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "first_seen": "2026-08-08T00:07:32+08:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "primary_topic": "nuclear-reactions",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "spallation",
-      "ATLAS"
-    ],
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-08-11T16:57:44+08:00",
-      "source": "OpenAlex"
-    },
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-08-11T16:58:16+08:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006364"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-08-11T17:02:25+08:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "INSPIRE"
-    ],
-    "citation_authors": [
-      "Zhang, Tianyuan",
-      "Feng, Yuan",
-      "Li, Mengzhao",
-      "Sun, Weiyi",
-      "Fan, Yunyun",
-      "Liang, Zhijun",
-      "Tan, Zhixin",
-      "Zhao, Mei",
-      "Heng, Yuekun",
-      "Xu, Gaobo",
-      "da Costa, João Guimaraes"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171910",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006364",
-    "citation_metadata_checked": true,
-    "translation_source_hash": "514ddafa62adaa7985473dbff397e8fcfcb62cccba8c20881b420b4e26e17672",
-    "publication_links": [],
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "64ef12f87f6eb59a": "514ddafa62adaa7985473dbff397e8fcfcb62cccba8c20881b420b4e26e17672"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "824eeab873f882fa",
-    "type": "paper",
-    "title": "Characterization of the AGGIE Gas-filled Separator",
-    "abstract": "The AGGIE gas-filled separator has been installed at the Cyclotron Institute at Texas A&M University and is now in routine use. Named Albert Ghiorso's Gas-filled Ion Equipment and formerly known as SASSY II and later SASSYER, the separator has a D v Q h D v configuration and is currently used for nuclear reaction studies and online chemistry experiments. This manuscript describes the separator and experiments to measure its transmission, which was found to be ≈ 22% using the 164 Dy( 40 Ar, xn ) 204− x Po reactions. Additionally, an investigation into AGGIE's ability to measure beam luminosity with a new, diamond detector was performed. The response of the diamond detector was characterized relative to the traditionally used silicon detector. The diamond detector was found to be overall suitable for luminosity measurements with a notable improvement in radiation hardness as evaluated based on the centroid, spectroscopic resolution and count rate of the implanting ions, thus minimizing potential for downtime while replacing detectors during an irradiation.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Amelia S. Kirkland",
-      "Jordan A. Mildon",
-      "Christopher M. Sehring",
-      "Vira Zakusilova",
-      "Anna M. Bukowski",
-      "Noemi Cerboni",
-      "Katherine L. Childers",
-      "Titeana L.M. Cook",
-      "Robert Eichler",
-      "Jenna R. Garcia",
-      "Kevin J. Glennon",
-      "Isaac W. Haynes",
-      "Dominik Herrmann",
-      "Layla R. Koon",
-      "Sarah M. Loftin",
-      "Alexander A. Rusakov",
-      "Christopher S. Salas",
-      "Patrick Steinegger",
-      "Hannah J. Stemig",
-      "Evgeny E. Tereshatov",
-      "Georg Tiebel",
-      "Jillian K. Tung",
-      "Alexander Vögele",
-      "Charles M. Folden"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171801",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171801",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq",
-      "accelerators"
-    ],
-    "tags": [
-      "nuclear reaction",
-      "silicon detector",
-      "diamond detector",
-      "cyclotron"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.8,
-    "classification_evidence": [
-      "nuclear reaction",
-      "silicon detector",
-      "diamond detector",
-      "cyclotron"
-    ],
-    "importance": 64,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by-nc-nd/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Kirkland, Amelia S.",
-      "Mildon, Jordan A.",
-      "Sehring, Christopher M.",
-      "Zakusilova, Vira",
-      "Bukowski, Anna M.",
-      "Cerboni, Noemi",
-      "Childers, Katherine L.",
-      "Cook, Titeana L.M.",
-      "Eichler, Robert",
-      "Garcia, Jenna R.",
-      "Glennon, Kevin J.",
-      "Haynes, Isaac W.",
-      "Herrmann, Dominik",
-      "Koon, Layla R.",
-      "Loftin, Sarah M.",
-      "Rusakov, Alexander A.",
-      "Salas, Christopher S.",
-      "Steinegger, Patrick",
-      "Stemig, Hannah J.",
-      "Tereshatov, Evgeny E.",
-      "Tiebel, Georg",
-      "Tung, Jillian K.",
-      "Vögele, Alexander",
-      "Folden, Charles M."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171801",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005279",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex"
-    ],
-    "translation_source_hash": "407657023d443dd295f27b806ff2e758ca8b5b02388f9cf0085113529e0810ec",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "824eeab873f882fa": "407657023d443dd295f27b806ff2e758ca8b5b02388f9cf0085113529e0810ec"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "54884249c5177828",
-    "type": "paper",
-    "title": "An integrated simulation study of a compact accelerator-based neutron source",
-    "abstract": "The Prototype Canadian Compact Accelerator-based Neutron Source (PC-CANS) is a national initiative led by the University of Windsor in collaboration with TRIUMF, Canadian Nuclear Laboratories (CNL), and other Canadian partners to establish a versatile, non-fission neutron source (based on p to n conversion) for research, training, and some academic and industrial applications. This paper presents CNL’s contributions to the design effort, providing an integrated, simulation-based assessment covering neutron production, thermal-hydraulic performance, radiation shielding, and prospective applications. The four analyses use a common source configuration so that neutronic results define the source term, thermal-hydraulic and shielding calculations test the operating envelope, and the instrument concepts translate the results into preliminary design requirements. Monte Carlo N-Particle (MCNP) modelling was used to characterize neutron production from a 10 MeV, 0.7 mm beryllium target with multiple reflector and moderator configurations, including time-dependent neutron pulse profiles. Thermal-hydraulic simulations using the AlgoRIthm for Analysis of Network Thermalhydraulics (ARIANT) code were carried out to quantify steady-state and pulsed temperature margins for the water-cooled target. Shielding calculations were performed to optimize combinations of high-density polyethylene, borated polyethylene, and lead to satisfy ambient dose-equivalent limits for several currents cases. Finally, conceptual designs for a Small Angle Neutron Scattering (SANS) instrument, a neutron diffraction/imaging multipurpose instrument, and irradiation stations are discussed. Together, the results provide an integrated preliminary design basis for PC-CANS and identify the principal requirements for detailed engineering.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Z. Yamani",
-      "V.N.P. Anghel",
-      "M. Seydaliev",
-      "J. Cui",
-      "X. Huang",
-      "H. Fritzsche",
-      "C. Song",
-      "R. Rogge"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171904",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171904",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq",
-      "accelerators"
-    ],
-    "tags": [
-      "fission",
-      "accelerator"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [
-      "theoretical"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "fission",
-      "accelerator"
-    ],
-    "importance": 64,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Yamani, Z.",
-      "Anghel, V.N.P.",
-      "Seydaliev, M.",
-      "Cui, J.",
-      "Huang, X.",
-      "Fritzsche, H.",
-      "Song, C.",
-      "Rogge, R."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171904",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006303",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006303"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "eb5d7eff55cc8908713166e18e394f7a1913ed90efa9a52cd6903a1ba44ace4b",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "54884249c5177828": "eb5d7eff55cc8908713166e18e394f7a1913ed90efa9a52cd6903a1ba44ace4b"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "4277a92079573cf1",
-    "type": "paper",
-    "title": "The LHCb RICH detectors: Operations and performance",
-    "abstract": "The LHCb experiment at the LHC employs two Ring-Imaging Cherenkov detectors to identify charged hadrons in the momentum range 3– 100 GeV / c . During Long Shutdown 2, the system was upgraded to operate at a five-fold higher instantaneous luminosity with a 40 MHz continuous readout as part of the LHCb Upgrade I programme. The year 2024 marked the first physics production at design conditions. This contribution summarises the operational experience of the RICH system, online monitoring and calibration tools, and the first hadron-identification performance results obtained during Run 3. The upgraded detectors demonstrate robust stability, effective automation, and an improved PID performance with respect to Run 1 and 2.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "Giovanni Cavallero"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171876",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171876",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "particle-cross"
-    ],
-    "tags": [
-      "hadron",
-      "LHCb"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "hadron",
-      "LHCb"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Cavallero, Giovanni"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171876",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006029",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006029"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "02c08ae644e8f8603c43ef39e06a9aecb3480a564071da2e87ff4946e7de7b54",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "4277a92079573cf1": "02c08ae644e8f8603c43ef39e06a9aecb3480a564071da2e87ff4946e7de7b54"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "e10aaa5f73efb4a1",
-    "type": "paper",
-    "title": "The CMS Tracker Upgrade for Phase-2: Meeting the challenges of the HL-LHC",
-    "abstract": "The High-Luminosity Large Hadron Collider (HL-LHC) will significantly increase the instantaneous luminosity of proton–proton collisions, pushing the CMS experiment into a regime of extreme radiation levels, high particle multiplicities, and unprecedented data rates. To maintain and extend the physics performance of the CMS detector under these conditions, a complete replacement of the tracking system is being implemented as part of the Phase-2 Upgrade. This contribution presents the design, objectives, and current status of the Phase-2 CMS Tracker Upgrade, comprising entirely new silicon pixel and strip detectors with enhanced radiation tolerance, finer granularity, and extended pseudorapidity coverage. The upgraded tracker will incorporate on-detector data reduction based on real-time trigger information, a key feature for sustaining low trigger thresholds at the HL-LHC. Particular emphasis is given to developments in sensor technology, powering and cooling concepts, and the mechanical integration of large-scale modular structures. The status of R&D, prototyping, and production activities is summarized, together with results from recent beam tests and system integration studies, and the main challenges in quality assurance, large-scale assembly, and pre-installation validation are outlined.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "Amrutha Samalan"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171887",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171887",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "particle-cross"
-    ],
-    "tags": [
-      "hadron",
-      "CMS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "hadron",
-      "CMS"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Samalan, Amrutha"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171887",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006133",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006133"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "fbcc1edb9edb2954ba541a862cb867b7e4e33b65b5f6e61a300a35ca833520f8",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "e10aaa5f73efb4a1": "fbcc1edb9edb2954ba541a862cb867b7e4e33b65b5f6e61a300a35ca833520f8"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "16cf9233de0ebdfb",
-    "type": "paper",
-    "title": "Robustness of the smartpixels classifier for different simulated sensor geometries and non-ideal detector conditions",
-    "abstract": "Pixel tracking detectors at upcoming collider experiments will see unprecedented charged-particle densities. Real-time data reduction on the detector will enable higher granularity and faster readout, possibly enabling the use of the pixel detector in high-rate online event selection, such as the ATLAS or CMS first-level trigger systems. This data reduction can be accomplished with a neural network (NN) in the readout chip bonded with the sensor that recognizes and rejects tracks with low transverse momentum (p$_T$) based on the geometrical shape of the charge deposition (``cluster''). To design viable detectors for deployment, the dependence of the NN as a function of the sensor geometry, external magnetic field, irradiation, and noise must be understood. In this paper, we present first studies of the efficiency and data reduction for planar pixel sensors exploring these parameters. For the CMS HL-LHC sensor geometry, we obtain a signal efficiency of (91.9 $\\pm$ 0.7)% and a data reduction of (29.7 $\\pm$ 1.0)%. A smaller sensor pitch in the bending direction improves the p$_T$ discrimination, but a larger pitch can be partially compensated with detector thickness. Any accumulated radiation damage also changes the cluster shape, reducing the signal efficiency compared to the baseline by approximately 30\\textendash{}60% in absolute terms, but nearly all of the performance can be recovered through retraining of the network and updating the weights. Finally, the impact of noise was investigated, and retraining the network on noise-injected datasets was found to maintain performance within 6% of the baseline network trained and evaluated on noiseless data.",
-    "abstract_status": "full",
-    "abstract_source": "arXiv RSS",
-    "authors": [
-      "Danush Shekar",
-      "Ben Weiss",
-      "Morris Swartz",
-      "Corrinne Mills",
-      "Jennet Dickinson",
-      "Lindsey Gray",
-      "David Jiang",
-      "Mohammad Abrar Wadud",
-      "Daniel Abadjiev",
-      "Anthony Badea",
-      "Douglas Berry",
-      "Alec Cauper",
-      "Arghya Ranjan Das",
-      "Karri Folan DiPetrillo",
-      "Farah Fahim",
-      "Rachel Kovach Fuentes",
-      "Abhijith Gandrakota",
-      "Giuseppe Di Guglielmo",
-      "Eliza Howard",
-      "Shiqi Kuang",
-      "Carissa Kumar",
-      "Mia Liu",
-      "Petar Maksimovic",
-      "Nick Manganelli",
-      "Mark S. Neubauer",
-      "Aidan Nicholas",
-      "Emily Pan",
-      "Benjamin Parpillon",
-      "Jannicke Pearkes",
-      "Ricardo Silvestre",
-      "Chinar Syal",
-      "Amit Trivedi",
-      "Keith Ulmer",
-      "Jieun Yoo",
-      "Eric You"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171897",
-    "arxiv_id": "2510.06588",
-    "url": "https://doi.org/10.1016/j.nima.2026.171897",
-    "pdf_url": "https://arxiv.org/pdf/2510.06588",
-    "categories": [
-      "detectors-daq",
-      "ai-science",
-      "particle-cross"
-    ],
-    "tags": [
-      "neural network",
-      "ATLAS",
-      "CMS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.72,
-    "classification_evidence": [
-      "neural network",
-      "ATLAS",
-      "CMS"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "http://creativecommons.org/licenses/by/4.0/",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by-nc/4.0/"
-    ],
-    "rights_status": "reusable",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "first_seen": "2026-10-06T02:01:34+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "abstract_checked_sources": [],
-    "translation_source_hash": "cbd51b16426f78da386e89877c97b9096bd25f8493e659cbe936ad6c69991615",
-    "arxiv_publication_checked": "2026-11-29T02:46:39+00:00",
-    "publication_links": [
-      {
-        "relation": "is-preprint-of",
-        "id": "10.1016/j.nima.2026.171897",
-        "id_type": "doi"
-      }
-    ],
-    "journal_ref": "",
-    "publication_link_source": "arXiv API",
-    "citation_authors": [
-      "Shekar, Danush",
-      "Weiss, Ben",
-      "Swartz, Morris",
-      "Mills, Corrinne",
-      "Dickinson, Jennet",
-      "Gray, Lindsey",
-      "Jiang, David",
-      "Wadud, Mohammad Abrar",
-      "Abadjiev, Daniel",
-      "Badea, Anthony",
-      "Berry, Douglas",
-      "Cauper, Alec",
-      "Das, Arghya Ranjan",
-      "DiPetrillo, Karri Folan",
-      "Fahim, Farah",
-      "Kovach Fuentes, Rachel",
-      "Gandrakota, Abhijith",
-      "Di Guglielmo, Giuseppe",
-      "Howard, Eliza",
-      "Kuang, Shiqi",
-      "Kumar, Carissa",
-      "Liu, Mia",
-      "Maksimovic, Petar",
-      "Manganelli, Nick",
-      "Neubauer, Mark S.",
-      "Nicholas, Aidan",
-      "Pan, Emily",
-      "Parpillon, Benjamin",
-      "Pearkes, Jannicke",
-      "Silvestre, Ricardo",
-      "Syal, Chinar",
-      "Trivedi, Amit",
-      "Ulmer, Keith",
-      "Yoo, Jieun",
-      "You, Eric"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171897",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006236",
-    "citation_metadata_checked": true,
-    "record_aliases": [
-      "7615318fb1d04a6e"
-    ],
-    "arxiv_url": "https://arxiv.org/abs/2510.06588",
-    "arxiv_pdf_url": "https://arxiv.org/pdf/2510.06588",
-    "abstract_source_type": "preprint",
-    "figure_enrichment": "",
-    "translation_legacy_hashes": {
-      "16cf9233de0ebdfb": "a96ec0bffc4eca185ea5fac7008b437c3e4494e0d6fcad2d0c111113a95e2e69",
-      "7615318fb1d04a6e": "ad93362d94d1cae52ba78f5c6268402bf15196afd26d8942c1c428d02fdc87bb"
-    },
-    "versions": [
-      {
-        "id": "16cf9233de0ebdfb",
-        "title": "Robustness of the \\textit{smartpixels} classifier for different simulated sensor geometries and non-ideal detector conditions",
-        "abstract": "Pixel tracking detectors at upcoming collider experiments will see unprecedented charged-particle densities. Real-time data reduction on the detector will enable higher granularity and faster readout, possibly enabling the use of the pixel detector in high-rate online event selection, such as the ATLAS or CMS first-level trigger systems. This data reduction can be accomplished with a neural network (NN) in the readout chip bonded with the sensor that recognizes and rejects tracks with low transverse momentum (p$_T$) based on the geometrical shape of the charge deposition (``cluster''). To design viable detectors for deployment, the dependence of the NN as a function of the sensor geometry, external magnetic field, irradiation, and noise must be understood. In this paper, we present first studies of the efficiency and data reduction for planar pixel sensors exploring these parameters. For the CMS HL-LHC sensor geometry, we obtain a signal efficiency of (91.9 $\\pm$ 0.7)% and a data reduction of (29.7 $\\pm$ 1.0)%. A smaller sensor pitch in the bending direction improves the p$_T$ discrimination, but a larger pitch can be partially compensated with detector thickness. Any accumulated radiation damage also changes the cluster shape, reducing the signal efficiency compared to the baseline by approximately 30\\textendash{}60% in absolute terms, but nearly all of the performance can be recovered through retraining of the network and updating the weights. Finally, the impact of noise was investigated, and retraining the network on noise-injected datasets was found to maintain performance within 6% of the baseline network trained and evaluated on noiseless data.",
-        "abstract_source": "arXiv RSS",
-        "authors": [
-          "Danush Shekar",
-          "Ben Weiss",
-          "Morris Swartz",
-          "Corrinne Mills",
-          "Jennet Dickinson",
-          "Lindsey Gray",
-          "David Jiang",
-          "Mohammad Abrar Wadud",
-          "Daniel Abadjiev",
-          "Anthony Badea",
-          "Douglas Berry",
-          "Alec Cauper",
-          "Arghya Ranjan Das",
-          "Karri Folan DiPetrillo",
-          "Farah Fahim",
-          "Rachel Kovach Fuentes",
-          "Abhijith Gandrakota",
-          "Giuseppe Di Guglielmo",
-          "Eliza Howard",
-          "Shiqi Kuang",
-          "Carissa Kumar",
-          "Mia Liu",
-          "Petar Maksimovic",
-          "Nick Manganelli",
-          "Mark S Neubauer",
-          "Aidan Nicholas",
-          "Emily Pan",
-          "Benjamin Parpillon",
-          "Jannicke Pearkes",
-          "Ricardo Silvestre",
-          "Chinar Syal",
-          "Amit Trivedi",
-          "Keith Ulmer",
-          "Jieun Yoo",
-          "Eric You"
-        ],
-        "published": "2026-10-05",
-        "updated": "2026-10-05",
-        "source": "arXiv physics.ins-det",
-        "source_short": "physics.ins-det",
-        "source_type": "preprint",
-        "arxiv_id": "2510.06588",
-        "url": "https://arxiv.org/abs/2510.06588",
-        "pdf_url": "https://arxiv.org/pdf/2510.06588",
-        "translation_source_hash": "a96ec0bffc4eca185ea5fac7008b437c3e4494e0d6fcad2d0c111113a95e2e69"
-      },
-      {
-        "id": "7615318fb1d04a6e",
-        "title": "Robustness of the smartpixels classifier for different simulated sensor geometries and non-ideal detector conditions",
-        "authors": [
-          "Danush Shekar",
-          "Ben Weiss",
-          "Morris Swartz",
-          "Corrinne Mills",
-          "Jennet Dickinson",
-          "Lindsey Gray",
-          "David Jiang",
-          "Mohammad Abrar Wadud",
-          "Daniel Abadjiev",
-          "Anthony Badea",
-          "Douglas Berry",
-          "Alec Cauper",
-          "Arghya Ranjan Das",
-          "Karri Folan DiPetrillo",
-          "Farah Fahim",
-          "Rachel Kovach Fuentes",
-          "Abhijith Gandrakota",
-          "Giuseppe Di Guglielmo",
-          "Eliza Howard",
-          "Shiqi Kuang",
-          "Carissa Kumar",
-          "Mia Liu",
-          "Petar Maksimovic",
-          "Nick Manganelli",
-          "Mark S. Neubauer",
-          "Aidan Nicholas",
-          "Emily Pan",
-          "Benjamin Parpillon",
-          "Jannicke Pearkes",
-          "Ricardo Silvestre",
-          "Chinar Syal",
-          "Amit Trivedi",
-          "Keith Ulmer",
-          "Jieun Yoo",
-          "Eric You"
-        ],
-        "citation_authors": [
-          "Shekar, Danush",
-          "Weiss, Ben",
-          "Swartz, Morris",
-          "Mills, Corrinne",
-          "Dickinson, Jennet",
-          "Gray, Lindsey",
-          "Jiang, David",
-          "Wadud, Mohammad Abrar",
-          "Abadjiev, Daniel",
-          "Badea, Anthony",
-          "Berry, Douglas",
-          "Cauper, Alec",
-          "Das, Arghya Ranjan",
-          "DiPetrillo, Karri Folan",
-          "Fahim, Farah",
-          "Kovach Fuentes, Rachel",
-          "Gandrakota, Abhijith",
-          "Di Guglielmo, Giuseppe",
-          "Howard, Eliza",
-          "Kuang, Shiqi",
-          "Kumar, Carissa",
-          "Liu, Mia",
-          "Maksimovic, Petar",
-          "Manganelli, Nick",
-          "Neubauer, Mark S.",
-          "Nicholas, Aidan",
-          "Pan, Emily",
-          "Parpillon, Benjamin",
-          "Pearkes, Jannicke",
-          "Silvestre, Ricardo",
-          "Syal, Chinar",
-          "Trivedi, Amit",
-          "Ulmer, Keith",
-          "Yoo, Jieun",
-          "You, Eric"
-        ],
-        "published": "2026-12-01",
-        "updated": "2026-12-01",
-        "source": "Nuclear Instruments and Methods in Physics Research A",
-        "source_short": "NIMA",
-        "source_type": "journal",
-        "doi": "10.1016/j.nima.2026.171897",
-        "url": "https://doi.org/10.1016/j.nima.2026.171897",
-        "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-        "volume": "1092",
-        "pages": "171897",
-        "publisher": "Elsevier BV",
-        "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006236",
-        "citation_metadata_checked": true,
-        "translation_source_hash": "ad93362d94d1cae52ba78f5c6268402bf15196afd26d8942c1c428d02fdc87bb",
-        "abstract": "Pixel tracking detectors at upcoming collider experiments will see unprecedented charged-particle densities. Real-time data reduction on the detector will enable higher granularity and faster readout, possibly enabling the use of the pixel detector in high-rate online event selection, such as the ATLAS or CMS first-level trigger systems. This data reduction can be accomplished with a neural network (NN) in the readout chip bonded with the sensor that recognizes and rejects tracks with low transverse momentum (p$_T$) based on the geometrical shape of the charge deposition (``cluster''). To design viable detectors for deployment, the dependence of the NN as a function of the sensor geometry, external magnetic field, irradiation, and noise must be understood. In this paper, we present first studies of the efficiency and data reduction for planar pixel sensors exploring these parameters. For the CMS HL-LHC sensor geometry, we obtain a signal efficiency of (91.9 $\\pm$ 0.7)% and a data reduction of (29.7 $\\pm$ 1.0)%. A smaller sensor pitch in the bending direction improves the p$_T$ discrimination, but a larger pitch can be partially compensated with detector thickness. Any accumulated radiation damage also changes the cluster shape, reducing the signal efficiency compared to the baseline by approximately 30\\textendash{}60% in absolute terms, but nearly all of the performance can be recovered through retraining of the network and updating the weights. Finally, the impact of noise was investigated, and retraining the network on noise-injected datasets was found to maintain performance within 6% of the baseline network trained and evaluated on noiseless data.",
-        "abstract_source": "arXiv RSS",
-        "arxiv_id": "2510.06588",
-        "pdf_url": "https://arxiv.org/pdf/2510.06588"
-      }
-    ],
-    "preprint_published": "2026-10-05",
-    "journal_published": "2026-12-01",
-    "publication_status": "published",
-    "merge_evidence": [
-      "doi-or-publisher-relation",
-      "record-id"
-    ]
-  },
-  {
-    "id": "21135fa4b5c0f74c",
-    "type": "paper",
-    "title": "Performance of the new ATLAS LAr Calorimeter Digital Trigger and its possible application to luminosity measurement",
-    "abstract": "The Liquid Argon Calorimeters are employed by the ATLAS detector for all electromagnetic calorimetry in the pseudorapidity region | η | < 3.2 , and for hadronic and forward calorimetry in the region from | η | = 1.5 to | η | = 4.9 . They also provide inputs to the first level of the ATLAS trigger. To cope with the harsher pileup conditions of Run 3, a new trigger readout path was installed over Long Shutdown 2 of the Large Hadron Collider (LHC). The new path significantly improves the electromagnetic object trigger performance by maintaining or improving the efficiency without raising p T thresholds, while providing appreciable rate reductions. This was achieved by increasing the granularity of the objects available at trigger level by up to a factor of ten, replacing the legacy analog sum hardware with a fully digital system processing up to 31 Tbps of input data. This contribution presents the challenges of the commissioning and operation of the new Digital Trigger and its performance over the first four years of Run 3 operation, which allowed the complete retirement of the legacy analog trigger. In addition, the possibility of using the Digital Trigger data to estimate the instantaneous luminosity of the LHC is presented.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Ruben Pozzi"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171851",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171851",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "particle-cross"
-    ],
-    "tags": [
-      "hadron",
-      "calorimeter",
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.72,
-    "classification_evidence": [
-      "hadron",
-      "calorimeter",
-      "ATLAS"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Pozzi, Ruben"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171851",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005772",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005772"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "8b082ebacf197069456490c43a0be9e84c2ad5f26cf3ee096d23d448a01040d5",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "21135fa4b5c0f74c": "8b082ebacf197069456490c43a0be9e84c2ad5f26cf3ee096d23d448a01040d5"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "5a25db0b7caf38eb",
-    "type": "paper",
-    "title": "Offline commissioning of the St. Benedict gas catcher",
-    "abstract": "Precision measurements of β decay transitions offer a promising channel through which the Standard Model (SM) can be probed. In order to properly study the decays of short-lived radioisotopes, it is necessary to thermalize the species produced in flight and perform such precision measurements using ion-trapping techniques. The Superallowed Transition BEta-NEutrino Decay Ion Coincidence Trap (St. Benedict) will employ a large volume gas catcher for the purpose of delivering such beams to a Paul trap in order to measure the Fermi to Gamow-Teller mixing ratio for a number of β transitions between mirror nuclei as a means of experimentally accessing V u d , the coupling strength of the up and down quarks. The St. Benedict gas catcher was previously decommissioned after its use in the ATLAS facility at Argonne National Laboratory, though it has now been recommissioned with an offline ion source ahead of its use for thermalizing radioactive ion beams produced with the TwinSol facility. A systematic study of the ability of the gas catcher to transport thermal ions was performed to quantify the individual impact of various operational parameters when decoupled from the beam-stopping aspect of the device. The St. Benedict gas catcher has demonstrated transport and extraction efficiency of up to 95% for pressures of 66 mbar and lower.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "F. Rivero",
-      "D. Guillet",
-      "M. Brodeur",
-      "J.A. Clark",
-      "A.M. Houff",
-      "J.J. Kolata",
-      "B. Liu",
-      "J. McRae",
-      "P.D. O’Malley",
-      "W.S. Porter",
-      "C. Quick",
-      "G. Savard",
-      "A.A. Valverde",
-      "R. Zite"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171771",
-    "arxiv_id": "2603.23546",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171771",
-    "pdf_url": "https://arxiv.org/pdf/2603.23546",
-    "categories": [
-      "detectors-daq",
-      "accelerators",
-      "particle-cross"
-    ],
-    "tags": [
-      "ion source",
-      "neutrino",
-      "standard model",
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [],
-    "classification_confidence": 0.8,
-    "classification_evidence": [
-      "ion source",
-      "neutrino",
-      "standard model",
-      "ATLAS"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://www.elsevier.com/open-access/userlicense/1.0/",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Rivero, F.",
-      "Guillet, D.",
-      "Brodeur, M.",
-      "Clark, J.A.",
-      "Houff, A.M.",
-      "Kolata, J.J.",
-      "Liu, B.",
-      "McRae, J.",
-      "O’Malley, P.D.",
-      "Porter, W.S.",
-      "Quick, C.",
-      "Savard, G.",
-      "Valverde, A.A.",
-      "Zite, R."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171771",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226004973",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "f18c7a397ec458244f62e839f1ea1aab9c4f3a9b5500602c6bd7686acc70bb9c",
-    "record_aliases": [],
-    "arxiv_url": "https://arxiv.org/abs/2603.23546",
-    "arxiv_pdf_url": "https://arxiv.org/pdf/2603.23546",
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "5a25db0b7caf38eb": "f18c7a397ec458244f62e839f1ea1aab9c4f3a9b5500602c6bd7686acc70bb9c"
-    },
-    "versions": [
-      {
-        "id": "5a25db0b7caf38eb",
-        "title": "Offline commissioning of the St. Benedict gas catcher",
-        "abstract": "Precision measurements of β decay transitions offer a promising channel through which the Standard Model (SM) can be probed. In order to properly study the decays of short-lived radioisotopes, it is necessary to thermalize the species produced in flight and perform such precision measurements using ion-trapping techniques. The Superallowed Transition BEta-NEutrino Decay Ion Coincidence Trap (St. Benedict) will employ a large volume gas catcher for the purpose of delivering such beams to a Paul trap in order to measure the Fermi to Gamow-Teller mixing ratio for a number of β transitions between mirror nuclei as a means of experimentally accessing V u d , the coupling strength of the up and down quarks. The St. Benedict gas catcher was previously decommissioned after its use in the ATLAS facility at Argonne National Laboratory, though it has now been recommissioned with an offline ion source ahead of its use for thermalizing radioactive ion beams produced with the TwinSol facility. A systematic study of the ability of the gas catcher to transport thermal ions was performed to quantify the individual impact of various operational parameters when decoupled from the beam-stopping aspect of the device. The St. Benedict gas catcher has demonstrated transport and extraction efficiency of up to 95% for pressures of 66 mbar and lower.",
-        "abstract_source": "INSPIRE",
-        "authors": [
-          "F. Rivero",
-          "D. Guillet",
-          "M. Brodeur",
-          "J.A. Clark",
-          "A.M. Houff",
-          "J.J. Kolata",
-          "B. Liu",
-          "J. McRae",
-          "P.D. O’Malley",
-          "W.S. Porter",
-          "C. Quick",
-          "G. Savard",
-          "A.A. Valverde",
-          "R. Zite"
-        ],
-        "citation_authors": [
-          "Rivero, F.",
-          "Guillet, D.",
-          "Brodeur, M.",
-          "Clark, J.A.",
-          "Houff, A.M.",
-          "Kolata, J.J.",
-          "Liu, B.",
-          "McRae, J.",
-          "O’Malley, P.D.",
-          "Porter, W.S.",
-          "Quick, C.",
-          "Savard, G.",
-          "Valverde, A.A.",
-          "Zite, R."
-        ],
-        "published": "2026-12-01",
-        "updated": "2026-12-01",
-        "source": "Nuclear Instruments and Methods in Physics Research A",
-        "source_short": "NIMA",
-        "source_type": "journal",
-        "doi": "10.1016/j.nima.2026.171771",
-        "arxiv_id": "2603.23546",
-        "url": "https://doi.org/10.1016/j.nima.2026.171771",
-        "pdf_url": "https://arxiv.org/pdf/2603.23546",
-        "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-        "volume": "1092",
-        "pages": "171771",
-        "publisher": "Elsevier BV",
-        "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226004973",
-        "citation_metadata_checked": true,
-        "translation_source_hash": "9b3f54a168cc01859c771a47d7ecde8663f2809cd1ab4538d5ac12587d627345"
-      }
-    ],
-    "journal_published": "2026-12-01",
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "8b2d0bb7ede80c24",
-    "type": "paper",
-    "title": "New results from test-beam performance studies of 3D triplet modules for the ATLAS ITk detector",
-    "abstract": "For the High Luminosity upgrade of the Large Hadron Collider (HL-LHC), the ATLAS 1 Inner Detector will be replaced by the all-silicon Inner Tracker (ITk), designed to operate in a significantly more challenging radiation environment and at higher collision rates. The ITk Pixel Detector will employ both planar and 3D silicon sensor technologies, with the latter selected for the innermost layer due to its superior radiation hardness. The 3D pixel sensors, produced by FBK (Italy) and SINTEF (Norway), are assembled into triplet modules, where three single bare modules are interconnected via a flex circuit. This configuration represents the final detector layout and thus a substantial step from previous R&D studies performed on single-chip assemblies. This work focuses on the experimental characterisation of triplet modules in beam-test conditions. Modules equipped with both the preproduction readout chip ITkPixV1.1 and the production ITkPixV2 were assembled and tested in laboratory setups, irradiated at the CERN IRRAD facility and at RARiS (Japan), and subsequently exposed to pion beams at the CERN SPS. Results on the performance of 3D triplet modules in their final hardware configuration are presented, with particular emphasis on test-beam measurements of hit efficiency as a function of fluence, and on charge-collection performance enabled by the Time-over-Threshold (ToT) capability of the ITkPixV2 readout chip.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Md Arif Abdulla Samy",
-      "Bhakti Kanulai Chitroda",
-      "Giuseppe Gariano",
-      "Claudia Gemme",
-      "Niraj Kakoty",
-      "Matias Nahuel Mantinan",
-      "Hao Pang",
-      "Krishnan Rama",
-      "Simone Ravera",
-      "Martina Ressegotti",
-      "Andre Rummler",
-      "Mahima Sachdeva",
-      "Austin Robert Schmier",
-      "Matteo Ventura"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171863",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171863",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "particle-cross"
-    ],
-    "tags": [
-      "hadron",
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "hadron",
-      "ATLAS"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Samy, Md Arif Abdulla",
-      "Chitroda, Bhakti Kanulai",
-      "Gariano, Giuseppe",
-      "Gemme, Claudia",
-      "Kakoty, Niraj",
-      "Mantinan, Matias Nahuel",
-      "Pang, Hao",
-      "Rama, Krishnan",
-      "Ravera, Simone",
-      "Ressegotti, Martina",
-      "Rummler, Andre",
-      "Sachdeva, Mahima",
-      "Schmier, Austin Robert",
-      "Ventura, Matteo"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171863",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005899",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005899"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "825c509d37d0f44c6d3a3a8dec1d3660af0cd144a98e7d5f2ff25d4b1836b714",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "8b2d0bb7ede80c24": "825c509d37d0f44c6d3a3a8dec1d3660af0cd144a98e7d5f2ff25d4b1836b714"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "85bb728092a63fc6",
-    "type": "paper",
-    "title": "Irradiation studies of TGC electronics components for the ATLAS experiment at High-Luminosity LHC",
-    "abstract": "This paper evaluates the radiation tolerance of commercial off-the-shelf (COTS) electronics components for use in the Thin Gap Chamber (TGC) frontend electronics of the ATLAS experiment at the High-Luminosity LHC (HL-LHC). The ATLAS experiment has accumulated more than 450 fb^-1 of data as of 2025. Its luminosity upgrade, the HL-LHC scheduled to begin operation in 2030, will deliver 3000-4000 fb^-1 over ten years and lead to substantially higher radiation levels in detector electronics. The radiation levels for the TGC frontend electronics are estimated to be 4.1-7.3 Gy in terms of Total Ionizing Dose (TID) and 1.1-2.2 x 10^11 n_1MeV cm^-2 in terms of Non-Ionizing Energy Loss (NIEL). To evaluate component suitability under these conditions, TID tests were conducted using Cobalt-60 gamma rays at Nagoya University, and NIEL tests were performed with the Tandem Accelerator at Kobe University. Various COTS components, including SFP+ optical transceivers, clock jitter cleaners, optical fibers, voltage references, operational amplifiers, analog-to-digital converters, digital-to-analog converters, SD cards, flash memories, and low-dropout regulators, were tested and evaluated against the required radiation levels. The results demonstrate that all evaluated components meet the TID and NIEL tolerance requirements for application in the TGC frontend electronics at the HL-LHC.",
-    "abstract_status": "full",
-    "abstract_source": "Semantic Scholar",
-    "authors": [
-      "Yuya Ohsumi",
-      "Daisuke Hashimoto",
-      "Yasuyuki Horii",
-      "Takumi Aoki",
-      "Haruka Asada",
-      "Kazumasa Hashizume",
-      "Hayato Inaguma",
-      "Masaya Ishino",
-      "Miyuki Kikuchi",
-      "Shota Kondo",
-      "Reita Maeno",
-      "Airu Makita",
-      "Masaki Minakawa",
-      "Yuki Mitsumori",
-      "Yuki Nabeyama",
-      "Ren Nagasaka",
-      "Takumi Nakajima",
-      "Yoshifumi Narukawa",
-      "Atsuhiko Ochi",
-      "Yasuyuki Okumura",
-      "Osamu Sasaki",
-      "Aoto Tanaka",
-      "Akira Taniike",
-      "Makoto Tomoto",
-      "Arisa Wada",
-      "Erika Yamashita"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171803",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171803",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "accelerators",
-      "particle-cross"
-    ],
-    "tags": [
-      "accelerator",
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "accelerator",
-      "ATLAS"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Ohsumi, Yuya",
-      "Hashimoto, Daisuke",
-      "Horii, Yasuyuki",
-      "Aoki, Takumi",
-      "Asada, Haruka",
-      "Hashizume, Kazumasa",
-      "Inaguma, Hayato",
-      "Ishino, Masaya",
-      "Kikuchi, Miyuki",
-      "Kondo, Shota",
-      "Maeno, Reita",
-      "Makita, Airu",
-      "Minakawa, Masaki",
-      "Mitsumori, Yuki",
-      "Nabeyama, Yuki",
-      "Nagasaka, Ren",
-      "Nakajima, Takumi",
-      "Narukawa, Yoshifumi",
-      "Ochi, Atsuhiko",
-      "Okumura, Yasuyuki",
-      "Sasaki, Osamu",
-      "Tanaka, Aoto",
-      "Taniike, Akira",
-      "Tomoto, Makoto",
-      "Wada, Arisa",
-      "Yamashita, Erika"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171803",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005292",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005292"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar"
-    ],
-    "translation_source_hash": "7816e0c145a1b0184940a0cab67579845c5d15c9b1d4a30bf35e710f290bd0b3",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "85bb728092a63fc6": "7816e0c145a1b0184940a0cab67579845c5d15c9b1d4a30bf35e710f290bd0b3"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "861003760c9f52d0",
-    "type": "paper",
-    "title": "Evaluation of post-irradiation performance of silicon strip sensors affected by low p-stop doping issue",
-    "abstract": "During the production of the new ATLAS18 Inner-Tracker strip sensors for the forthcoming High-Luminosity Large Hadron Collider upgrade, the collaboration observed indications of low p-stop doping in a few sensor batches. Detailed studies of Quality Assurance test structures, such as MOS capacitors with p-stop or Punch-Through Protection structures, showed deviations of parameters dependent on the p-stop doping, observing also inhomogeneity within some of the wafers. Quality Control measurements of full-size sensors from these batches also showed indications of sensor areas with low inter-strip isolation. Although these sensor batches were identified and rejected, the performance of sensors with low p-stop doping after irradiation needs to be evaluated in detail to understand the possible consequences in working conditions. This work presents a complete characterization of the inter-strip characteristics of full-size and miniature ATLAS18 Inner-Tracker strip sensors irradiated with gammas and neutrons, covering a wide range of doses and fluences to study the influence of the ionization and displacement damages on the characteristics of the sensors with defective p-stop isolation. The radiation levels ranged from one equivalent to the first days of the ITk detector in working conditions to the end of the 10-year lifetime of the experiment. The sensors with low p-stop doping show a faster decrease in the inter-strip resistance than those with standard doping at all irradiation levels. Furthermore, results from miniature sensors irradiated only with gamma doses show that those with low p-stop doping fall below the ATLAS specifications much earlier than sensors with standard doping. In contrast, we observe that neutron irradiations increase the inter-strip resistance values for fluences above 4 × 1 0 14 n eq cm − 2 , suggesting that displacement damage dominates over ionization impact for fluences accumulated after only a few months in working conditions, improving the inter-strip isolation and compensating for the deficiencies of low p-stop doping.",
-    "authors": [
-      "Javier Fernández-Tejero",
-      "Èric Bach",
-      "Vladimir Cindro",
-      "Vitaliy Fadeyev",
-      "Pavla Federičová",
-      "Celeste Fleta",
-      "Petr Gallus",
-      "Christoph Thomas Klein",
-      "Jana Kozáková",
-      "Jiří Kroll",
-      "Jiří Kvasnička",
-      "Igor Mandić",
-      "Marcela Mikeštíková",
-      "Miguel Ullán",
-      "Yoshinobu Unno",
-      "David Valero"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171926",
-    "arxiv_id": "",
-    "url": "https://doi.org/10.1016/j.nima.2026.171926",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "particle-cross"
-    ],
-    "tags": [
-      "hadron",
-      "ATLAS"
-    ],
-    "importance": 63,
-    "open_access": null,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "first_seen": "2026-08-08T00:07:32+08:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "hadron",
-      "ATLAS"
-    ],
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-08-08T04:39:53+08:00",
-      "source": "INSPIRE"
-    },
-    "citation_authors": [
-      "Fernández-Tejero, Javier",
-      "Bach, Èric",
-      "Cindro, Vladimir",
-      "Fadeyev, Vitaliy",
-      "Federičová, Pavla",
-      "Fleta, Celeste",
-      "Gallus, Petr",
-      "Klein, Christoph Thomas",
-      "Kozáková, Jana",
-      "Kroll, Jiří",
-      "Kvasnička, Jiří",
-      "Mandić, Igor",
-      "Mikeštíková, Marcela",
-      "Ullán, Miguel",
-      "Unno, Yoshinobu",
-      "Valero, David"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171926",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006522",
-    "citation_metadata_checked": true,
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-08-11T16:57:44+08:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "d9d27614be86391bf61ed3af7cab6b2adb3495b8ddab896cf34fa75f8ad8f5a1",
-    "publication_links": [],
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "861003760c9f52d0": "d9d27614be86391bf61ed3af7cab6b2adb3495b8ddab896cf34fa75f8ad8f5a1"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "00483806eae98f3f",
-    "type": "paper",
-    "title": "Digital and hybrid silicon photomultipliers for high-energy and nuclear physics detectors",
-    "abstract": "Purely digital or hybrid analog digital silicon photomultipliers, based on CMOS SPAD photodetectors, have been developed for a range of high-energy and nuclear physics applications, including at EPFL's AQUA Lab in collaboration with external partners. The requirements can widely differ, such as high timing precision and detection at low event rates for time-of-flight PET (DIGILOG project), very high data rates, spatial granularity, and low light level operation in ring imaging Cherenkov counters (RICH) at colliders (spadRICH), or single-SPAD spatial granularity over large overall areas at low duty cycle when employed as active neutrino targets coupled to scintillating fibers (platonSPAD). Emphasis is often on high photon detection efficiency in the visible, coupled to tiling capabilities. Operation can likely take place at low or even cryogenic temperatures and/or high radiation levels.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Claudio Bruschini",
-      "Edoardo Charbon"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171793",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171793",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "nuclear-general",
-      "particle-cross"
-    ],
-    "tags": [
-      "nuclear physics",
-      "neutrino"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "nuclear physics",
-      "neutrino"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Bruschini, Claudio",
-      "Charbon, Edoardo"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171793",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600519X",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600519X"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "f68264fc4668df263aadba6da92713c7463c3d2027b03c36a7a636ba3337d07e",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "00483806eae98f3f": "f68264fc4668df263aadba6da92713c7463c3d2027b03c36a7a636ba3337d07e"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "0ecc54520b3e9a45",
-    "type": "paper",
-    "title": "Design and performance studies of a granular thin HCAL–MuID detector for the EIC optimized for AI-based reconstruction",
-    "abstract": "We describe the design concept and estimated performance of an iron-scintillator sampling calorimeter for the future Electron Ion Collider. The novel aspect of this detector is a multi-dimensional readout coupled with foreseen excellent timing resolution, enabling time-of-flight capabilities as well as a more compact overall assembly. Machine learning has been integrated into the detector design process from the ground up. Detector design objectives are defined using Machine Learning based reconstruction and Machine Learning is used to optimize the detector design. The highly segmented readout is implemented with Machine Learning algorithms in mind to reach performance levels usually reserved for much more expensive detector systems. The primary physics objective is to serve as a muon detector/ID system and a neutral hadron calorimeter. In EIC kinematics, charged particles are best measured through tracking rather than calorimetry, but the hKLM can identify and measure the momentum of neutral hadrons. The latter are mainly $K_L$'s and neutrons: for lower energies, excellent relative momentum measurements of a few 10\\% are achieved using time of flight, while for higher particle momenta, the energy can be measured calorimetrically with a resolution significantly better than that demonstrated for similar calorimeters read out with less granularity.",
-    "abstract_status": "full",
-    "abstract_source": "Semantic Scholar",
-    "authors": [
-      "Rowan Kelleher",
-      "Anselm Vossen",
-      "Yordanka Ilieva",
-      "William W. Jacobs",
-      "Pawel Nadel-Turonski",
-      "Simon Schneider",
-      "Gerard Visser"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171820",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171820",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "ai-science"
-    ],
-    "tags": [
-      "hadron",
-      "scintillator",
-      "time of flight",
-      "calorimeter",
-      "machine learning"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.88,
-    "classification_evidence": [
-      "hadron",
-      "scintillator",
-      "time of flight",
-      "calorimeter",
-      "machine learning"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://www.elsevier.com/open-access/userlicense/1.0/",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Kelleher, Rowan",
-      "Vossen, Anselm",
-      "Ilieva, Yordanka",
-      "Jacobs, William W.",
-      "Nadel-Turonski, Pawel",
-      "Schneider, Simon",
-      "Visser, Gerard"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171820",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005462",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar"
-    ],
-    "translation_source_hash": "98731424d4124d58b05467e858cb24bdb8f8c9a07fb0aa0575e217d5409ea2b8",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "0ecc54520b3e9a45": "98731424d4124d58b05467e858cb24bdb8f8c9a07fb0aa0575e217d5409ea2b8"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "0f904db9758f4f01",
-    "type": "paper",
-    "title": "A new detection array for underground charged particle spectroscopy at LUNA-400",
-    "abstract": "Nuclear astrophysics experiments at low energies greatly benefit from the background reduction afforded by deep underground laboratories, allowing the detection of rare events from low-probability nuclear reactions. While the advantages of this approach are well-known for reactions emitting photons, this strategy has been exploited less for reactions emitting exclusively charged-particles. Here, we report on the construction and commissioning of a new charged-particle detection array designed for measurements of nuclear reactions at the LUNA-400 accelerator, located deep underground in INFN Laboratori Nazionali del Gran Sasso (Italy). We describe the challenges and requirements for this array, and report on its performance for future physics studies.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "L. Barbieri",
-      "J.J. Marsh",
-      "C.G. Bruno",
-      "M. Aliotta",
-      "C. Ananna",
-      "F. Barile",
-      "D. Bemmerer",
-      "A. Best",
-      "R. Biasissi",
-      "A. Boeltzig",
-      "R. Bonnell",
-      "C. Broggini",
-      "A. Caciolli",
-      "M. Campostrini",
-      "F. Casaburo",
-      "F. Cavanna",
-      "T. Chillery",
-      "G.F. Ciani",
-      "P. Colombetti",
-      "A. Compagnucci",
-      "P. Corvisiero",
-      "L. Csedreki",
-      "T. Davinson",
-      "R. Depalo",
-      "L. Dalla Vedova",
-      "A. Di Leva",
-      "Z. Elekes",
-      "F. Ferraro",
-      "A. Formicola",
-      "Zs. Fülöp",
-      "G. Gervino",
-      "R.M. Gesuè",
-      "G. Gosta",
-      "A. Guglielmetti",
-      "C. Gustavino",
-      "Gy. Gyürky",
-      "G. Imbriani",
-      "J. Jones",
-      "M. Junker",
-      "M. Lugaro"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171767",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171767",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "accelerators",
-      "nuclear-astrophysics"
-    ],
-    "tags": [
-      "nuclear astrophysics",
-      "accelerator"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "nuclear astrophysics",
-      "accelerator"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Barbieri, L.",
-      "Marsh, J.J.",
-      "Bruno, C.G.",
-      "Aliotta, M.",
-      "Ananna, C.",
-      "Barile, F.",
-      "Bemmerer, D.",
-      "Best, A.",
-      "Biasissi, R.",
-      "Boeltzig, A.",
-      "Bonnell, R.",
-      "Broggini, C.",
-      "Caciolli, A.",
-      "Campostrini, M.",
-      "Casaburo, F.",
-      "Cavanna, F.",
-      "Chillery, T.",
-      "Ciani, G.F.",
-      "Colombetti, P.",
-      "Compagnucci, A.",
-      "Corvisiero, P.",
-      "Csedreki, L.",
-      "Davinson, T.",
-      "Depalo, R.",
-      "Vedova, L. Dalla",
-      "Di Leva, A.",
-      "Elekes, Z.",
-      "Ferraro, F.",
-      "Formicola, A.",
-      "Fülöp, Zs.",
-      "Gervino, G.",
-      "Gesuè, R.M.",
-      "Gosta, G.",
-      "Guglielmetti, A.",
-      "Gustavino, C.",
-      "Gyürky, Gy.",
-      "Imbriani, G.",
-      "Jones, J.",
-      "Junker, M.",
-      "Lugaro, M."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171767",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226004936",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex"
-    ],
-    "translation_source_hash": "ab9442bd30edfbaa79f61ce197e711e6dbf78f6912afd7d60862d5f142b0d7eb",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "0f904db9758f4f01": "ab9442bd30edfbaa79f61ce197e711e6dbf78f6912afd7d60862d5f142b0d7eb"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "d9545dd0016183d1",
-    "type": "paper",
-    "title": "A brief history of timing",
-    "abstract": "This review traces the evolution of precision timing in particle physics experiments, from the first large-scale applications of scintillator and photomultiplier tube (PMT) systems in the 1990s to the picosecond-precision detectors of future colliders. Four technological generations are identified: (i) the era of discrete electronics (NIM, CAMAC, VME) and PMTs, which established the three canonical uses of timing – particle identification via time-of-flight, background and pile-up rejection, and directionality triggering; (ii) the silicon revolution enabled by Silicon Photomultipliers (SiPMs), Low-Gain Avalanche Diodes (LGADs), and Application-Specific Integrated Circuits (ASICs); (iii) the current transition to ubiquitous four-dimensional (4D) tracking, in which time is a coordinate measured at every point along a particle trajectory. Under-construction systems at the HL-LHC (CMS MTD, ATLAS HGTD, CMS HGCAL) demonstrate the maturity of 30–50 ps silicon timing at the million-channel scale. The EIC, LHCb VELO Upgrade II, and ALICE 3 push this technology into new regimes of radiation hardness, material budget, and granularity. (iv) The Far-future facilities such as the Muon Collider and FCC require a further leap to ∼ 10 ps, setting the agenda for the next decade of detector R&D.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "N. Cartiglia"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171852",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171852",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "particle-cross"
-    ],
-    "tags": [
-      "ALICE",
-      "scintillator",
-      "particle identification",
-      "photomultiplier",
-      "particle physics",
-      "LHCb",
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental",
-      "review"
-    ],
-    "classification_confidence": 0.98,
-    "classification_evidence": [
-      "ALICE",
-      "scintillator",
-      "particle identification",
-      "photomultiplier",
-      "particle physics",
-      "LHCb"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Cartiglia, N."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171852",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005784",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex"
-    ],
-    "translation_source_hash": "bbf42c4db59b5a8a1af81ac57b38367985a50dc70c919cdccf7a386d407abc15",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "d9545dd0016183d1": "bbf42c4db59b5a8a1af81ac57b38367985a50dc70c919cdccf7a386d407abc15"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "65a125683f99d473",
-    "type": "paper",
-    "title": "Implementation of a new Geant4 class for angle–energy correlated source distributions",
-    "abstract": "The General Particle Source (GPS) in the Geant4 toolkit provides flexible mechanisms for defining primary particle distributions through macro commands. Although GPS supports user-specified angular and energy spectra, histogram-based inputs are sampled independently, limiting its ability to represent sources in which particle energy and emission angle are intrinsically correlated. This work presents an extension to GPS that enables the use of two-dimensional correlated angular–energy distributions. The implementation introduces a new source distribution class and associated macro commands that allow externally generated spectra to be imported and sampled while preserving their native correlations. Details of the software design, sampling algorithm, and validation procedures are provided, with benchmark studies performed for neutron sources relevant to Boron Neutron Capture Therapy and cosmic radiation applications.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Alessandro Colombi",
-      "Ian Postuma",
-      "Andrea Fontana"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171864",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171864",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq"
-    ],
-    "tags": [
-      "neutron capture"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "neutron capture"
-    ],
-    "importance": 62,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Colombi, Alessandro",
-      "Postuma, Ian",
-      "Fontana, Andrea"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171864",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005905",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex"
-    ],
-    "translation_source_hash": "9078c98fcd2b8b48e11bd2b4166463b5a7bb5195a371f64f5bf70a3ac06f2857",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "65a125683f99d473": "9078c98fcd2b8b48e11bd2b4166463b5a7bb5195a371f64f5bf70a3ac06f2857"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "2c81e4290fe310c2",
-    "type": "paper",
-    "title": "Experimental evaluation of a SPECT module for prompt gamma-based dose monitoring in Boron Neutron Capture Therapy",
-    "abstract": "Boron Neutron Capture Therapy (BNCT) is an advanced cancer treatment that combines radiation therapy with targeted drug delivery. It is promising for treating tumors that are challenging to address with conventional methods, but requires precise dose monitoring to work effectively. This can be achieved by detecting the prompt 478 keV gamma rays produced by boron neutron capture reactions during irradiations. In this work, we present experimental measurements performed with a single-unit SPECT module based on a new version of the BeNEdiCTE detector. The detector uses a LaBr 3 (Ce, Sr) monolithic crystal read out by silicon photomultipliers and custom electronics. To minimize background contribution, the new version of the BeNEdiCTE detector features electronic boards realized with a boron-free material and a new case in Teflon. It also features reduced dead time, enabling reliable operation under high neutron flux conditions. We analyzed background and evaluated the impact of various detector materials and shielding configurations at the Laboratorio di Energia Nucleare Applicata (LENA) in Pavia, Italy. We detected boron concentrations down to 250 ppm in a volume of 5 mL during measurements with a neutron flux of 3.14 × 1 0 6 n cm − 2 s − 1 . We also performed tomographic measurements by rotating the SPECT module at four different angles around the sample. We successfully detected the boron signal at all angles and reconstructed a 3D image of a couple of vials with a spatial resolution better than 1 cm. These results demonstrate the potential of the BeNEdiCTE detector for real-time monitoring of boron distribution during BNCT.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "F. Ghisio",
-      "T. Ferri",
-      "M. Pandocchi",
-      "M. Carminati",
-      "C. Fiorini",
-      "G. Mocerino",
-      "L. Grisoni",
-      "D. Mazzucconi",
-      "D. Ramos",
-      "G. Iaselli",
-      "G. Pugliese",
-      "V. Pascali",
-      "N. Protti",
-      "G. Borghi"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171898",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171898",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq"
-    ],
-    "tags": [
-      "neutron capture"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "neutron capture"
-    ],
-    "importance": 62,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Ghisio, F.",
-      "Ferri, T.",
-      "Pandocchi, M.",
-      "Carminati, M.",
-      "Fiorini, C.",
-      "Mocerino, G.",
-      "Grisoni, L.",
-      "Mazzucconi, D.",
-      "Ramos, D.",
-      "Iaselli, G.",
-      "Pugliese, G.",
-      "Pascali, V.",
-      "Protti, N.",
-      "Borghi, G."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171898",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006248",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006248"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "35557e78221a4297cb33c509c823ef5129f4777db2e992cfdeb1bd003dc41b06",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "2c81e4290fe310c2": "35557e78221a4297cb33c509c823ef5129f4777db2e992cfdeb1bd003dc41b06"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "37ab7a874bb3cad9",
-    "type": "paper",
-    "title": "Upgrade of the front-end electronics of the RPC detector stack at TIFR",
-    "abstract": "A Cosmic Muon Veto detector (CMVD) is being built at TIFR for the feasibility study of shallow depth Neutrino experiments. In this experiment, a Resistive Plate Chamber (RPC) stack is the primary muon detector, and its performance is vital for the success of the CMVD results. Since 2008, a 12 layered 1 m × 1 m Cosmic Muon tracker, based on Resistive Plate Chamber (RPC), has been operational at TIFR. An in-house-developed Data Acquisition (DAQ) chain has been configured to collect data using a VME backend. The stability of the long-term operation was hampered due to sudden pick-up of electronic noise in the stack and instability of the front-end amplifiers. A permanent solution was needed to improve the data quality with new age technology. One way is to design and mount amplifier cum discriminator boards as close as possible to the detector and transmit the differential logic signals to the digital front-end. Upgradation was also necessary to improve the power consumption of the electronics. A compact 8-in-1 NINO amplifier-cum-discriminator boards and adaptor boards have been specially designed and developed for this purpose. All HMC based front-end amplifier boards and analog front-end boards have been replaced with new front-end electronics. The performance of each RPC layer has been thoroughly tested after the installation of the NINO amplifier boards along with the adapter boards before it is inserted into the stack. In this paper a scheme of modified DAQ system, integration, and RPC performance in terms of efficiency and noise rate are discussed. •The optimisation of operating voltage of RPCs using position resolution.•Troubleshooting of the cross-talk issues in the RPCs.•Folding Algorithm to estimate the true cosmic muon spectrum.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "R.R. Shinde",
-      "Gobinda Majumder",
-      "Mandar Saraf",
-      "Raj Bhupen Shah",
-      "S. Pethuraj"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171846",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171846",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "data acquisition",
-      "DAQ",
-      "front-end electronics",
-      "neutrino"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.8,
-    "classification_evidence": [
-      "data acquisition",
-      "DAQ",
-      "front-end electronics",
-      "neutrino"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Shinde, R.R.",
-      "Majumder, Gobinda",
-      "Saraf, Mandar",
-      "Shah, Raj Bhupen",
-      "Pethuraj, S."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171846",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005723",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "98c2a901b2b65c7b2dfb9cf8174196df16273539168debab482a94b965c40ca8",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "37ab7a874bb3cad9": "98c2a901b2b65c7b2dfb9cf8174196df16273539168debab482a94b965c40ca8"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "52099cb7a9ab35fd",
-    "type": "paper",
-    "title": "The super fine-grained detector for the T2K neutrino oscillation experiment",
-    "abstract": "The magnetised near detector ND280 of the long-baseline neutrino experiment T2K has been upgraded to improve its detection performance and, consequently, enhance our understanding of neutrino-nucleus interactions, reducing the systematic uncertainties in measurements of the neutrino oscillation parameters. A key component of the upgrade is a novel segmented plastic scintillator detector, called the Super Fine-Grained Detector (SuperFGD), made of approximately 2 million optically isolated 1 cm 3 cubes read out by three orthogonal wavelength-shifting fibres. Scintillation photons are detected by 55,888 Hamamatsu Multi-Pixel Photon Counters. The SuperFGD provides 3D images of neutrino interactions by tracking the final-state charged particles produced isotropically, including protons down to a threshold of around 330 MeV/ c . The high light yield of SuperFGD greatly improves particle identification and the sub-nanosecond time resolution provides an excellent identification of Michel electrons. The SuperFGD is also able to detect neutrons from neutrino interactions and, for the first time in a neutrino experiment, to reconstruct their kinetic energy using a fine detector segmentation and by measuring the time-of-flight with sub-nanosecond precision. In this article the details of the detector design, construction and performance are described. The detector was installed in ND280 and successfully commissioned with cosmic data in 2023 and, later, with the T2K neutrino beam. The detector response has been characterised with the 2023 and 2024 data and the results are reported in this article.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "S. Abe",
-      "H. Alarakia-Charles",
-      "I. Alekseev",
-      "T. Arai",
-      "T. Arihara",
-      "S. Arimoto",
-      "A.M. Artikov",
-      "Y. Awataguchi",
-      "N. Babu",
-      "V. Baranov",
-      "G. Barr",
-      "D. Barrow",
-      "L. Bartoszek",
-      "A. Beliakova",
-      "L. Bernardi",
-      "L. Berns",
-      "S. Bhattacharjee",
-      "A.V. Boikov",
-      "A. Blondel",
-      "A. Bonnemaison",
-      "F. Cadoux",
-      "S. Cap",
-      "A. Cauchois",
-      "J. Chakrani",
-      "P.S. Chong",
-      "A. Chvirova",
-      "M. Danilov",
-      "C. Davis",
-      "V. Davouloury",
-      "Yu.I. Davydov",
-      "A. Dergacheva",
-      "C. Domangue",
-      "D. Douqa",
-      "T.A. Doyle",
-      "O. Drapier",
-      "A. Eguchi",
-      "J. Elias",
-      "G. Erofeev",
-      "Y. Favre",
-      "D. Fedorova"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171882",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171882",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "scintillator",
-      "particle identification",
-      "detector response",
-      "neutrino"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.8,
-    "classification_evidence": [
-      "scintillator",
-      "particle identification",
-      "detector response",
-      "neutrino"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Abe, S.",
-      "Alarakia-Charles, H.",
-      "Alekseev, I.",
-      "Arai, T.",
-      "Arihara, T.",
-      "Arimoto, S.",
-      "Artikov, A.M.",
-      "Awataguchi, Y.",
-      "Babu, N.",
-      "Baranov, V.",
-      "Barr, G.",
-      "Barrow, D.",
-      "Bartoszek, L.",
-      "Beliakova, A.",
-      "Bernardi, L.",
-      "Berns, L.",
-      "Bhattacharjee, S.",
-      "Boikov, A.V.",
-      "Blondel, A.",
-      "Bonnemaison, A.",
-      "Cadoux, F.",
-      "Cap, S.",
-      "Cauchois, A.",
-      "Chakrani, J.",
-      "Chong, P.S.",
-      "Chvirova, A.",
-      "Danilov, M.",
-      "Davis, C.",
-      "Davouloury, V.",
-      "Davydov, Yu.I.",
-      "Dergacheva, A.",
-      "Domangue, C.",
-      "Douqa, D.",
-      "Doyle, T.A.",
-      "Drapier, O.",
-      "Eguchi, A.",
-      "Elias, J.",
-      "Erofeev, G.",
-      "Favre, Y.",
-      "Fedorova, D."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171882",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600608X",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600608X"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "7499932c1e8eb25a7de92bb259a15eca12cbceb7f104e52fbe1980ae7141a69f",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "52099cb7a9ab35fd": "7499932c1e8eb25a7de92bb259a15eca12cbceb7f104e52fbe1980ae7141a69f"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "2bdd2f1aa8ab8c07",
-    "type": "paper",
-    "title": "The ATLAS high-granularity timing detector for the HL-LHC: Project status and results",
-    "abstract": "The High-Luminosity LHC (HL-LHC) will deliver instantaneous luminosities of up to 7.5 × 10 34 cm −2 s −1 , with average pileup values of about 200 interactions per bunch crossing. The resulting degradation of track-vertex association in the forward region motivates the installation of the High-Granularity Timing Detector (HGTD) in front of the ATLAS liquid argon endcap calorimeters. The HGTD, based on Low Gain Avalanche Detector (LGAD) technology, covers the pseudorapidity range 2.4 < | η | < 4.0 and provides per-track timing with a target resolution of 30–50 ps, enabling temporal discrimination of interactions occurring within the same spatial region and supporting bunch-by-bunch luminosity measurements. These proceedings present the current status of the HGTD project and recent results. Test-beam measurements demonstrate a best time resolution of 36 ps with a pre-production sensor under optimal conditions, achieved through a detailed calibration strategy including per-channel TOA linearization, MCP-based LSB extraction, per-cycle Vernier calibration, and per-pixel time-walk correction. Radiation hardness studies confirm that carbon-enriched LGAD sensors maintain adequate gain and timing performance after irradiation to 2.5 × 10 15 n e q cm −2 (1 MeV), at significantly lower bias voltages than non-carbon enriched devices. Electrical characterization through C – V measurements provides a robust determination of the gain-layer depletion voltage, validated against TCT measurements. Simulation studies further demonstrate that the HGTD hit multiplicity is highly linear with the number of interactions up to μ ∼ 200, confirming its potential as a precise luminometer.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "Helena Santos"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171856",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171856",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental",
-      "theoretical"
-    ],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "ATLAS"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Santos, Helena"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171856",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005826",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005826"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "3991da4c14d0379750ec751a5cca5a334e27a3ba1d2998f7188725a2ade699d9",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "2bdd2f1aa8ab8c07": "3991da4c14d0379750ec751a5cca5a334e27a3ba1d2998f7188725a2ade699d9"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "6dc4053f250fb57d",
-    "type": "paper",
-    "title": "TCAD (SPICE) simulation of n-Fz DSSSD irradiated by protons for the R3B experiment",
-    "abstract": "Radiation-hard n-Fz DSSSD will be used in the Silicon Tracker for the detection of two-dimensional position and energy loss measurement of the incident protons in the R3B experiment at FAIR, GSI, Darmstadt, Germany. The test structure fabricated at BEL, Bengaluru, India, is used for a better understanding of the design idea of the proposed DSSSD detector structure. The detectors and their signal processing electronics using a test circuit as per the R3B ASIC are studied using the Silvaco ATLAS device TCAD tool and SPICE simulation of the circuit within the proton fluence of 2-8×10 14 neq./cm 2 . The results are useful for the design of the radiation-hard 200 μm AC-coupled double-sided silicon microstrip detector equipped with an intra guard ring and an outer edge wider guard ring structure for the phase 1 radiation environment after recording its signal performance in the full detector system for the R3B experiment.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "Puspita Chatterjee",
-      "Nitu Saini",
-      "Shilpa Patyal",
-      "Balwinder Kaur",
-      "Jaspreet Kaur",
-      "Ajay K. Srivastava"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171862",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171862",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental",
-      "theoretical"
-    ],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "ATLAS"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Chatterjee, Puspita",
-      "Saini, Nitu",
-      "Patyal, Shilpa",
-      "Kaur, Balwinder",
-      "Kaur, Jaspreet",
-      "Srivastava, Ajay K."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171862",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005887",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "905769f640e3ecb3ed007b4e5ff5b19edfe0abdc6a57fedd74da659ead7050fe",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "6dc4053f250fb57d": "905769f640e3ecb3ed007b4e5ff5b19edfe0abdc6a57fedd74da659ead7050fe"
     },
     "merge_evidence": [
       "record-id"
@@ -4746,7 +1305,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/y4fg-ltwl",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-24T00:11:45+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "history_month": "2026-10",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -5107,7 +1666,7 @@
     "publisher_url": "https://www.nature.com/articles/s42005-026-02977-x",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "60a139f05e54c7a33d761cde0ee7cee1884b674ae8146a4a3144752562ce5cec",
     "record_aliases": [],
@@ -5206,7 +1765,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80211-6",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "ae667b3c92978f432783929700de7a0d565b90b787e80b9eb1bde8d5f77a0708",
     "record_aliases": [],
@@ -5221,445 +1780,748 @@
     ]
   },
   {
-    "id": "4944b7474cd317d1",
+    "id": "62648f17339d0dc7",
     "type": "paper",
-    "title": "Status and performance of the GlueX DIRC",
-    "abstract": "The GlueX experiment is located in experimental Hall D at Jefferson Lab (JLab) and provides a unique capability to search for hybrid mesons in high-energy photoproduction, utilizing a ∼ 9 GeV linearly polarized photon beam. Since 2020 a Detector of Internally Reflected Cherenkov light (DIRC) has been in use at GlueX, utilizing components from the decommissioned BaBar DIRC. In this contribution we will discuss the status and performance of the GlueX DIRC with the data collected to date, including recent developments in the use of machine learning for particle identification.",
+    "title": "Search for H → c c ¯ and Measurement of H → b b ¯ in Vector-Boson Fusion Production with the ATLAS Detector",
+    "abstract": "The first search for standard model (SM) Higgs bosons decaying into a charm quark-antiquark pair ( H → c c ¯ ) via vector-boson fusion (VBF) production at the Large Hadron Collider is presented. The datasets used correspond to integrated luminosities of 37.5 and 51.5 fb − 1 and were collected by the ATLAS detector from proton-proton collisions at s = 13 and 13.6 TeV, respectively. The observed (expected) upper limit on the H → c c ¯ production cross section times branching ratio is 41 (28) times the SM prediction at 95% confidence level (CL). Combining this search with a previous H → c c ¯ search in associated production with a W or Z boson yields an observed (expected) limit on the Higgs-charm Yukawa coupling modifier of | κ c | < 4.7 ( 3.9 ) . Higgs boson decay into a bottom quark-antiquark pair ( H → b b ¯ ) is measured simultaneously using the 51.5 fb − 1 dataset at s = 13.6 TeV , with an observed signal strength of 0.97 − 0.50 + 0.57 relative to the SM expectation. When combined with previous H → b b ¯ results at 13 TeV, the observed (expected) significance reaches 3.2 (3.6) standard deviations, providing evidence for H → b b ¯ events from VBF.",
     "abstract_status": "full",
-    "abstract_source": "INSPIRE",
+    "abstract_source": "Crossref",
     "authors": [
-      "J.R. Stevens"
+      "G. Aad",
+      "E. Aakvaag",
+      "B. Abbott",
+      "S. Abdelhameed",
+      "K. Abeling",
+      "N. J. Abicht",
+      "S. H. Abidi",
+      "M. Aboelela",
+      "A. Aboulhorma",
+      "H. Abramowicz",
+      "B. S. Acharya",
+      "A. Ackermann",
+      "C. Adam Bourdarios",
+      "L. Adamczyk",
+      "S. V. Addepalli",
+      "M. J. Addison",
+      "J. Adelman",
+      "A. Adiguzel",
+      "T. Adye",
+      "A. A. Affolder",
+      "Y. Afik",
+      "M. N. Agaras",
+      "A. Aggarwal",
+      "C. Agheorghiesei",
+      "F. Ahmadov",
+      "S. Ahuja",
+      "S. Ahuja",
+      "X. Ai",
+      "G. Aielli",
+      "A. Aikot",
+      "M. Ait Tamlihat",
+      "B. Aitbenchikh",
+      "T. P. A. Åkesson",
+      "D. Akiyama",
+      "N. N. Akolkar",
+      "S. Aktas",
+      "G. L. Alberghi",
+      "J. Albert",
+      "U. Alberti",
+      "P. Albicocco"
     ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "source": "Physical Review Letters",
+    "source_short": "PRL",
     "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171873",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171873",
-    "pdf_url": "",
+    "doi": "10.1103/6jm3-jyrl",
+    "arxiv_id": "2511.21911",
+    "url": "https://doi.org/10.1103/6jm3-jyrl",
+    "pdf_url": "https://arxiv.org/pdf/2511.21911",
     "categories": [
-      "detectors-daq",
-      "ai-science"
+      "high-energy-nuclear",
+      "particle-cross"
     ],
     "tags": [
-      "particle identification",
-      "machine learning"
+      "hadron",
+      "standard model",
+      "ATLAS"
     ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "particle identification",
-      "machine learning"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Stevens, J.R."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171873",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005991",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "aed6a20b70025ffd43dbbcea7a02bd5eb305d99d429cf05fea3104983b58295f",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "4944b7474cd317d1": "aed6a20b70025ffd43dbbcea7a02bd5eb305d99d429cf05fea3104983b58295f"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "fe97ae8c94bbdb7b",
-    "type": "paper",
-    "title": "Simulations of radiation-induced charge loss in ALICE ITS3 MAPS prototypes",
-    "abstract": "The Inner Tracking System 3 (ITS3) is the upgrade of the ALICE vertex detector at CERN for the LHC Long Shutdown 3. It will use bent, wafer-scale monolithic pixel sensors manufactured in the TPSCo 65 nm process, reducing the material budget to 0.09 % X 0 and the innermost layer radius to 19 mm, thus improving by a factor of 2 the impact parameter resolution for a charged particle transverse momentum of 1 GeV/ c . Several 65 nm prototypes were produced and characterized using radioactive sources, in particular 55 Fe, to assess charge collection performance and validate the technology. Although the radiation hardness requirement for ITS3 ( 1 0 13 1 MeV n eq cm −2 ) is satisfied, higher irradiation levels were explored to validate the radiation-damage model under more severe conditions. These higher levels cause a degradation of the 55 Fe spectra due to effects such as carrier trapping and doping reduction. To investigate these effects, simulating the charge transport mechanisms and collection process is essential. TCAD tools were used to model the sensor electric field and a Monte Carlo simulation to simulate charge transport and collection, with the 55 Fe X-ray spectrum as a sensitive reference. The simulated spectra showed very good consistency with the experimental measurements, thereby validating the model’s accuracy.",
-    "authors": [
-      "I. Sanna",
-      "C. Lemoine",
-      "G. Borghello",
-      "W. Snoeys"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171922",
-    "arxiv_id": "",
-    "url": "https://doi.org/10.1016/j.nima.2026.171922",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear"
-    ],
-    "tags": [
-      "ALICE"
-    ],
-    "importance": 61,
-    "open_access": null,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "first_seen": "2026-08-08T00:07:32+08:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "primary_topic": "detectors-daq",
+    "primary_topic": "high-energy-nuclear",
     "methods": [
       "experimental",
-      "theoretical"
+      "theoretical",
+      "review"
     ],
-    "classification_confidence": 0.56,
+    "classification_confidence": 0.72,
     "classification_evidence": [
-      "ALICE"
+      "hadron",
+      "standard model",
+      "ATLAS"
     ],
+    "importance": 61,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +9",
+      "跨领域关联 +2",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
     "license": "",
     "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
+      "https://link.aps.org/licenses/aps-default-license",
+      "https://creativecommons.org/licenses/by/4.0/"
     ],
     "rights_status": "unknown",
     "figures": [],
     "figure_status": "rights_unknown",
     "citation_authors": [
-      "Sanna, I.",
-      "Lemoine, C.",
-      "Borghello, G.",
-      "Snoeys, W."
+      "Aad, G.",
+      "Aakvaag, E.",
+      "Abbott, B.",
+      "Abdelhameed, S.",
+      "Abeling, K.",
+      "Abicht, N. J.",
+      "Abidi, S. H.",
+      "Aboelela, M.",
+      "Aboulhorma, A.",
+      "Abramowicz, H.",
+      "Acharya, B. S.",
+      "Ackermann, A.",
+      "Adam Bourdarios, C.",
+      "Adamczyk, L.",
+      "Addepalli, S. V.",
+      "Addison, M. J.",
+      "Adelman, J.",
+      "Adiguzel, A.",
+      "Adye, T.",
+      "Affolder, A. A.",
+      "Afik, Y.",
+      "Agaras, M. N.",
+      "Aggarwal, A.",
+      "Agheorghiesei, C.",
+      "Ahmadov, F.",
+      "Ahuja, S.",
+      "Ahuja, S.",
+      "Ai, X.",
+      "Aielli, G.",
+      "Aikot, A.",
+      "Ait Tamlihat, M.",
+      "Aitbenchikh, B.",
+      "Åkesson, T. P. A.",
+      "Akiyama, D.",
+      "Akolkar, N. N.",
+      "Aktas, S.",
+      "Alberghi, G. L.",
+      "Albert, J.",
+      "Alberti, U.",
+      "Albicocco, P."
     ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171922",
+    "journal_abbrev": "Phys. Rev. Lett.",
+    "volume": "137",
+    "issue": "24",
+    "pages": "241801",
     "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006480",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/6jm3-jyrl",
     "citation_metadata_checked": true,
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-09-10T23:37:56+00:00",
-      "source": "OpenAlex"
-    },
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-08-11T16:58:16+08:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006480"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-09-10T23:37:56+00:00",
-      "source": "INSPIRE"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-08-11T17:05:16+08:00",
-      "source": "Semantic Scholar"
-    },
+    "first_seen": "2026-09-17T23:51:07+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
+    "history_month": "2026-09",
     "abstract_checked_sources": [
       "期刊官网/Cite",
       "OpenAlex",
       "Semantic Scholar",
       "INSPIRE"
     ],
-    "translation_source_hash": "1ef1f49545d328519dcd5c4bbd075e84e826ed634bf2d52b23c5512c120b38de",
-    "publication_links": [],
+    "publisher_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-10-18T23:52:11+00:00",
+      "source": "Publisher",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/6jm3-jyrl"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "ready",
+      "checked_at": "2026-10-18T23:52:11+00:00",
+      "source": "OpenAlex"
+    },
+    "semantic_scholar_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-09-17T23:51:07+00:00",
+      "source": "Semantic Scholar"
+    },
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-09-17T23:51:07+00:00",
+      "source": "INSPIRE"
+    },
+    "summary": "",
+    "content": "",
     "record_aliases": [],
     "abstract_source_type": "journal",
+    "publication_links": [
+      {
+        "relation": "has-preprint",
+        "id": "10.48550/arXiv.2511.21911",
+        "id_type": "doi"
+      }
+    ],
     "figure_enrichment": "",
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
-      "fe97ae8c94bbdb7b": "1ef1f49545d328519dcd5c4bbd075e84e826ed634bf2d52b23c5512c120b38de"
+      "62648f17339d0dc7": "00347c432674b252a10257a07553f9792f2224f4045f7e7b92c6897b14df554d"
     },
     "merge_evidence": [
       "record-id"
-    ]
+    ],
+    "translation_source_hash": "56941f2c5854d3d562a87615a529dcc952d995586ff93cc329b356c858fdaa9d",
+    "arxiv_url": "https://arxiv.org/abs/2511.21911",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2511.21911",
+    "versions": [
+      {
+        "id": "62648f17339d0dc7",
+        "title": "Search for H → c c ¯ and Measurement of H → b b ¯ in Vector-Boson Fusion Production with the ATLAS Detector",
+        "abstract": "The first search for standard model (SM) Higgs bosons decaying into a charm quark-antiquark pair ( H → c c ¯ ) via vector-boson fusion (VBF) production at the Large Hadron Collider is presented. The datasets used correspond to integrated luminosities of 37.5 and 51.5 fb − 1 and were collected by the ATLAS detector from proton-proton collisions at s = 13 and 13.6 TeV, respectively. The observed (expected) upper limit on the H → c c ¯ production cross section times branching ratio is 41 (28) times the SM prediction at 95% confidence level (CL). Combining this search with a previous H → c c ¯ search in associated production with a W or Z boson yields an observed (expected) limit on the Higgs-charm Yukawa coupling modifier of | κ c | < 4.7 ( 3.9 ) . Higgs boson decay into a bottom quark-antiquark pair ( H → b b ¯ ) is measured simultaneously using the 51.5 fb − 1 dataset at s = 13.6 TeV , with an observed signal strength of 0.97 − 0.50 + 0.57 relative to the SM expectation. When combined with previous H → b b ¯ results at 13 TeV, the observed (expected) significance reaches 3.2 (3.6) standard deviations, providing evidence for H → b b ¯ events from VBF.",
+        "abstract_source": "Crossref",
+        "authors": [
+          "G. Aad",
+          "E. Aakvaag",
+          "B. Abbott",
+          "S. Abdelhameed",
+          "K. Abeling",
+          "N. J. Abicht",
+          "S. H. Abidi",
+          "M. Aboelela",
+          "A. Aboulhorma",
+          "H. Abramowicz",
+          "B. S. Acharya",
+          "A. Ackermann",
+          "C. Adam Bourdarios",
+          "L. Adamczyk",
+          "S. V. Addepalli",
+          "M. J. Addison",
+          "J. Adelman",
+          "A. Adiguzel",
+          "T. Adye",
+          "A. A. Affolder",
+          "Y. Afik",
+          "M. N. Agaras",
+          "A. Aggarwal",
+          "C. Agheorghiesei",
+          "F. Ahmadov",
+          "S. Ahuja",
+          "S. Ahuja",
+          "X. Ai",
+          "G. Aielli",
+          "A. Aikot",
+          "M. Ait Tamlihat",
+          "B. Aitbenchikh",
+          "T. P. A. Åkesson",
+          "D. Akiyama",
+          "N. N. Akolkar",
+          "S. Aktas",
+          "G. L. Alberghi",
+          "J. Albert",
+          "U. Alberti",
+          "P. Albicocco"
+        ],
+        "citation_authors": [
+          "Aad, G.",
+          "Aakvaag, E.",
+          "Abbott, B.",
+          "Abdelhameed, S.",
+          "Abeling, K.",
+          "Abicht, N. J.",
+          "Abidi, S. H.",
+          "Aboelela, M.",
+          "Aboulhorma, A.",
+          "Abramowicz, H.",
+          "Acharya, B. S.",
+          "Ackermann, A.",
+          "Adam Bourdarios, C.",
+          "Adamczyk, L.",
+          "Addepalli, S. V.",
+          "Addison, M. J.",
+          "Adelman, J.",
+          "Adiguzel, A.",
+          "Adye, T.",
+          "Affolder, A. A.",
+          "Afik, Y.",
+          "Agaras, M. N.",
+          "Aggarwal, A.",
+          "Agheorghiesei, C.",
+          "Ahmadov, F.",
+          "Ahuja, S.",
+          "Ahuja, S.",
+          "Ai, X.",
+          "Aielli, G.",
+          "Aikot, A.",
+          "Ait Tamlihat, M.",
+          "Aitbenchikh, B.",
+          "Åkesson, T. P. A.",
+          "Akiyama, D.",
+          "Akolkar, N. N.",
+          "Aktas, S.",
+          "Alberghi, G. L.",
+          "Albert, J.",
+          "Alberti, U.",
+          "Albicocco, P."
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "source": "Physical Review Letters",
+        "source_short": "PRL",
+        "source_type": "journal",
+        "doi": "10.1103/6jm3-jyrl",
+        "url": "https://doi.org/10.1103/6jm3-jyrl",
+        "journal_abbrev": "Phys. Rev. Lett.",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/6jm3-jyrl",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "56941f2c5854d3d562a87615a529dcc952d995586ff93cc329b356c858fdaa9d",
+        "arxiv_id": "2511.21911",
+        "volume": "137",
+        "issue": "24",
+        "pages": "241801",
+        "pdf_url": "https://arxiv.org/pdf/2511.21911"
+      }
+    ],
+    "journal_published": "2026-12-07"
   },
   {
-    "id": "be923471f162620e",
+    "id": "4a7d2d2e7ab08537",
     "type": "paper",
-    "title": "Recent application studies of an INTPIX4NA SOIPIX detector-based X-ray camera using an SiTCP-XG 10GbE-based high-speed readout system at KEK facilities",
-    "abstract": "The Silicon-On-Insulator PIXel (SOIPIX) detector is a unique monolithic structure imaging device currently being developed by the SOIPIX group, led by the High Energy Accelerator Research Organization (KEK). Our detector team at the KEK Photon Factory (PF) has developed an X-ray camera based on the INTPIX4NA SOIPIX detector. This detector provides a sensitive area of 14.1 $\\times$ 8.7 $\\mathrm{mm^2}$, with 425,984 pixels arranged in an 832-column $\\times$ 512-row matrix and a pixel size of 17 $\\times$ 17 $\\mathrm{\\mu m^{2}}$, and offers high spatial resolution and excellent sensitivity under low-intensity X-ray conditions. The readout system used in the X-ray camera is developed at the PF. It is equipped with SiTCP-XG, a 10 Gb Ethernet network controller implemented on a field-programmable gate array, enabling high-frame-rate imaging at several hundred hertz. We are currently investigating the applicability of this X-ray camera in several experiments at KEK. Herein, we report three recent application studies: (1) X-ray zooming microscope optics using two Fresnel zone plates at PF AR-NE1A; (2) phase-contrast X-ray imaging system using a two-crystal X-ray interferometer at PF BL-14C; and (3) nondestructive lithium detection in Li-ion battery electrode materials using muonic X-rays at J-PARC MLF Muon D2.",
+    "title": "Upstream Laser-based Longitudinal Enhancement of Relativistic Photoelectrons",
+    "abstract": "Abstract Controlling the longitudinal phase space of high-brightness relativistic electron beams is important for advancing a broad range of charged-particle-based instrumentation and scientific frontiers. A generalized method for achieving this control involves manipulating the photoemission laser’s temporal distribution at the picosecond level, a long-standing technical challenge. Here, we demonstrate that introducing a controlled longitudinal ramp to a flattop distribution can counteract accelerator-induced distortions. By implementing spatiotemporal shaping of the ultraviolet photocathode laser at the LCLS-II superconducting injector, we achieve deterministic control over the longitudinal electron phase space. We find that this optical asymmetry acts as a pre-compensation for downstream resistive wall wakefields at ~80 pC charge regimes, effectively linearizing the phase space and suppressing nonlinear energy chirp. This approach is expected to preserve a reasonable normalized transverse emittance comparable to that of other idealized or standard profiles, namely, flattop and Gaussian, respectively, while delivering current uniformity and stability. These results establish spatiotemporal laser shaping as a generalizable strategy for directly optimizing beam brightness at the source.",
     "abstract_status": "full",
-    "abstract_source": "Semantic Scholar",
+    "abstract_source": "Crossref",
     "authors": [
-      "Ryutaro Nishimura",
-      "Noriyuki Igarashi",
-      "Daisuke Wakabayashi",
-      "Yuki Shibazaki",
-      "Yoshio Suzuki",
-      "Keiichi Hirano",
-      "Hiromi Miki",
-      "Akio Yoneyama",
-      "Hiroshi Sugiyama",
-      "Kazuyuki Hyodo",
-      "Izumi Umegaki",
-      "Koichiro Shimomura",
-      "Yasuo Arai"
+      "Hao Zhang",
+      "Randy Lemons",
+      "Jack Hirschman",
+      "Nicholas Sudar",
+      "Nicole Neveu",
+      "River Robles",
+      "Paris Franz",
+      "David Cesar",
+      "Zihan Zhu",
+      "Mathew Britton",
+      "Kurtis Borne",
+      "Zhen Zhang",
+      "Kirk A. Larsen",
+      "Benjamin Mencer",
+      "Justin Baker",
+      "Chad Pennington",
+      "Razib Obaid",
+      "Taran Driver",
+      "Yuantao Ding",
+      "Ryan Coffee",
+      "Gabriel Just",
+      "Feng Zhou",
+      "Ji Qiang",
+      "James Cryan",
+      "Joseph Robinson",
+      "Mike Dunne",
+      "Agostino Marinelli",
+      "Sergio Carbajo"
     ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "source": "Nature Communications",
+    "source_short": "Nat. Commun.",
     "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171861",
+    "doi": "10.1038/s41467-026-80525-5",
     "arxiv_id": "",
     "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171861",
+    "url": "https://doi.org/10.1038/s41467-026-80525-5",
     "pdf_url": "",
     "categories": [
-      "detectors-daq",
       "accelerators"
     ],
     "tags": [
       "accelerator"
     ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
+    "primary_topic": "accelerators",
+    "methods": [],
     "classification_confidence": 0.56,
     "classification_evidence": [
       "accelerator"
     ],
-    "importance": 61,
+    "importance": 60,
     "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
+      "来源权重 +48",
+      "核物理研究侧重 +10",
       "完整摘要 +2"
     ],
     "open_access": null,
     "license": "",
     "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
+      "https://creativecommons.org/licenses/by/4.0"
     ],
     "rights_status": "unknown",
     "figures": [],
     "figure_status": "rights_unknown",
     "citation_authors": [
-      "Nishimura, Ryutaro",
-      "Igarashi, Noriyuki",
-      "Wakabayashi, Daisuke",
-      "Shibazaki, Yuki",
-      "Suzuki, Yoshio",
-      "Hirano, Keiichi",
-      "Miki, Hiromi",
-      "Yoneyama, Akio",
-      "Sugiyama, Hiroshi",
-      "Hyodo, Kazuyuki",
-      "Umegaki, Izumi",
-      "Shimomura, Koichiro",
-      "Arai, Yasuo"
+      "Zhang, Hao",
+      "Lemons, Randy",
+      "Hirschman, Jack",
+      "Sudar, Nicholas",
+      "Neveu, Nicole",
+      "Robles, River",
+      "Franz, Paris",
+      "Cesar, David",
+      "Zhu, Zihan",
+      "Britton, Mathew",
+      "Borne, Kurtis",
+      "Zhang, Zhen",
+      "Larsen, Kirk A.",
+      "Mencer, Benjamin",
+      "Baker, Justin",
+      "Pennington, Chad",
+      "Obaid, Razib",
+      "Driver, Taran",
+      "Ding, Yuantao",
+      "Coffee, Ryan",
+      "Just, Gabriel",
+      "Zhou, Feng",
+      "Qiang, Ji",
+      "Cryan, James",
+      "Robinson, Joseph",
+      "Dunne, Mike",
+      "Marinelli, Agostino",
+      "Carbajo, Sergio"
     ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
+    "journal_abbrev": "Nat Commun",
+    "volume": "",
     "issue": "",
-    "pages": "171861",
+    "pages": "",
     "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005875",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://www.nature.com/articles/s41467-026-80525-5",
     "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar"
-    ],
-    "translation_source_hash": "60d835f95e3479816ca650603234247584451aaf088f706e153897a0aa3f4893",
+    "first_seen": "2026-12-11T11:21:30+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "7b6dba27f92c36f6d6392d7002d8448fb73d0d54e146858a3e0176b440fcd3ab",
     "record_aliases": [],
     "abstract_source_type": "journal",
     "figure_enrichment": "",
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
-      "be923471f162620e": "60d835f95e3479816ca650603234247584451aaf088f706e153897a0aa3f4893"
+      "4a7d2d2e7ab08537": "7b6dba27f92c36f6d6392d7002d8448fb73d0d54e146858a3e0176b440fcd3ab"
     },
     "merge_evidence": [
       "record-id"
     ]
   },
   {
-    "id": "1b7152536c5fbe9b",
+    "id": "22635d22e19caeeb",
     "type": "paper",
-    "title": "Rapid neutron and gamma-ray source localization using machine learning",
-    "abstract": "Rapid localization of radiation sources is critical for applications including nuclear emergency response, safeguards, and security. However, conventional imaging systems such as neutron scatter cameras and Compton cameras depend on rare coincidence events, which often result in long acquisition times. In this work, we address the challenge of rapid source localization by developing a machine learning approach to predict the direction of a single radiation source using only count rates from an array of neutron and gamma-ray detectors. The proposed model is a full y connected neural network (FCNN) trained using Monte Carlo simulation data from a 252 Cf source. The model hyperparameters are optimized with a small set of routine 252 Cf measurements. We benchmarked the performance of the trained and optimized machine learning model using additional 252 Cf , 137 Cs , and PuBe measurements under laboratory conditions with varying source-detector configurations. For these measurements, the machine learning model achieved a mean localization error smaller than 30° with 3 × 1 0 3 system counts, corresponding to 8 s measurement time for the imaging system used in this work. In this low-statistics regime, the method outperformed traditional scatter-based imaging by more than 75% in localization accuracy for the evaluated measurement configurations. These results demonstrate that a machine learning-based approach can significantly reduce the time required for accurate single-source localization, providing a robust and computationally efficient alternative to traditional imaging systems in time-critical nuclear security and emergency response scenarios.",
+    "title": "Magnetar Formation in Binary Neutron Star Merger",
+    "abstract": "We conduct a global general relativistic neutrino-radiation-transfer ideal magnetohydrodynamics simulation of a 1.35 − 1.35 M ⊙ binary neutron star with the unprecedented spatial resolution of 6.25 m on the Japanese supercomputer FUGAKU. The total consumed CPU time is ≈ 530 × 10 6 core hours. We initialize the binary neutron star’s magnetic field to be 3.16 × 10 12 G at maximum, which is compatible with the upper end of the observed binary pulsars. We demonstrate that the Kelvin-Helmholtz instability that emerges when the two neutron stars touch amplifies the magnetic field to an expected total electromagnetic saturation energy of ∼ 10 50 erg within 5 ms after the merger. The spectral analysis indicates that the Kazantsev and Kolmogorov spectra are reproduced in the magnetic and kinetic power spectral densities, respectively. We also find that it induces stellar-scale magnetic field amplification by at least a factor of ≈ 337 . We conclude that a magnetar may form at least temporarily following neutron star mergers in a few ms.",
     "abstract_status": "full",
-    "abstract_source": "OpenAlex",
+    "abstract_source": "Crossref",
     "authors": [
-      "Dhruv Garg",
-      "David Breitenmoser",
-      "Oskari Pakari",
-      "Ricardo Lopez",
-      "Shaun D. Clarke",
-      "Sara A. Pozzi"
+      "Kenta Kiuchi",
+      "Alexis Reboul-Salze",
+      "Yuichiro Sekiguchi",
+      "Masaru Shibata"
     ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "source": "Physical Review Letters",
+    "source_short": "PRL",
     "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171815",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171815",
-    "pdf_url": "",
+    "doi": "10.1103/9jkn-qhrn",
+    "arxiv_id": "2606.11299",
+    "url": "https://doi.org/10.1103/9jkn-qhrn",
+    "pdf_url": "https://arxiv.org/pdf/2606.11299",
     "categories": [
-      "detectors-daq",
-      "ai-science"
+      "nuclear-astrophysics",
+      "particle-cross"
     ],
     "tags": [
-      "machine learning",
-      "neural network"
+      "neutron star",
+      "neutrino"
     ],
-    "primary_topic": "detectors-daq",
+    "primary_topic": "nuclear-astrophysics",
     "methods": [
-      "experimental",
-      "theoretical"
+      "theoretical",
+      "review"
     ],
     "classification_confidence": 0.64,
     "classification_evidence": [
-      "machine learning",
-      "neural network"
+      "neutron star",
+      "neutrino"
     ],
-    "importance": 61,
+    "importance": 60,
     "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
+      "来源权重 +48",
+      "核物理研究侧重 +8",
       "跨领域关联 +2",
       "完整摘要 +2"
     ],
     "open_access": null,
     "license": "",
     "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
+      "https://link.aps.org/licenses/aps-default-license",
+      "https://creativecommons.org/licenses/by/4.0/"
     ],
     "rights_status": "unknown",
     "figures": [],
     "figure_status": "rights_unknown",
     "citation_authors": [
-      "Garg, Dhruv",
-      "Breitenmoser, David",
-      "Pakari, Oskari",
-      "Lopez, Ricardo",
-      "Clarke, Shaun D.",
-      "Pozzi, Sara A."
+      "Kiuchi, Kenta",
+      "Reboul-Salze, Alexis",
+      "Sekiguchi, Yuichiro",
+      "Shibata, Masaru"
     ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171815",
+    "journal_abbrev": "Phys. Rev. Lett.",
+    "volume": "137",
+    "issue": "24",
+    "pages": "241402",
     "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005413",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/9jkn-qhrn",
     "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "first_seen": "2026-09-26T00:19:26+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
+    "history_month": "2026-09",
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "Semantic Scholar",
+      "INSPIRE"
+    ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
+      "checked_at": "2026-10-11T00:37:58+00:00",
       "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005413"
+      "url": "https://journals.aps.org/prl/accepted/10.1103/9jkn-qhrn"
     },
     "openalex_abstract_enrichment": {
       "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
+      "checked_at": "2026-11-26T03:54:29+00:00",
       "source": "OpenAlex"
     },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "099581b60bc22b3515995042f8e2378198d6bc6b67df8880eb2fb09ecda354db",
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-10-27T01:03:10+00:00",
+      "source": "INSPIRE"
+    },
+    "summary": "",
+    "content": "",
+    "semantic_scholar_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-10-29T01:29:13+00:00",
+      "source": "Semantic Scholar"
+    },
     "record_aliases": [],
     "abstract_source_type": "journal",
+    "publication_links": [
+      {
+        "relation": "has-preprint",
+        "id": "10.48550/arXiv.2606.11299",
+        "id_type": "doi"
+      }
+    ],
     "figure_enrichment": "",
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
-      "1b7152536c5fbe9b": "099581b60bc22b3515995042f8e2378198d6bc6b67df8880eb2fb09ecda354db"
+      "22635d22e19caeeb": "313b47074cabefd468b42f901a9bfca244b30f44f04cecd38e60c0fbdd402792"
     },
     "merge_evidence": [
       "record-id"
-    ]
+    ],
+    "translation_source_hash": "bef710c9b4f686ca6ec8f3ddc290f786065c3dd42b88fc4fd7999f8aafe8c73b",
+    "arxiv_url": "https://arxiv.org/abs/2606.11299",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2606.11299",
+    "versions": [
+      {
+        "id": "22635d22e19caeeb",
+        "title": "Magnetar Formation in Binary Neutron Star Merger",
+        "abstract": "We conduct a global general relativistic neutrino-radiation-transfer ideal magnetohydrodynamics simulation of a 1.35 − 1.35 M ⊙ binary neutron star with the unprecedented spatial resolution of 6.25 m on the Japanese supercomputer FUGAKU. The total consumed CPU time is ≈ 530 × 10 6 core hours. We initialize the binary neutron star’s magnetic field to be 3.16 × 10 12 G at maximum, which is compatible with the upper end of the observed binary pulsars. We demonstrate that the Kelvin-Helmholtz instability that emerges when the two neutron stars touch amplifies the magnetic field to an expected total electromagnetic saturation energy of ∼ 10 50 erg within 5 ms after the merger. The spectral analysis indicates that the Kazantsev and Kolmogorov spectra are reproduced in the magnetic and kinetic power spectral densities, respectively. We also find that it induces stellar-scale magnetic field amplification by at least a factor of ≈ 337 . We conclude that a magnetar may form at least temporarily following neutron star mergers in a few ms.",
+        "abstract_source": "Crossref",
+        "authors": [
+          "Kenta Kiuchi",
+          "Alexis Reboul-Salze",
+          "Yuichiro Sekiguchi",
+          "Masaru Shibata"
+        ],
+        "citation_authors": [
+          "Kiuchi, Kenta",
+          "Reboul-Salze, Alexis",
+          "Sekiguchi, Yuichiro",
+          "Shibata, Masaru"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "source": "Physical Review Letters",
+        "source_short": "PRL",
+        "source_type": "journal",
+        "doi": "10.1103/9jkn-qhrn",
+        "url": "https://doi.org/10.1103/9jkn-qhrn",
+        "journal_abbrev": "Phys. Rev. Lett.",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/9jkn-qhrn",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "bef710c9b4f686ca6ec8f3ddc290f786065c3dd42b88fc4fd7999f8aafe8c73b",
+        "arxiv_id": "2606.11299",
+        "volume": "137",
+        "issue": "24",
+        "pages": "241402",
+        "pdf_url": "https://arxiv.org/pdf/2606.11299"
+      }
+    ],
+    "journal_published": "2026-12-07"
+  },
+  {
+    "id": "d7201ff41eb71004",
+    "type": "paper",
+    "title": "Turbulent Dynamo Action in Binary Neutron Star Mergers",
+    "abstract": "We perform general-relativistic magnetohydrodynamics zoom-in simulations of the merger of two neutron stars starting with pulsar-like realistic initial magnetic field. We employ unprecedented grid resolution down to $\\Delta x \\simeq 2.9~{\\rm m}$. We find rapid amplification of the magnetic energy at small scales, and demonstrate the action of a small-scale turbulent dynamo. We find evidence that ordered large-scale magnetic structures emerge already during the early post-merger evolution. These results indicate that strong magnetic fields can be established promptly after merger, with important consequences for the electromagnetic counterparts of binary neutron star mergers.",
+    "abstract_status": "full",
+    "abstract_source": "arXiv RSS",
+    "authors": [
+      "Eduardo M. Gutiérrez",
+      "David Radice",
+      "Jacob Fields",
+      "James M. Stone"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "source": "Physical Review Letters",
+    "source_short": "PRL",
+    "source_type": "journal",
+    "doi": "10.1103/5x5z-x12x",
+    "arxiv_id": "2601.20953",
+    "url": "https://doi.org/10.1103/5x5z-x12x",
+    "pdf_url": "https://arxiv.org/pdf/2601.20953",
+    "categories": [
+      "nuclear-astrophysics"
+    ],
+    "tags": [
+      "neutron star"
+    ],
+    "primary_topic": "nuclear-astrophysics",
+    "methods": [
+      "review"
+    ],
+    "classification_confidence": 0.56,
+    "classification_evidence": [
+      "neutron star"
+    ],
+    "importance": 58,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +8",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "publisher_licenses": [
+      "https://link.aps.org/licenses/aps-default-license",
+      "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Gutiérrez, Eduardo M.",
+      "Radice, David",
+      "Fields, Jacob",
+      "Stone, James M."
+    ],
+    "journal_abbrev": "Phys. Rev. Lett.",
+    "volume": "137",
+    "issue": "24",
+    "pages": "241401",
+    "numpages": "",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/5x5z-x12x",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-09-22T00:30:33+00:00",
+    "last_seen": "2026-12-16T09:41:33+00:00",
+    "history_month": "2026-09",
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "Semantic Scholar",
+      "INSPIRE"
+    ],
+    "publisher_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-09-22T00:30:33+00:00",
+      "source": "Publisher",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/5x5z-x12x"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-09-22T00:30:33+00:00",
+      "source": "OpenAlex"
+    },
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-09-22T00:30:33+00:00",
+      "source": "INSPIRE"
+    },
+    "summary": "",
+    "content": "",
+    "semantic_scholar_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-09-24T00:11:08+00:00",
+      "source": "Semantic Scholar"
+    },
+    "record_aliases": [],
+    "arxiv_url": "https://arxiv.org/abs/2601.20953",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2601.20953",
+    "abstract_source_type": "journal",
+    "publication_links": [],
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "d7201ff41eb71004": "77fb426e36514302208b365c86f3d0948ea95280bcd44969381071a5280532bb"
+    },
+    "versions": [
+      {
+        "id": "d7201ff41eb71004",
+        "title": "Turbulent Dynamo Action in Binary Neutron Star Mergers",
+        "authors": [
+          "Eduardo M. Gutiérrez",
+          "David Radice",
+          "Jacob Fields",
+          "James M. Stone"
+        ],
+        "citation_authors": [
+          "Gutiérrez, Eduardo M.",
+          "Radice, David",
+          "Fields, Jacob",
+          "Stone, James M."
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "source": "Physical Review Letters",
+        "source_short": "PRL",
+        "source_type": "journal",
+        "doi": "10.1103/5x5z-x12x",
+        "url": "https://doi.org/10.1103/5x5z-x12x",
+        "journal_abbrev": "Phys. Rev. Lett.",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/5x5z-x12x",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "25fd9f6bccb78aaf6b87b591e6619b5c3952de742ff6e52c33a1f3d8bc557cd4",
+        "abstract": "We perform general-relativistic magnetohydrodynamics zoom-in simulations of the merger of two neutron stars starting with pulsar-like realistic initial magnetic field. We employ unprecedented grid resolution down to $\\Delta x \\simeq 2.9~{\\rm m}$. We find rapid amplification of the magnetic energy at small scales, and demonstrate the action of a small-scale turbulent dynamo. We find evidence that ordered large-scale magnetic structures emerge already during the early post-merger evolution. These results indicate that strong magnetic fields can be established promptly after merger, with important consequences for the electromagnetic counterparts of binary neutron star mergers.",
+        "abstract_source": "arXiv RSS",
+        "arxiv_id": "2601.20953",
+        "pdf_url": "https://arxiv.org/pdf/2601.20953",
+        "volume": "137",
+        "issue": "24",
+        "pages": "241401"
+      }
+    ],
+    "journal_published": "2026-12-07",
+    "merge_evidence": [
+      "record-id"
+    ],
+    "translation_source_hash": "c005a6ef502f60ff0db66af7a84f77ebc421f5b402cbfb0c6041dd72196fc552"
   }
 ]
