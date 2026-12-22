@@ -31,37 +31,37 @@
 
 ## 物理新闻
 
+- **[The Hidden Debt of Writing with AI](http://link.aps.org/doi/10.1103/Physics.19.178)**  
+   APS Physics · 2026-12-21  
+   Author(s): Mark Buchanan* AI can sharpen scientific writing, but outsourcing too much of the process can hinder our growth as writers—and thinkers. [Physics 19, 178] Published Mon Dec 21, 2026
+- **[Magnetic-Field-Free Control of Josephson Diodes](http://link.aps.org/doi/10.1103/Physics.19.180)**  
+   APS Physics · 2026-12-21  
+   Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson junctions. [Physics 19, 180] Published Mon Dec 21, 2026
+- **[Harnessing Tin Defects in Diamond](http://link.aps.org/doi/10.1103/Physics.19.s159)**  
+   APS Physics · 2026-12-21  
+   Author(s): Marric Stephens A tin-bearing diamond film hosts robust quantum states. Placing the film in an optical cavity makes those states easier to address. [Physics 19, s159] Published Mon Dec 21, 2026
 - **[New Measurement of Nuclear Size](http://link.aps.org/doi/10.1103/Physics.19.179)**  
    APS Physics · 2026-12-18  
    Author(s): Philip Ball Researchers have made the most precise measurement to date of the size of a nucleus in a difficult-to-measure region of the periodic table. [Physics 19, 179] Published Fri Dec 18, 2026
-- **[A Break in the Ice: Superconductivity Near Zero Degrees Celsius](http://link.aps.org/doi/10.1103/Physics.19.182)**  
-   APS Physics · 2026-12-18  
-   Author(s): Michael Schirber A pressurized hydrogen-rich material exhibits a record-high superconducting transition at water-freezing temperatures, as measured by three independent teams. [Physics 19, 182] Published Fri Dec 18, 2026
-- **[Measuring Spin-Polarized Bosons at the Large Hadron Collider](http://link.aps.org/doi/10.1103/Physics.19.s151)**  
-   APS Physics · 2026-12-17  
-   Author(s): Marric Stephens New results from the ATLAS experiment test the theory of electroweak symmetry breaking. [Physics 19, s151] Published Thu Dec 17, 2026
-- **[Fluctuation engineering in cavity quantum materials](https://www.nature.com/articles/s41567-026-03526-7)**  
-   Nature Physics · 2026-12-17  
-   Traditional cavity quantum electrodynamics typically uses strong coupling between light and atoms to modify the properties of one or both of those parts of the system. However, there has been much recent progress in controlling more complicated correlated quantum matter by coupling materials to tailored electromagnetic fluctuations. This was achieved by usi…
 
 ## 科研通知
 
-- **[SCD_WeeklyMeeting](https://indico.ihep.ac.cn/event/31850/)**  
-   高能所 Indico · 2026-12-20  
-   2026-12-21 — 2026-12-21
-- **[核物理与核技术全国重点实验室学术报告会第541期](https://sklnpt.pku.edu.cn/info/1121/5071.htm)**  
-   核物理与核技术全国重点实验室会议 · 2026-12-17  
-   ----友情链接---- ---- 北京大学 ---- ---- 北京大学物理学院 ---- ---- HIAF强流重离子加速器装置 ---- 地址：北京市海淀区成府路201号核物理与核技术全国重点实验室 邮编：100871 联系电话：010-62751870；010-62755215 邮箱：jingwu@pku.edu.cn
+- **[CEPC / AGORA Inner Tracker meeting](https://indico.ihep.ac.cn/event/31861/)**  
+   高能所 Indico · 2026-12-21  
+   2026-12-22 — 2026-12-22 Join Zoom Meeting https://cern.zoom.us/j/64362949856?pwd=gQDQxwqTzN9qenIaJOYD0xxS9xNnkX.1 Meeting ID: 643 6294 9856 Passcode: 910301
+- **[AGORA/CEPC Detector and Physics Plenary Meeting](https://indico.ihep.ac.cn/event/31866/)**  
+   高能所 Indico · 2026-12-21  
+   2026-12-23 — 2026-12-23 Meeting URL: https://zoom.us/j/99845275219?pwd=JOSplxGdFI1DI5KCKaCbvfwNZ205N3.1 ID: 998 4527 5219 Password: 773321
 - **[关于发布原子级制造基础研究重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100397.html)**  
    国家自然科学基金委项目指南 · 2030-12-31  
    国科金发计〔2026〕12号 国家自然科学基金委员会现发布原子级制造基础研究重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请。 国家自然科学基金委员会 2026年1月26日 原子级制造基础研究重大研究计划 2026年度项目指南 原子级制造是指在原子尺度控制材料的结构与成分，其核心是通过原子的精确操控来获得特定功能，突破传统制造技术的精度极限，实现物质的原子级转化与高效利用。原子级制造的科学基础是在原子尺度下优化物质转化与能量利用，实现物质结构和材料性能的按需订制，为实现颠覆性技术、升级战略性产业和提升国家安全竞争力奠定科学与技术基础。 一、科学目标 本重大研究计划围绕批量原子操控这一核心目标，聚焦原子尺度下物质与能量的相互作用原理，实现材料成分和结构的原子级构筑和测量表征，…
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
+- **[SCD_WeeklyMeeting](https://indico.ihep.ac.cn/event/31850/)**  
+   高能所 Indico · 2026-12-20  
+   2026-12-21 — 2026-12-21
 - **[北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“商业航天关键技术攻关与示范应用”重点专项2026年度公开项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zcwj/202612/t20261218_5001899.html)**  
-   北京市科委 · 2026-12-18  
-   各有关单位： 根据《关于发布国家重点研发计划“商业航天关键技术攻关与示范应用”重点专项2026年度公开项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求： 一、申报要求 请各申报单位严格按照《关于发布国家重点研发计划“商业航天关键技术攻关与示范应用”重点专项2026年度公开项目申报指南的通知》要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台（以下简称国科管系统）进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。网上填报申报书的受理时间为：2026年12月14日8:00至2027年1月7日16:00。各申报单位参照国科管系统下载模板。 如需向我委申请北京市地方财政资金配套承诺函，请于2026年12月28日10:00前将申报书等相关材料加盖项目牵…
-- **[北京市科学技术委员会、中关村科技园区管理委员会关于转发推荐国家重点研发计划“商业航天关键技术攻关与示范应用”重点专项2026年度公开项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zwgksbrl/202612/t20261218_5001915.html)**  
    北京市科委 · 2026-12-18  
    各有关单位： 根据《关于发布国家重点研发计划“商业航天关键技术攻关与示范应用”重点专项2026年度公开项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求： 一、申报要求 请各申报单位严格按照《关于发布国家重点研发计划“商业航天关键技术攻关与示范应用”重点专项2026年度公开项目申报指南的通知》要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台（以下简称国科管系统）进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。网上填报申报书的受理时间为：2026年12月14日8:00至2027年1月7日16:00。各申报单位参照国科管系统下载模板。 如需向我委申请北京市地方财政资金配套承诺函，请于2026年12月28日10:00前将申报书等相关材料加盖项目牵…
 
