@@ -1,191 +1,16 @@
 {
-  "generated_at": "2026-12-23T14:31:28.561573+00:00",
+  "generated_at": "2026-12-23T14:33:35.058404+00:00",
   "model": "gpt-5.6-sol",
   "service_status": "local_scheduled",
-  "pending": 54377,
+  "pending": 54351,
   "counts": {
-    "paper": 54244,
+    "paper": 54218,
     "news": 110,
     "notice": 23
   },
   "listed": 1000,
   "items_truncated": true,
   "items": [
-    {
-      "id": "7a85fe6ec7d9f7d8",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Reaction dynamics and kinematic signatures of neutron-rich isotope production near N Â = Â 126 in multinucleon transfer reactions",
-      "source": "PRC"
-    },
-    {
-      "id": "2b9c012593845fa4",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Fano formula for resonance poles in the Jost–random-phase approximation: Breit-Wigner–type peaks, Fano dips, and Fano-type peaks in 16 O and 208 Pb",
-      "source": "PRC"
-    },
-    {
-      "id": "948bb6ff62b0e681",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "False Periodicities in Repeating Fast Radio Bursts Caused by Burst Clustering",
-      "source": "ApJ"
-    },
-    {
-      "id": "e19140ff52f70634",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Dynamics of Mass Transfer in Vela X-1",
-      "source": "ApJ"
-    },
-    {
-      "id": "1026d5f975931589",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Relativistic Covariance and Dissipation in Hamiltonian Chiral Hydrodynamics",
-      "source": "nucl-th"
-    },
-    {
-      "id": "17c1db5c7e891148",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Neural-network variational Monte Carlo calculations of n − H 3 and n − He 4 scattering in harmonic potential traps",
-      "source": "PRC"
-    },
-    {
-      "id": "3cf110ce0e1655ba",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Two-Photon Exchange in Elastic Electron-Deuteron Scattering and the Breakup Continuum",
-      "source": "hep-ph"
-    },
-    {
-      "id": "35e318d9f818b1a5",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Radial transport of electric current by electromagnetic microturbulence in tokamaks",
-      "source": "NF"
-    },
-    {
-      "id": "b25bc53808048747",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Magnetospheric birefringence breaks the rotating-vector model and depolarises X-ray pulsars",
-      "source": "MNRAS"
-    },
-    {
-      "id": "aeedc0121dbfc0bf",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Hard-constrained two-stage cascade regression for real-time optical plasma boundary reconstruction on the EAST tokamak",
-      "source": "NF"
-    },
-    {
-      "id": "7e162d04830dd012",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Formation of the electron and ion internal transport barriers in high density NBI plasmas of Heliotron J",
-      "source": "NF"
-    },
-    {
-      "id": "ab81f3cd2bb90252",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "A New High-Intensity Source for Ultracold Neutrons",
-      "source": "physics.ins-det"
-    },
-    {
-      "id": "d60b542ad6422f34",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Rank-One Ultralight Dark Matter Response in a Full-Tensor Gravity Gradiometer",
-      "source": "physics.ins-det"
-    },
-    {
-      "id": "2b30d04d7bd1a408",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Radiation damage and recovery of SiPMs exposed to low-momentum muon beams for innovative scintillation-based muon beam monitors",
-      "source": "physics.ins-det"
-    },
-    {
-      "id": "48dec4870e23c323",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Magnetic scattering experiments with an ultrashort pulsed soft X-ray source using iLGADs",
-      "source": "physics.ins-det"
-    },
-    {
-      "id": "f10b68525eb48637",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "GW-FALCON: A Novel Feature-Driven Deep Learning Approach for Early Warning Alerts of BNS and NSBH Inspirals in Next-Generation GW Observatories",
-      "source": "physics.ins-det"
-    },
-    {
-      "id": "c28002fcb93cc82a",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "The scintillating fibre beam monitor for the CHNet-MAXI experiment at ISIS: characterisation of the light collection and detection system",
-      "source": "physics.ins-det"
-    },
-    {
-      "id": "f4d8e34263aff3e9",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Development of high-resolution timing techniques over the past 25 years",
-      "source": "physics.ins-det"
-    },
-    {
-      "id": "c400b677f20ed18e",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
-      "source": "physics.acc-ph"
-    },
-    {
-      "id": "e7f9e9803c164252",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Generative artificial intelligence for reconstructing neutron-star matter",
-      "source": "astro-ph.HE"
-    },
-    {
-      "id": "02e904036409ac59",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "L\\'evy-stable pion emission sources in Au+Au collisions at $\\sqrt{s_{\\rm NN}}=200$ GeV from the vHLLE+SMASH hybrid model",
-      "source": "hep-ph"
-    },
-    {
-      "id": "07f926fb8926ee3c",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Chronoscoping Anisotropic Flow of the Quark-Gluon Plasma with Dileptons",
-      "source": "hep-ph"
-    },
-    {
-      "id": "d44275ef65f4e0c9",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Magnetars born late: a common mechanism for double-peaked stripped-envelope supernovae",
-      "source": "astro-ph.HE"
-    },
-    {
-      "id": "23525cdf9a9901bd",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Two Key Day-One Observables in Electron-Nucleus Collisions at the Upcoming Electron-Ion Collider and Their Implications for Baryon Number Carrier Investigations",
-      "source": "hep-ph"
-    },
-    {
-      "id": "d0e3e2c2f34ba629",
-      "type": "paper",
-      "published": "2026-12-22",
-      "title": "Celephais: efficient spectral initial data code for precessing compact binaries",
-      "source": "astro-ph.HE"
-    },
     {
       "id": "a12d3135391a29c2",
       "type": "notice",
@@ -199,13 +24,6 @@
       "published": "2026-12-21",
       "title": "AGORA/CEPC Detector and Physics Plenary Meeting",
       "source": "高能所 Indico"
-    },
-    {
-      "id": "45807c0e8cb27c70",
-      "type": "paper",
-      "published": "2026-12-18",
-      "title": "Quasiequilibrium sequence analysis for black hole-neutron star gravitational wave events",
-      "source": "PRD"
     },
     {
       "id": "5daa5a4ef6f7f7e9",
@@ -7010,6 +6828,188 @@
       "published": "2014-05-01",
       "title": "In-medium ηN interactions and η nuclear bound states",
       "source": "NPA"
+    },
+    {
+      "id": "442cfed9a1b4fe65",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Gauge symmetry and background independence: Should the proton spin decomposition be path independent?",
+      "source": "NPA"
+    },
+    {
+      "id": "7ef5bb669f2639a6",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Fluctuations in relativistic causal hydrodynamics",
+      "source": "NPA"
+    },
+    {
+      "id": "a5b7c4184e9a88a3",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Evaluated experimental isobaric analogue states from T = 1 / 2 to T = 3 and associated IMME coefficients",
+      "source": "NPA"
+    },
+    {
+      "id": "66e5b0623ca3494b",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Editorial Board",
+      "source": "NPA"
+    },
+    {
+      "id": "9e937fb170a06417",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Corrigendum to “The strength of beta-decays to the continuum” [Nucl. Phys. A 925 (2014) 112–125]",
+      "source": "NPA"
+    },
+    {
+      "id": "40f5633d2fcb5c03",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Corrigendum to “Evaluated experimental isobaric analogue states from T = 1 / 2 to T = 3 and associated IMME coefficients” [Nucl. Phys. A 925 (2014) 61–95]",
+      "source": "NPA"
+    },
+    {
+      "id": "911f0d322f93f83d",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Bose–Fermi symmetry in the odd–even gold isotopes",
+      "source": "NPA"
+    },
+    {
+      "id": "448488bcc9db090f",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Antineutron and antiproton nuclear interactions at very low energies",
+      "source": "NPA"
+    },
+    {
+      "id": "da2f95817e30fc59",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Anomalous transport with overlap fermions",
+      "source": "NPA"
+    },
+    {
+      "id": "0685c5a00439834f",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Real-time optical plasma boundary reconstruction for plasma position control at the TCV Tokamak",
+      "source": "NF"
+    },
+    {
+      "id": "c8600237d526272e",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Progress in the physics basis of a Fusion Nuclear Science Facility based on the Advanced Tokamak concept",
+      "source": "NF"
+    },
+    {
+      "id": "b1a75f76957a7fc5",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Formation of plasmoids during sawtooth crashes",
+      "source": "NF"
+    },
+    {
+      "id": "5e5cbfb1b2dc66e4",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Dynamics of edge limit cycle oscillation in the JFT-2M Tokamak",
+      "source": "NF"
+    },
+    {
+      "id": "fa3de9ff353832fb",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Contrasting H-mode behaviour with deuterium fuelling and nitrogen seeding in the all-carbon and metallic versions of JET",
+      "source": "NF"
+    },
+    {
+      "id": "b6bd2bb4a39a431d",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "The importance of being warm (during inflation)",
+      "source": "PLB"
+    },
+    {
+      "id": "20267da3c4a5570b",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Starobinsky-like inflation in dilaton-brane cosmology",
+      "source": "PLB"
+    },
+    {
+      "id": "b4a4dc7120df25df",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Relevance of two-boson exchange effect in quasi-elastic charged current neutrino–nucleon interaction",
+      "source": "PLB"
+    },
+    {
+      "id": "c087c9d9bf3324c4",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Oscillatory inflation in non-minimal derivative coupling model",
+      "source": "PLB"
+    },
+    {
+      "id": "f164a24093e46dc8",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Lattice effective field theory for medium-mass nuclei",
+      "source": "PLB"
+    },
+    {
+      "id": "113ea869e57f5f76",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Electric dipole induced by gravity in fat branes",
+      "source": "PLB"
+    },
+    {
+      "id": "714d88ac7d9799e8",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Constraints on nucleon effective mass splitting with heavy ion collisions",
+      "source": "PLB"
+    },
+    {
+      "id": "777958614f7ddf58",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Bulk viscosity of dual fluid at finite cutoff surface via gravity/fluid correspondence in Einstein–Maxwell gravity",
+      "source": "PLB"
+    },
+    {
+      "id": "a8fa1d9e2784fef3",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Bouncing cosmology in modified Gauss–Bonnet gravity",
+      "source": "PLB"
+    },
+    {
+      "id": "d3861be36d7e9341",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Black holes in ω-deformed gauged N = 8 supergravity",
+      "source": "PLB"
+    },
+    {
+      "id": "14ce6d682f9d25f3",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Quantum hoop conjecture: Black hole formation by particle collisions",
+      "source": "PLB"
+    },
+    {
+      "id": "260356a1d6fdd9b0",
+      "type": "paper",
+      "published": "2014-05-01",
+      "title": "Emergence of cosmic space and minimal length in quantum gravity",
+      "source": "PLB"
     }
   ]
 }
