@@ -1,48 +1,48 @@
-# 小康康的物理世界 · 2026-12-23 科研简报
+# 小康康的物理世界 · 2026-12-24 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 1/18 条已有中文内容。
+>今日精选 8 篇论文、4 条新闻、6 条通知；其中 2/18 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[Large-scale fission properties with BSkG3 II: fission fragment distributions](https://arxiv.org/abs/2612.36875)**  
-   arXiv nucl-th · 2026-12-23  
-   We present a large-scale dataset of fission fragment distributions calculated within a unified framework based on the BSkG3 energy density functional (EDF) and the time-dependent generator coordinate method (TDGCM). Building on the demonstrated performance of BSkG3 in describing nuclear ground state properties, empirical fission barriers, and spontaneous fi…
-2. **[When Supernuclei Decay](https://arxiv.org/abs/2612.35871)**  
-   arXiv nucl-th · 2026-12-23  
-   This work makes predictions about the branching fractions of supernuclei - nuclei containing a charm baryon - into regular nuclei. It considers $A=2$ and $A=3$ supernuclei and \LhThree as a benchmark. Overall the conditional branching fractions $\mathcal{B}(\rightarrow d+\pi^++K^-)$ are below 5\%, while for $A=3$, $\mathcal{B}(\rightarrow{}^{3}\mathrm{He}+\…
-3. **[Linear Mode Conversion in Ultramagnetized Pair Plasmas: Single-Parameter Scaling](https://doi.org/10.1103/nstm-n95v)**  
-   Physical Review Letters · 2026-12-23  
-   In neutron star (NS) magnetospheres, plasma waves propagate as normal modes with distinct propagation dynamics that strongly influence observable signals. This letter presents a unified theory of linear mode conversion between Alfvén (A), superluminal ordinary (O), and extraordinary (X) modes, incorporating the effect of magnetic-field geometry and local pl…
-4. **[Suppression of inelastic scattering and M1 transitions in low-lying states of $^{17}$C](https://arxiv.org/abs/2612.36203)**  
-   arXiv nucl-th · 2026-12-23  
-   Background: The low-lying states of the neutron-rich odd nucleus $^{17}$C are often described in terms of the coupling between a valence neutron and a $^{16}$C core. Experimentally, the $(p,p')$ population of the $J^\pi=1/2^+$ state is strongly suppressed, and the M1 transitions among the low-lying states are strongly hindered. The underlying mechanism rema…
-5. **[Robust estimation of energy eigenvalues from the Hamiltonian](https://arxiv.org/abs/2612.37505)**  
-   arXiv nucl-th · 2026-12-23  
-   The computation of energy eigenvalues remains a non-trivial task for numerical methods like lattice field theory. One conventional approach to this task requires the estimation of two-point correlation functions using Monte Carlo techniques. These stochastic estimators commonly exhibit excited state contamination at early Euclidean times, and an exponential…
-6. **[多少个结构函数表征横向平面内的重夸克碎裂？](https://arxiv.org/abs/2611.41886)**  
-   arXiv nucl-th · 2026-12-23  
-   我们扩展了arXiv:2305.15461中建立的自旋密度矩阵形式体系，以研究极化重强子的横动量依赖（TMD）碎裂函数（FFs）。重夸克自旋对称性使我们能够用轻自旋密度矩阵$\rho_{\ell}$表示重强子自旋多重态的所有领头幂次TMD FFs，其中轻组分携带总角动量$s_\ell$。利用厄米性、宇称和转动协变性约束$\rho_{\ell}$，我们发现仅剩下$\lceil (2s_\ell + 1)^2/2 \rceil$个独立结构函数，从而得到同一多重态内重强子的TMD FFs之间的关系。余下的动力学信息为探测存在重夸克（即静态色源）时由强子化制备的量子态提供了强有力的新手段。我们为处理任意$s_\ell$而建立的形式体系对自旋物理具有普遍意义。我们的分析为在现有$B$工厂和未来电子-离子对撞机上开展多种…
-7. **[Design of a BaF-Plastic Phoswich Detector for the Characterization of Mixed Fields in Ion Beam Therapy](https://arxiv.org/abs/2612.37447)**  
-   arXiv physics.ins-det · 2026-12-23  
-   Mixed radiation fields arising from nuclear fragmentation in ion-beam therapy require detector systems capable of identifying a wide range of secondary particles to accurately characterize out-of-field dose contributions. This work presents a BaF-plastic phoswich detector and reports its first operational results in a medical facility. The detector combines…
-8. **[Spin correlation of the p-wave resonance in transmission measurements using polarized neutrons and a polarized La target](https://arxiv.org/abs/2612.36486)**  
-   arXiv nucl-ex · 2026-12-23  
-   We performed neutron transmission measurements at J-PARC, using a polarized epithermal neutron beam and a La metal target polarized by the static nuclear polarization method. We investigated the spin-dependent cross sections at the $p$-wave resonance at 0.75 eV in the $^{139}$La+n system, where a large parity-violating effect has been observed. The measured…
+1. **[重离子诱发裂变反应中断裂前中子和α 粒子发射的系统研究](https://doi.org/10.1103/nwt1-w5v1)**  
+   Physical Review C · 2026-12-24  
+   Pre-scission neutron ( ν p r e ) and α -particle ( α p r e ) multiplicities are investigated using the available data spanning a wide range of target-projectile combinations in heavy-ion-induced fission reactions. Multi-parameter correlations are employed to identify and discriminate quasi-fission (QF) and fast-fission contributions from the fusion-fission…
+2. **[NNLO determination of polarized parton distribution functions with higher-twist and target-mass corrections](https://doi.org/10.1103/zhxk-4gd2)**  
+   Physical Review D · 2026-12-24  
+   We present a next-to-next-to-leading order (NNLO) QCD analysis of polarized parton distribution functions (PDFs) based on the world dataset of inclusive polarized deep-inelastic scattering (DIS). The resulting PDF set, denoted as KLS26, includes a consistent treatment of target-mass corrections (TMCs), higher-twist (HT) contributions, and positivity constra…
+3. **[Heavy-quark perturbative fragmentation functions and time-like matching equations at NNLO QCD](https://arxiv.org/abs/2612.38700)**  
+   arXiv nucl-th · 2026-12-24  
+   Based on the quantum-field-theoretic definition of perturbative fragmentation functions, we calculate for the first time the complete set of unpolarised time-like heavy-quark threshold matching equations through next-to-next-to-leading order (NNLO) in QCD. We validate our results against the literature where possible, and perform several independent checks…
+4. **[Unintuitive SU(3) flavor and chiral limits of hadron resonances](https://doi.org/10.1103/fhhj-17f1)**  
+   Physical Review Letters · 2026-12-24  
+   数据源暂未提供详细介绍。
+5. **[Global QCD analysis of spin PDFs in the proton with high-$x$ and lattice constraints](https://arxiv.org/abs/2506.13616)**  
+   arXiv nucl-th · 2026-12-24  
+   We perform a comprehensive global QCD analysis of spin-dependent parton distribution functions (PDFs), combining all available data on inclusive and semi-inclusive deep-inelastic scattering (DIS), as well as inclusive weak boson and jet production in polarized $pp$ collisions, simultaneously extracting spin-averaged PDFs and fragmentation functions. Includi…
+6. **[$X(2370)$的本质：轻夸克视角](https://arxiv.org/abs/2611.40963)**  
+   arXiv nucl-th · 2026-12-24  
+   BESIII合作组最近声称$X(2370)$是一个赝标量胶球候选态，而胶球最重要的性质之一是它为味单态。在本文中，我们试图从轻夸克视角揭示$X(2370)$的结构。我们研究了$J/\psi \to \gamma K_S^0 K_S^0 \eta^{(\prime)}$过程中的$K_S^0 K_S^0 \eta^{(\prime)}$、$K_S^0 K_S^0$和$K_S^0 \eta^{(\prime)}$不变质量分布、$K_S^0 K_S^0$静止系中$K_S^0$的角分布，以及衰变宽度比$\Gamma(X(2370) \to K\bar{K}\eta^\prime)/\Gamma(X(2370) \to \pi\pi\eta^\prime)$。特别地，我们考虑了$X(2370)$内部不同轻夸克SU(3)本…
+7. **[ECC3: a global model for evaporation residue cross sections in the synthesis of superheavy nuclei](https://doi.org/10.1088/1674-1137/aed30c)**  
+   Chinese Physics C · 2026-12-24  
+   Abstract We present ECC3, an efficient model for evaporation residue (ER) cross sections in heavy-ion fusion reactions from light systems to superheavy-element synthesis. The ER cross section is factorized into capture, described by the universal empirical coupled channel (ECC2) model; compound-nucleus formation, given by the Zagrebaev-Greiner empirical Fer…
+8. **[Two-body radial correlations in light nuclei and mean transverse momentum fluctuations in fixed-target nucleus-nucleus collisions](https://arxiv.org/abs/2612.38819)**  
+   arXiv nucl-th · 2026-12-24  
+   We study the possibility to probe the radial (monopole) component of nuclear two-body correlations, associated with quantum fluctuations of the nucleus size, via measurements of transverse-momentum fluctuations in high-energy nucleus-nucleus collisions. Using different sets of ab initio configurations of $^{16}$O, we isolate long-range two-nucleon radial co…
 
 ## 物理新闻
 
+- **[Climbing a Molecule’s Vibrational Ladder](http://link.aps.org/doi/10.1103/Physics.19.s164)**  
+   APS Physics · 2026-12-23  
+   Author(s): Tianhan Liu The tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect of controlling chemical reactions at the nanoscale. [Physics 19, s164] Published Wed Dec 23, 2026
+- **[A Faster Way to Model the Gravitational-Wave Background](http://link.aps.org/doi/10.1103/Physics.19.s168)**  
+   APS Physics · 2026-12-23  
+   Author(s): Sophia Chen A new analysis method could dramatically speed up the hunt for the sources that produce the low-frequency background of gravitational waves. [Physics 19, s168] Published Wed Dec 23, 2026
 - **[A Possible Hint of a Mighty WIMP](http://link.aps.org/doi/10.1103/Physics.19.177)**  
    APS Physics · 2026-12-22  
    Author(s): Abigail M. Kopec A lone, high-energy event in the LUX-ZEPLIN detector is consistent with an interaction involving a weakly interacting massive particle—raising hopes that the detector might have caught a first glimpse of dark matter. [Physics 19, 177] Published Tue Dec 22, 2026
 - **[How Current Destroys Superconductivity](http://link.aps.org/doi/10.1103/Physics.19.s161)**  
    APS Physics · 2026-12-22  
    Author(s): Charles Day A new theory shows that two different predictions for the maximum possible superconducting current in a thin strip turn out to be equivalent. [Physics 19, s161] Published Tue Dec 22, 2026
-- **[The Hidden Debt of Writing with AI](http://link.aps.org/doi/10.1103/Physics.19.178)**  
-   APS Physics · 2026-12-21  
-   Author(s): Mark Buchanan* AI can sharpen scientific writing, but outsourcing too much of the process can hinder our growth as writers—and thinkers. [Physics 19, 178] Published Mon Dec 21, 2026
-- **[Magnetic-Field-Free Control of Josephson Diodes](http://link.aps.org/doi/10.1103/Physics.19.180)**  
-   APS Physics · 2026-12-21  
-   Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson junctions. [Physics 19, 180] Published Mon Dec 21, 2026
 
 ## 科研通知
 
@@ -58,9 +58,9 @@
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[关于转发国家重点研发计划“中医药关键技术装备”重点专项2026年度项目申报指南的通知](https://kxjst.jiangsu.gov.cn/art/2026/12/23/art_82540_11878618.html)**  
-   江苏省科技厅 · 2026-12-23  
-   首页 > 科技资讯 > 通知公告 关于转发国家重点研发计划“中医药关键技术装备”重点专项2026年度项目申报指南的通知 发布日期：2026-12-23 15:13 浏览次数： 点击正文.pdf 扫一扫在手机打开当前页 加入收藏 取消收藏 打印 关闭
+- **[省科技厅关于推荐申报国家重点研发计划“深海关键技术与装备”重点专项2026年度项目的通知](https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261225_6153571.shtml)**  
+   湖北省科技厅 · 2026-12-25  
+   --湖北省科学技术厅 6153571 省科技厅关于推荐申报国家重点研发计划“深海关键技术与装备”重点专项2026年度项目的通知 20 湖北省科学技术厅 2026-12-25 3824 通知公告 湖北政府网 | 科技部网 | 邮箱 | 计划管理 | 奖励评审 | 登录 | 注册 湖北省科学技术厅 搜 索 首页 政府信息公开 互动交流 办事服务 科技动态 科技一网通 当前位置： 首页 > 科技动态 > 通知公告 省科技厅关于推荐申报国家重点研发计划“深海关键技术与装备”重点专项2026年度项目的通知 2026-12-25 09:08 | 湖北省科学技术厅 各有关单位： 按照《自然资源部关于发布国家重点研发计划 “深海关键技术与装备”重点专项2026年度 公开 项目 申报指南的通知》和《自然资源部关于发布国家重点研…
 - **[关于转发国家重点研发计划“前沿卫星互联网”重点专项2026年度定向择优项目（第二批）申报指南的通知](https://kxjst.jiangsu.gov.cn/art/2026/12/23/art_82540_11878599.html)**  
    江苏省科技厅 · 2026-12-23  
    首页 > 科技资讯 > 通知公告 关于转发国家重点研发计划“前沿卫星互联网”重点专项2026年度定向择优项目（第二批）申报指南的通知 发布日期：2026-12-23 14:56 浏览次数： 点击正文.pdf 扫一扫在手机打开当前页 加入收藏 取消收藏 打印 关闭

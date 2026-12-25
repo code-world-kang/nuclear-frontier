@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T14:34:07.967225+00:00",
+  "generated_at": "2026-12-25T02:17:20.376606+00:00",
   "model": "gpt-5.6-sol",
   "service_status": "local_scheduled",
-  "pending": 54251,
+  "pending": 54236,
   "counts": {
-    "paper": 54118,
-    "news": 110,
-    "notice": 23
+    "paper": 54100,
+    "news": 112,
+    "notice": 24
   },
   "listed": 1000,
   "items_truncated": true,
@@ -23,6 +23,13 @@
       "type": "notice",
       "published": "2026-12-21",
       "title": "AGORA/CEPC Detector and Physics Plenary Meeting",
+      "source": "高能所 Indico"
+    },
+    {
+      "id": "3b024d078ed67ee3",
+      "type": "notice",
+      "published": "2026-12-16",
+      "title": "mini workshop",
       "source": "高能所 Indico"
     },
     {
@@ -171,6 +178,20 @@
       "published": "2019-12-09",
       "title": "中国高能核物理网络论坛 (High Energy Nuclear Physics in China, HENPIC)",
       "source": "高能所 Indico 核物理全量"
+    },
+    {
+      "id": "24334098d335caa0",
+      "type": "news",
+      "published": "2026-12-23",
+      "title": "Climbing a Molecule’s Vibrational Ladder",
+      "source": "APS Physics"
+    },
+    {
+      "id": "08dae56da4516a8c",
+      "type": "news",
+      "published": "2026-12-23",
+      "title": "A Faster Way to Model the Gravitational-Wave Background",
+      "source": "APS Physics"
     },
     {
       "id": "ccd7de95f328b71a",
@@ -943,704 +964,578 @@
       "source": "IAEA"
     },
     {
-      "id": "1538ca8ec0ed9056",
+      "id": "f49907a8b099403f",
       "type": "paper",
-      "published": "2014-08-01",
-      "title": "The role of electron capture in core-collapse supernovae",
-      "source": "NPA"
-    },
-    {
-      "id": "8b12fcf4839abdf5",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Nuclear structure and the fate of core collapse (Type II) supernova",
-      "source": "NPA"
-    },
-    {
-      "id": "97eaff78ca29c9d0",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "From nuclear structure to nucleon structure",
-      "source": "NPA"
-    },
-    {
-      "id": "0bb2e468c8f0b963",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Spin-2 NΩ dibaryon from lattice QCD",
-      "source": "NPA"
-    },
-    {
-      "id": "2a2447d541e3bcd2",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Short history of nuclear many-body problem",
-      "source": "NPA"
-    },
-    {
-      "id": "016cc937fd69021d",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Partonic mean-field effects on matter and antimatter elliptic flows",
-      "source": "NPA"
-    },
-    {
-      "id": "b1bcd695262dfac7",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Many-body physics: Collective fermionic excitations in quark–gluon plasmas and cold atom systems",
-      "source": "NPA"
-    },
-    {
-      "id": "b5c1f3e0ce57972c",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "MCNPX characterization of the secondary neutron flux at the Los Alamos Isotope Production Facility",
-      "source": "NIMA"
-    },
-    {
-      "id": "a04b35f3b9c02949",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Inside front cover (Editorial Board)",
-      "source": "NIMA"
-    },
-    {
-      "id": "93a74bd9a9a25143",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "In-hardware demonstration of model-independent adaptive tuning of noisy systems with arbitrary phase drift",
-      "source": "NIMA"
-    },
-    {
-      "id": "76f3867d83da7588",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Gamma scintillator system using boron carbide for neutron detection",
-      "source": "NIMA"
-    },
-    {
-      "id": "e797930719ca8c8a",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "GLORIA: A compact detector system for studying heavy ion reactions using radioactive beams",
-      "source": "NIMA"
-    },
-    {
-      "id": "f1d6efafb7ee6115",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Feasibility of a brain-dedicated PET-MRI system using four-layer DOI detectors integrated with an RF head coil",
-      "source": "NIMA"
-    },
-    {
-      "id": "2291408d82a150e0",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Fast decoding algorithms for coded aperture systems",
-      "source": "NIMA"
-    },
-    {
-      "id": "985a65733277d58c",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Design of RF chopper system for improving beam quality in FEL injector with thermionic gun",
-      "source": "NIMA"
-    },
-    {
-      "id": "df5d2c665183b38b",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Design and initial 1D radiography tests of the FANTOM mobile fast-neutron radiography and tomography system",
-      "source": "NIMA"
-    },
-    {
-      "id": "b0ffa8f36ae890a4",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Characterization of a cubic EJ-309 liquid scintillator detector",
-      "source": "NIMA"
-    },
-    {
-      "id": "173d3620469dc8bd",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Characterization of GaAs mesa photodiodes with X-ray and γ-ray photons",
-      "source": "NIMA"
-    },
-    {
-      "id": "3293b496ec57bb73",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Characterisation of scCVD diamond detectors with γ sources",
-      "source": "NIMA"
-    },
-    {
-      "id": "1fbfa06d29823851",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Carrier generation in irradiated Si detectors and its impact on the electric field profile",
-      "source": "NIMA"
-    },
-    {
-      "id": "d8cd91aa12205269",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "An ideal scintillator – ZnO:Sc for sub-nanosecond pulsed radiation detection",
-      "source": "NIMA"
-    },
-    {
-      "id": "6ee259c07e90635b",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "A timing detector with pulsed high-voltage power supply for mass measurements at CSRe",
-      "source": "NIMA"
-    },
-    {
-      "id": "31be0892455a948a",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "A novel method to assay special nuclear materials by measuring prompt neutrons from polarized photofission",
-      "source": "NIMA"
-    },
-    {
-      "id": "7fac3286162585eb",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "A neutron production target for ESS based upon the Canned-rods concept",
-      "source": "NIMA"
-    },
-    {
-      "id": "f2faa4c4be3ea2db",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Supercritical accretion in the evolution of neutron star binaries and its implications",
-      "source": "NPA"
-    },
-    {
-      "id": "4332a175a7c8b8df",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Neutron star news and puzzles",
-      "source": "NPA"
-    },
-    {
-      "id": "d0b1cd9efd79e453",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "A new topological “twist” to BR scaling",
-      "source": "NPA"
-    },
-    {
-      "id": "b6ae27c821712c64",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Three-body model calculations of NΔ and ΔΔ dibaryon resonances",
-      "source": "NPA"
-    },
-    {
-      "id": "ba73944e8c03ccbb",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Thermalization of the world's smallest fluids: Recent developments",
-      "source": "NPA"
-    },
-    {
-      "id": "c9d011eb5e2f9c70",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "The nucleon as a holographic Cheshire cat",
-      "source": "NPA"
-    },
-    {
-      "id": "4183201b6765b65c",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "The extraordinary glow",
-      "source": "NPA"
-    },
-    {
-      "id": "b65e960b1b922ba8",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "The Kuo–Brown effective interaction: From 18O to the Sn isotopes",
-      "source": "NPA"
-    },
-    {
-      "id": "0aa0b566dfcd47ca",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Testing in-medium πN dynamics on pionic atoms",
-      "source": "NPA"
-    },
-    {
-      "id": "a7b6087d9a7a836f",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Symmetry energy in nuclei and neutron stars",
-      "source": "NPA"
-    },
-    {
-      "id": "5413022cfd2d8f13",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Spectral functions from the functional renormalization group",
-      "source": "NPA"
-    },
-    {
-      "id": "2d1e88329b02bc77",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "SNe Ia: Can Chandrasekhar mass explosions reproduce the observed zoo?",
-      "source": "NPA"
-    },
-    {
-      "id": "5e692c9863fabbe9",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Rotation in an exact hydrodynamical model",
+      "published": "2026-12-24",
+      "title": "Systematic study of prescission neutron and α -particle emissions in heavy-ion-induced fission reactions",
       "source": "PRC"
     },
     {
-      "id": "c65a36452d400ab3",
+      "id": "ca7ba13ba7fcabd0",
       "type": "paper",
-      "published": "2014-08-01",
-      "title": "On chiral symmetry breaking, topology and confinement",
-      "source": "NPA"
+      "published": "2026-12-24",
+      "title": "NNLO determination of polarized parton distribution functions with higher-twist and target-mass corrections",
+      "source": "PRD"
     },
     {
-      "id": "589b2f979792e689",
+      "id": "a1a97fbd66d76744",
       "type": "paper",
-      "published": "2014-08-01",
-      "title": "Nuclear forces and ab initio calculations of atomic nuclei",
-      "source": "NPA"
+      "published": "2026-12-24",
+      "title": "Heavy-quark perturbative fragmentation functions and time-like matching equations at NNLO QCD",
+      "source": "nucl-th"
     },
     {
-      "id": "75250acc5959b9bd",
+      "id": "c33cd72faa229d29",
       "type": "paper",
-      "published": "2014-08-01",
-      "title": "Landau–Migdal vs. Skyrme",
-      "source": "NPA"
-    },
-    {
-      "id": "8921c5bb8661d227",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "J / ψ 's are jazzy",
-      "source": "NPA"
-    },
-    {
-      "id": "ef5ad596c1101980",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "In memory of Gerald Edward Brown",
-      "source": "NPA"
-    },
-    {
-      "id": "5466912620253fec",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Gerry comes to Stony Brook",
-      "source": "NPA"
-    },
-    {
-      "id": "2fc24315f41eea89",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "From Kuo–Brown to today's realistic shell-model calculations",
-      "source": "NPA"
-    },
-    {
-      "id": "9ca634c712087f47",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Foreword",
-      "source": "NPA"
-    },
-    {
-      "id": "8e12de741fef45a4",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Fermi liquid theory: A brief survey in memory of Gerald E. Brown",
-      "source": "NPA"
-    },
-    {
-      "id": "4b366e3b937aa9f5",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Electric dipole moments of the nucleon and light nuclei",
-      "source": "NPA"
-    },
-    {
-      "id": "ee63b532585f5ca6",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Editorial Board",
-      "source": "NPA"
-    },
-    {
-      "id": "0a7de8bf5854daf6",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Core polarization, Brown–Rho scaling and a memory of Gerry's Princeton Years",
-      "source": "NPA"
-    },
-    {
-      "id": "d92069471095d806",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Contents",
-      "source": "NPA"
-    },
-    {
-      "id": "9013c95f9744bce2",
-      "type": "paper",
-      "published": "2014-08-01",
-      "title": "Approaching Pomeranchuk instabilities from ordered phase: A crossing-symmetric equation method",
-      "source": "NPA"
-    },
-    {
-      "id": "3353b9d69e0ee25e",
-      "type": "paper",
-      "published": "2014-07-30",
-      "title": "Structure of La 130 at low and medium spins",
-      "source": "PRC"
-    },
-    {
-      "id": "7aa62eeec5efc690",
-      "type": "paper",
-      "published": "2014-07-30",
-      "title": "Proton-Neutron Pairing Correlations in the Self-Conjugate Nucleus K 38 Probed via a Direct Measurement of the Isomer Shift",
+      "published": "2026-12-24",
+      "title": "Unintuitive SU(3) flavor and chiral limits of hadron resonances",
       "source": "PRL"
     },
     {
-      "id": "9442b5151c4f3517",
+      "id": "12c566686a667e6a",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Negative Oxygen Isotope Effect on the Static Spin Stripe Order in Superconducting La 2 − x Ba x CuO 4 ( x = 1 / 8 ) Observed by Muon-Spin Rotation",
-      "source": "PRL"
+      "published": "2026-12-24",
+      "title": "Global QCD analysis of spin PDFs in the proton with high-$x$ and lattice constraints",
+      "source": "nucl-th"
     },
     {
-      "id": "38598a418e4b9e8f",
+      "id": "a64599319e11fdc7",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Theoretical issues on the spontaneous rotation of axisymmetric plasmas",
+      "published": "2026-12-24",
+      "title": "Exploring the nature of $X(2370)$ from a light-quark perspective",
+      "source": "nucl-th"
+    },
+    {
+      "id": "7ed3e6b6fe959d82",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "ECC3: a global model for evaporation residue cross sections in the synthesis of superheavy nuclei",
+      "source": "CPC"
+    },
+    {
+      "id": "d4a59fd6348bd5d8",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Two-body radial correlations in light nuclei and mean transverse momentum fluctuations in fixed-target nucleus-nucleus collisions",
+      "source": "nucl-th"
+    },
+    {
+      "id": "ef21ca7b165a8b7a",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "QCD equation of state for hydrodynamic evolution across critical surfaces",
+      "source": "nucl-th"
+    },
+    {
+      "id": "2be291e4bc99f18e",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Observing Delbr\\\"uck Scattering via monophoton production at hadron colliders",
+      "source": "nucl-th"
+    },
+    {
+      "id": "e886cb642d235c46",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Nuclear Charge Radius of $^9$Be from Muonic Atom Spectroscopy Using a Microcalorimeter",
+      "source": "nucl-th"
+    },
+    {
+      "id": "9f11cd0f7f2c49eb",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Achieving New Efimov Scaling Laws via Density-of-States Engineering",
+      "source": "nucl-th"
+    },
+    {
+      "id": "93a1523acd2a6b8b",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Three-loop QCD predictions for the photon-to-pion transition form factor and deeply virtual Compton scattering",
+      "source": "nucl-th"
+    },
+    {
+      "id": "3622d647aa029589",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Spontaneous axial symmetry breaking of relativistic massless fermions in $3 + 1$ dimensions at finite temperature and density",
+      "source": "nucl-th"
+    },
+    {
+      "id": "8c89a01f3da26eb5",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Nuclear Many-Body Systems as Benchmarks for Quantum Computing",
+      "source": "nucl-th"
+    },
+    {
+      "id": "c116f4c1c450a108",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Fermi gas of domain-wall Skyrmions in QCD in a strong magnetic field",
+      "source": "nucl-th"
+    },
+    {
+      "id": "ed1dea9eac55793b",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Deconfinement in weak electric and magnetic fields",
+      "source": "PRD"
+    },
+    {
+      "id": "8ebc10cb9bc9f6cc",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Bound states, resonances and scattering phase shifts in real-time quantum simulations",
+      "source": "nucl-th"
+    },
+    {
+      "id": "1b9a9a8acf398df5",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Adaptive thermal-state preparation with qubits and qumodes",
+      "source": "nucl-th"
+    },
+    {
+      "id": "39487c308f9db910",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "X-Ray Polarization in Magnetized Neutron Stars",
+      "source": "ApJ"
+    },
+    {
+      "id": "b2191a603f3a02b0",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Universal scaling of the centrifugal barrier in proton, $\\alpha$, and cluster radioactivity",
+      "source": "nucl-th"
+    },
+    {
+      "id": "6572c028b07cb69e",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Two-meson exchange hyperon-nucleon potential with explicit SU(3) symmetry breaking II: Planar and crossed box diagrams",
+      "source": "nucl-th"
+    },
+    {
+      "id": "37f51910c88215a5",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Sum Rules for Virtual-Photon Polarization at Landau-Level Thresholds",
+      "source": "nucl-th"
+    },
+    {
+      "id": "4a10095765093b83",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Rectangular collocation with exact Cartesian kinetic energy operator: a promising approach for nuclear few-body problems",
+      "source": "nucl-th"
+    },
+    {
+      "id": "774407f0f90044c4",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Quark Sivers Function and Qiu-Sterman Evolution at Two Loops",
+      "source": "nucl-th"
+    },
+    {
+      "id": "c56eb97c9622a320",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Neural-network variational Monte Carlo calculations of $n$-$^3$H and $n$-$^4$He scattering in harmonic potential traps",
+      "source": "nucl-th"
+    },
+    {
+      "id": "5bb117b3f6c90aaa",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Fast Machine Learning for Science: A Community Vision",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "95abe617e6db02bb",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "A study of the $D^*DK$ system",
+      "source": "nucl-th"
+    },
+    {
+      "id": "fc86525d09b37942",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "A study of superfluid pairing gaps in neutron matter with chiral forces",
+      "source": "nucl-th"
+    },
+    {
+      "id": "f74f5050f96d045f",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Probing jet evolution with charged energy correlators in small systems",
+      "source": "PRC"
+    },
+    {
+      "id": "9db62bf8879c5b4b",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Two-fluid effects on the nonlinear dynamics of RFP relaxation",
       "source": "NF"
     },
     {
-      "id": "126089762c983a9a",
+      "id": "b5a821e0b6edec7d",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Onion skin model (OSM) analysis of EAST SOL plasmas",
+      "published": "2026-12-24",
+      "title": "Training a Neural Network to Rapidly Identify Candidate Gravitational-wave Events in the Lower Mass Gap",
+      "source": "ApJ"
+    },
+    {
+      "id": "db54f321695b6f05",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Performance testing of a novel hybrid cold trap for Pb-16Li purification",
       "source": "NF"
     },
     {
-      "id": "a72e2abfb22c0ccc",
+      "id": "237aaae4268f2004",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Modelling of JET hybrid scenarios with GLF23 transport model: E × B shear stabilization of anomalous transport",
+      "published": "2026-12-24",
+      "title": "Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "40d881acf313a1b4",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Neural stitching framework for locally observed broadband turbulence in DIII-D",
       "source": "NF"
     },
     {
-      "id": "1dc597894c786799",
+      "id": "a991f5372b2f9066",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Inductive flux usage and its optimization in tokamak operation",
+      "published": "2026-12-24",
+      "title": "Multiscale Erosion Simulation: From Molecular Dynamics Sputtering to Large-Scale Plasma–Wall Interaction Modeling",
       "source": "NF"
     },
     {
-      "id": "956596b27d8f7fad",
+      "id": "476ed47190fb9293",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Corrigendum: The European Integrated Tokamak Modelling (ITM) effort: achievements and first physics results (2014 Nucl. Fusion 54 043018)",
+      "published": "2026-12-24",
+      "title": "High-density and favorable-configuration I-mode operation under boron coating on EAST",
       "source": "NF"
     },
     {
-      "id": "e400922653b11eec",
+      "id": "ea8fc2234b0569e1",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Conditions for up-down asymmetry in the core of tokamak equilibria",
+      "published": "2026-12-24",
+      "title": "High performance ELM-free, partially detached inductive scenario sustained at high-current in JET DTE3",
       "source": "NF"
     },
     {
-      "id": "ebe8b46eff2051e1",
+      "id": "4e03c49823f194cc",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Comparison of measured 2D ELMs with synthetic images from BOUT++ simulation in KSTAR",
+      "published": "2026-12-24",
+      "title": "Electromagnetic filament coalescence as magnetic island merging with diamagnetic effects",
       "source": "NF"
     },
     {
-      "id": "31fabc216429de68",
+      "id": "cb3c1b9ff31c6370",
       "type": "paper",
-      "published": "2014-07-30",
-      "title": "Rotational bands and chirality in 194Tl",
-      "source": "EPJ A"
+      "published": "2026-12-24",
+      "title": "Projected Sensitivities to New Physics in RELICS with Electronic Recoils",
+      "source": "hep-ph"
     },
     {
-      "id": "7ebd097525209404",
+      "id": "83dcdc980f5d2321",
       "type": "paper",
-      "published": "2014-07-29",
-      "title": "Neutron Pair Transfer in Ni 60 + Sn 116 Far below the Coulomb Barrier",
-      "source": "PRL"
+      "published": "2026-12-24",
+      "title": "Neural network-based timewalk correction for the Timepix4 ASIC",
+      "source": "physics.ins-det"
     },
     {
-      "id": "d1d829d1f4f12aa6",
+      "id": "e476a171ae6835da",
       "type": "paper",
-      "published": "2014-07-29",
-      "title": "Extracting the jet transport coefficient from jet quenching in high-energy heavy-ion collisions",
+      "published": "2026-12-24",
+      "title": "Ion-dependent radioluminescence color response of Eu-doped CaF$_2$ over a wide range of stopping powers",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "122ddb25f2e95481",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Timelike Compton Scattering on a virtual pion target",
+      "source": "hep-ph"
+    },
+    {
+      "id": "73ea13e9b966fc5c",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Solar photovoltaic modules as optical sensors for lightning detection",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "54b10661aa9f3721",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Inferring neutron-star properties from postmerger gravitational-wave spectra with neural networks",
+      "source": "PRD"
+    },
+    {
+      "id": "72dfe55232cc34a7",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Electron Beam Shaping with Optically Addressed Photovoltaic Membranes",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "ef941ec7c2e58c37",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Electromagnetic Sensing of Soil Moisture and Salinity for Precision Agriculture: A Review of Principles, Models, Sensors, and Future Directions",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "4deaba5ae5f49ff5",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Effect of hadronic matter on parton energy loss",
+      "source": "hep-ph"
+    },
+    {
+      "id": "39fac84c97046536",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "A straw tracker for the FCC-ee experiments",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "b546125df15bd71b",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "A compact hollow cylindrical radio-frequency resonator for cryogenic ion traps",
+      "source": "physics.ins-det"
+    },
+    {
+      "id": "e97901275c05e460",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "The Effect of Hadronic Matter on Parton Energy Loss",
+      "source": "hep-ph"
+    },
+    {
+      "id": "7ba823822f2197f7",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Study of $N \\Omega$ dibaryons using a quantum-computing method",
+      "source": "hep-ph"
+    },
+    {
+      "id": "a7d2a92821259fd3",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Quark Matter Phase Boundary Propagation in Neutron Star Mergers",
+      "source": "astro-ph.HE"
+    },
+    {
+      "id": "0fd60d284c1185b0",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "On the Interpretation of Measured Dispersion for Emittance Preservation in a Beam Transport Line",
+      "source": "physics.acc-ph"
+    },
+    {
+      "id": "98b87503c129af79",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
+      "source": "physics.acc-ph"
+    },
+    {
+      "id": "af613fdfc94cd84b",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Influence of perturbative QCD correction for strong interaction and colour superconductivity on the structural properties of quark stars",
+      "source": "hep-ph"
+    },
+    {
+      "id": "652a6605f1006535",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Did LZ see modified cosmology?",
+      "source": "hep-ph"
+    },
+    {
+      "id": "77d3f5e4b38a7ffe",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Dark Matter Thermodynamics Decides Whether Accretion Collapses Stable Neutron Stars",
+      "source": "astro-ph.HE"
+    },
+    {
+      "id": "9ff22b1a135e1ecf",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Coupling currents and transient loss in stacked-tape cables: the distributed CATI method",
+      "source": "physics.acc-ph"
+    },
+    {
+      "id": "f88e4719ba58becb",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Two-kaon femtoscopy in Au+Au collisions at $\\sqrt{s_{\\rm NN}}=200$ GeV with PHENIX",
+      "source": "hep-ex"
+    },
+    {
+      "id": "9c1098eb672e7427",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "The MARTINI platform III. New constraints on the s-process in low-mass AGB progenitors of presolar SiC grains",
+      "source": "astro-ph.SR"
+    },
+    {
+      "id": "34b8b5043659e0df",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Finite-temperature superfluid fraction of neutrons in the crystalline inner crust of neutron stars",
+      "source": "astro-ph.HE"
+    },
+    {
+      "id": "cb00af42e729a95f",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Constraining the population of former companions to young neutron stars with Gaia DR4",
+      "source": "astro-ph.SR"
+    },
+    {
+      "id": "66d9c49db6f406a5",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Binary neutron star formation channels: connecting stellar evolution to gravitational-wave observations",
+      "source": "astro-ph.HE"
+    },
+    {
+      "id": "c2971dac17b3d54a",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "A search for aluminum monofluoride towards asymptotic giant branch stars",
+      "source": "astro-ph.SR"
+    },
+    {
+      "id": "d20ded95165064ad",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code",
+      "source": "astro-ph.HE"
+    },
+    {
+      "id": "e55bb7a15b7c2691",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Radial stability and nonlinear dynamics of two-fluid neutron stars across multiple turning points",
+      "source": "astro-ph.HE"
+    },
+    {
+      "id": "0514becde14895ef",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Quantifying the Impact of Birefringence on Radio-Based In-Ice Neutrino Detectors",
+      "source": "hep-ph"
+    },
+    {
+      "id": "7164f44f6a27fc37",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Four Fermi Apart? Compact and Molecular $X$ in the Effective Range",
+      "source": "hep-ph"
+    },
+    {
+      "id": "a6d4ce017a2aa808",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Possible Spectral Evidence for Neutral Color-Singlet $q\\bar q$ Quark Matter from High-Energy Pb-Emulsion Collisions",
+      "source": "hep-ph"
+    },
+    {
+      "id": "38583400c2d17584",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Gravitational waves from gaps of neutron stars",
+      "source": "astro-ph.HE"
+    },
+    {
+      "id": "6cff423b53069f6e",
+      "type": "paper",
+      "published": "2026-12-24",
+      "title": "Bayesian Multimessenger Constraints on Self-Bound Quark Stars in Revised Perturbative QCD",
+      "source": "hep-ph"
+    },
+    {
+      "id": "439a77427033293d",
+      "type": "paper",
+      "published": "2026-12-23",
+      "title": "Analytical penetration probability including the centrifugal potential: An improved Buck-Merchant-Perez model for α -decay half-lives",
       "source": "PRC"
     },
     {
-      "id": "1819a06bc38b1a7e",
+      "id": "5f989f08e76a1a60",
       "type": "paper",
-      "published": "2014-07-29",
-      "title": "Publisher’s Note: Measurement of the Isoscalar Monopole Rsponse in the Neutron-Rich Nucleus Ni 68 [Phys. Rev. Lett. 113, 032504 (2014)]",
-      "source": "PRL"
-    },
-    {
-      "id": "135b3023d7bc4d4f",
-      "type": "paper",
-      "published": "2014-07-29",
-      "title": "Near- and sub-barrier fusion of the Be 7 + Ni 58 system",
+      "published": "2026-12-23",
+      "title": "Fission barriers and isomers in Th, U, and Pu isotopes from relativistic density functional theory",
       "source": "PRC"
     },
     {
-      "id": "0c28259945e24785",
+      "id": "ebfb37feed71578c",
       "type": "paper",
-      "published": "2014-07-29",
-      "title": "Electric and magnetic form factors of the proton",
+      "published": "2026-12-23",
+      "title": "High-order perturbative calculations of nuclear ground states: Automated evaluation of many-body diagrams",
       "source": "PRC"
     },
     {
-      "id": "3e57dbe5aed38bd1",
+      "id": "822e01feff366259",
       "type": "paper",
-      "published": "2014-07-29",
-      "title": "Bulk viscous evolution within anisotropic hydrodynamics",
+      "published": "2026-12-23",
+      "title": "Surface neutron flow in multinucleon transfer reactions",
       "source": "PRC"
     },
     {
-      "id": "c355863674ef643e",
+      "id": "5fdafb23d818eb14",
       "type": "paper",
-      "published": "2014-07-29",
-      "title": "2 π 1 ν states populated in Te 135 from Be 9 -induced reactions with a Sn 132 beam",
+      "published": "2026-12-22",
+      "title": "Experimental validation of HomHBFEM simulations of fast corrector magnets for PETRA IV",
+      "source": "PRAB"
+    },
+    {
+      "id": "b9667609ab4da5fa",
+      "type": "paper",
+      "published": "2026-12-21",
+      "title": "New approach for the quantification of uncertainties in reaction modeling via data-driven multiobjective optimization",
       "source": "PRC"
     },
     {
-      "id": "c1f60f6d20b64bda",
+      "id": "810a46190fb50f86",
       "type": "paper",
-      "published": "2014-07-29",
-      "title": "Light quark contributions to the nucleon electromagnetic form factors",
-      "source": "J. Phys. G"
-    },
-    {
-      "id": "76d30300a0bbe36b",
-      "type": "paper",
-      "published": "2014-07-29",
-      "title": "Bottomium suppression in PbPb collisions at LHC energies",
-      "source": "J. Phys. G"
-    },
-    {
-      "id": "66532eba8d2c8056",
-      "type": "paper",
-      "published": "2014-07-28",
-      "title": "Description of collective and quasiparticle excitations in deformed actinide nuclei: The first application of the multishell shell model for heavy nuclei",
+      "published": "2026-12-21",
+      "title": "Impact of tensor-rank components of chiral three-nucleon forces on the single-particle structure of calcium isotopes",
       "source": "PRC"
     },
     {
-      "id": "67eaf97e544f167d",
+      "id": "13ed633f2c1ff982",
       "type": "paper",
-      "published": "2014-07-28",
-      "title": "Pulsar glitches: The crust may be enough",
+      "published": "2026-12-21",
+      "title": "Light clusters in warm magnetized stellar matter: Equation of state and thermodynamic response",
       "source": "PRC"
     },
     {
-      "id": "effd54522e4ffb62",
+      "id": "4bda971ffcf66f39",
       "type": "paper",
-      "published": "2014-07-28",
-      "title": "Low-lying isomeric states in Ga 80 from the β − decay of Zn 80",
+      "published": "2026-12-17",
+      "title": "Fingerprint of chiral vibration: Δ I = 0 electromagnetic transition probabilities",
       "source": "PRC"
     },
     {
-      "id": "f7dbfa2280bf660e",
+      "id": "7e44aff519d03dd4",
       "type": "paper",
-      "published": "2014-07-28",
-      "title": "Impact of variational space on M 1 transitions between first and second quadrupole excitations in Te 132 , 134 , 136",
-      "source": "PRC"
-    },
-    {
-      "id": "827e8b3c8583f4d9",
-      "type": "paper",
-      "published": "2014-07-28",
-      "title": "Examining the enhancement of sub-barrier fusion cross sections by neutron transfer with positive Q values",
-      "source": "PRC"
-    },
-    {
-      "id": "27e0877cac5728de",
-      "type": "paper",
-      "published": "2014-07-28",
-      "title": "Coulomb problem in momentum space without screening",
-      "source": "PRC"
-    },
-    {
-      "id": "4d21ba5473201505",
-      "type": "paper",
-      "published": "2014-07-28",
-      "title": "Baryon-antibaryon flavor correlation in quark-combination models in heavy-ion collisions",
-      "source": "PRC"
-    },
-    {
-      "id": "2c0334255856364d",
-      "type": "paper",
-      "published": "2014-07-28",
-      "title": "Nuclear interactions with modern three-body forces lead to the instability of neutron matter and neutron stars",
-      "source": "EPJ A"
-    },
-    {
-      "id": "2a518aa701c264d5",
-      "type": "paper",
-      "published": "2014-07-25",
-      "title": "Photodisintegration of Li 6",
-      "source": "PRC"
-    },
-    {
-      "id": "3ff8557dea5d0317",
-      "type": "paper",
-      "published": "2014-07-25",
-      "title": "Inverse-kinematics proton scattering on Ca 50 : Determining effective charges using complementary probes",
-      "source": "PRC"
-    },
-    {
-      "id": "dabaa7838a984236",
-      "type": "paper",
-      "published": "2014-07-25",
-      "title": "Azimuthal anisotropies of reconstructed jets in Pb + Pb collisions at s N N = 2.76 TeV in a multiphase transport model",
-      "source": "PRC"
-    },
-    {
-      "id": "ac06bccc682a217d",
-      "type": "paper",
-      "published": "2014-07-25",
-      "title": "Isomeric yield ratios of 87m,gY from different nuclear reactions",
-      "source": "EPJ A"
-    },
-    {
-      "id": "39338491d9158205",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Orientation effects on evaporation residue cross sections in Ca 48 -induced hot fusion reactions",
-      "source": "PRC"
-    },
-    {
-      "id": "5ce405c3c73ee519",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Symplectic group structure of the Cr 48 , Ru 88 , and Pd 92 ground states",
-      "source": "PRC"
-    },
-    {
-      "id": "fa859f65d004459c",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "States at high excitation in C 12 from the C 12 ( He 3 , He 3 ) 3 α reaction",
-      "source": "PRC"
-    },
-    {
-      "id": "b4c0c1cae02de198",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Neutron star structure and collective excitations of finite nuclei",
-      "source": "PRC"
-    },
-    {
-      "id": "c168e42c917dd87a",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Effect of the limiter position on the scrape-off layer width, radial electric field and intrinsic flows",
-      "source": "NF"
-    },
-    {
-      "id": "c4cffc6f89331bd3",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "A review of modelling and simulation of hydrogen behaviour in tungsten at different scales",
-      "source": "NF"
-    },
-    {
-      "id": "c3b2f972647ee9d2",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "The $N\\Lambda \\Lambda -\\Xi NN$ bound state problem",
-      "source": "J. Phys. G"
-    },
-    {
-      "id": "ce087b965c5cb42a",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Study of resonance states of 11 Be with isospectral bound state microscopic potential",
-      "source": "J. Phys. G"
-    },
-    {
-      "id": "3a763f818b8365f5",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Role of neck-length parameter in dynamical cluster-decay model for the decay of $^{56}{\\rm N}{{{\\rm i}}^{*}}$",
-      "source": "J. Phys. G"
-    },
-    {
-      "id": "19764f024c466340",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Low mass enhanced probability of pion in hadronic matter due to its Landau cut contributions",
-      "source": "J. Phys. G"
-    },
-    {
-      "id": "1934f05eb13c0238",
-      "type": "paper",
-      "published": "2014-07-24",
-      "title": "Generalized screened potential model",
-      "source": "J. Phys. G"
-    },
-    {
-      "id": "f3565dc84987c930",
-      "type": "paper",
-      "published": "2014-07-23",
-      "title": "New source for ultracold neutrons at the Institut Laue-Langevin",
-      "source": "PRC"
-    },
-    {
-      "id": "1063fb1ce14793ba",
-      "type": "paper",
-      "published": "2014-07-23",
-      "title": "Measurement of the Inclusive Leptonic Asymmetry in Top-Quark Pairs that Decay to Two Charged Leptons at CDF",
-      "source": "PRL"
-    },
-    {
-      "id": "7f0c05dde0bc067c",
-      "type": "paper",
-      "published": "2014-07-23",
-      "title": "Laser spectroscopy of francium isotopes at the borders of the region of reflection asymmetry",
-      "source": "PRC"
-    },
-    {
-      "id": "b7224903841f27c8",
-      "type": "paper",
-      "published": "2014-07-23",
-      "title": "Interpretation of the high spin states in Lu 161 : A paired and unpaired study",
-      "source": "PRC"
-    },
-    {
-      "id": "1ab9ec2a30477650",
-      "type": "paper",
-      "published": "2014-07-23",
-      "title": "Erratum: Hyperons and massive neutron stars: Vector repulsion and SU(3) symmetry [Phys. Rev. C 85 , 065802 (2012)]",
-      "source": "PRC"
-    },
-    {
-      "id": "f83ae125b20dac30",
-      "type": "paper",
-      "published": "2014-07-23",
-      "title": "Visible light tomography of MHD eigenmodes in the H-1NF stellarator using magnetic coordinates",
-      "source": "NF"
+      "published": "2026-07-01",
+      "title": "Low-impedance stripline kicker for the transverse instability suppression system of the synchrotron radiation facility “SKIF” light source",
+      "source": "NIMA"
     },
     {
       "id": "cad2c6495e6d1d15",
@@ -7010,6 +6905,111 @@
       "published": "2014-04-11",
       "title": "Neutrino Propagation in Nuclear Medium and Neutrinoless Double- β Decay",
       "source": "PRL"
+    },
+    {
+      "id": "d71fefc586f3f70d",
+      "type": "paper",
+      "published": "2014-04-11",
+      "title": "Measurement of higher-order harmonic azimuthal anisotropy in PbPb collisions at s NN = 2.76 TeV",
+      "source": "PRC"
+    },
+    {
+      "id": "0d487c25cee871a4",
+      "type": "paper",
+      "published": "2014-04-11",
+      "title": "Discovery of the 151 Eu α decay",
+      "source": "J. Phys. G"
+    },
+    {
+      "id": "e0a7c88e1aadf3d8",
+      "type": "paper",
+      "published": "2014-04-11",
+      "title": "W ′ → hH ± decay in G (221) models",
+      "source": "J. Phys. G"
+    },
+    {
+      "id": "598acdad792aede6",
+      "type": "paper",
+      "published": "2014-04-11",
+      "title": "Derivation of breakup probabilities from experimental elastic backscattering data",
+      "source": "EPJ A"
+    },
+    {
+      "id": "572b1abf44a263e6",
+      "type": "paper",
+      "published": "2014-04-11",
+      "title": "Could Z c (3900) be a I G J P = 1 + 1 + $D^{*}\\bar{D}$ molecular state?",
+      "source": "J. Phys. G"
+    },
+    {
+      "id": "0d5ecc9d72f3fae9",
+      "type": "paper",
+      "published": "2014-04-10",
+      "title": "Gamow-Teller transitions from the 14 N ground state to the 14 C ground and excited states",
+      "source": "PRC"
+    },
+    {
+      "id": "b4a034cbd26f48b4",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "Transverse-energy distributions at midrapidity in p + p , d + Au , and Au + Au collisions at s NN = 62.4 –200 GeV and implications for particle-production models",
+      "source": "PRC"
+    },
+    {
+      "id": "cb7e1cad51c09fb4",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "Spin-isospin response in finite nuclei from an extended Skyrme interaction",
+      "source": "PRC"
+    },
+    {
+      "id": "f433d2a89fe8d20d",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "Spectroscopy of the neutron-deficient N = 50 nucleus Rh 95",
+      "source": "PRC"
+    },
+    {
+      "id": "97614522df811d33",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "Properties of low-lying levels of Be 14",
+      "source": "PRC"
+    },
+    {
+      "id": "aee40cfbfc92b273",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "Nuclear electric dipole moments for the lowest 1 / 2 + states in Xe and Ba isotopes",
+      "source": "PRC"
+    },
+    {
+      "id": "6127bde99b44db4d",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "New sum rule determination of the nucleon mass and strangeness content",
+      "source": "PRC"
+    },
+    {
+      "id": "711e685fda04bb85",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "New determination of double- β -decay properties in 48 Ca : High-precision Q β β -value measurement and improved nuclear matrix element calculations",
+      "source": "PRC"
+    },
+    {
+      "id": "5a86ea4d12b69998",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "Experimental search for long-range forces in neutron scattering via a gravitational spectrometer",
+      "source": "PRC"
+    },
+    {
+      "id": "c753ae1bc68d3507",
+      "type": "paper",
+      "published": "2014-04-09",
+      "title": "Dynamical behavior connection of the gluon distribution and the proton structure function at small x",
+      "source": "EPJ A"
     }
   ]
 }

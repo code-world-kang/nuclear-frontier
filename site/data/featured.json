@@ -1,5 +1,92 @@
 [
   {
+    "id": "c33cd72faa229d29",
+    "type": "paper",
+    "title": "Unintuitive SU(3) flavor and chiral limits of hadron resonances",
+    "abstract": "",
+    "abstract_status": "missing",
+    "abstract_source": "",
+    "authors": [
+      "J. R. Peláez",
+      "P. Rabán",
+      "J. Ruiz de Elvira"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "source": "Physical Review Letters",
+    "source_short": "PRL",
+    "source_type": "journal",
+    "doi": "10.1103/fhhj-17f1",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1103/fhhj-17f1",
+    "pdf_url": "",
+    "categories": [
+      "high-energy-nuclear"
+    ],
+    "tags": [
+      "hadron"
+    ],
+    "primary_topic": "high-energy-nuclear",
+    "methods": [
+      "review"
+    ],
+    "classification_confidence": 0.56,
+    "classification_evidence": [
+      "hadron"
+    ],
+    "importance": 57,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +9"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://link.aps.org/licenses/aps-default-license"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Peláez, J. R.",
+      "Rabán, P.",
+      "de Elvira, J. Ruiz"
+    ],
+    "journal_abbrev": "Phys. Rev. Lett.",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "numpages": "",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/fhhj-17f1",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
+    "publisher_abstract_enrichment": {
+      "status": "blocked",
+      "checked_at": "2026-12-25T02:05:07+00:00",
+      "source": "Publisher",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-25T02:05:07+00:00",
+      "source": "OpenAlex"
+    },
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-25T02:05:07+00:00",
+      "source": "INSPIRE"
+    },
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "INSPIRE"
+    ],
+    "translation_source_hash": "23af1f388a09f341962721d2ee6e2e88970c202c9028c9e848e6a1fa684adc1c"
+  },
+  {
     "id": "a4607cc2838b5c3c",
     "type": "paper",
     "title": "Linear Mode Conversion in Ultramagnetized Pair Plasmas: Single-Parameter Scaling",
@@ -27,7 +114,7 @@
       }
     ],
     "url": "https://doi.org/10.1103/nstm-n95v",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2603.10226",
     "categories": [
       "nuclear-astrophysics",
       "frontiers"
@@ -76,9 +163,58 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nstm-n95v",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "3c27d564278acaa28a80ad319c19ce0185e7db4a89d73eba9634c94a0c072681"
+    "translation_source_hash": "3c27d564278acaa28a80ad319c19ce0185e7db4a89d73eba9634c94a0c072681",
+    "record_aliases": [],
+    "arxiv_url": "https://arxiv.org/abs/2603.10226",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2603.10226",
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "a4607cc2838b5c3c": "3c27d564278acaa28a80ad319c19ce0185e7db4a89d73eba9634c94a0c072681"
+    },
+    "versions": [
+      {
+        "id": "a4607cc2838b5c3c",
+        "title": "Linear Mode Conversion in Ultramagnetized Pair Plasmas: Single-Parameter Scaling",
+        "abstract": "In neutron star (NS) magnetospheres, plasma waves propagate as normal modes with distinct propagation dynamics that strongly influence observable signals. This letter presents a unified theory of linear mode conversion between Alfvén (A), superluminal ordinary (O), and extraordinary (X) modes, incorporating the effect of magnetic-field geometry and local plasma response. Within this framework, we show that magnetic field-line curvature induces A–X conversion for low-frequency waves and O–X conversion at high frequencies, whereas plasma gradients alone do not drive X-mode coupling. A single dimensionless parameter, Δ , controls both conversion channels. The coupled mode equations for these two channels resemble nonadiabatic transitions in multilevel quantum systems and admit an exact solution in terms of triconfluent Heun functions. The conversion efficiency is a universal function of Δ and peaks at about 49%. Our analysis further demonstrates that efficient conversion occurs within a narrow angular window between the wave vector and magnetic field, localizing potential conversion sites in the NS magnetosphere. We suggest that this linear mechanism may account for orthogonally polarized modes in pulsars, and possibly for similar polarization features in other radio transients.",
+        "abstract_source": "Crossref",
+        "authors": [
+          "Dawei Dai",
+          "Ashley Bransgrove",
+          "Anirudh Prabhu",
+          "Jens F. Mahlmann"
+        ],
+        "citation_authors": [
+          "Dai, Dawei",
+          "Bransgrove, Ashley",
+          "Prabhu, Anirudh",
+          "Mahlmann, Jens F."
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "source": "Physical Review Letters",
+        "source_short": "PRL",
+        "source_type": "journal",
+        "doi": "10.1103/nstm-n95v",
+        "arxiv_id": "2603.10226",
+        "url": "https://doi.org/10.1103/nstm-n95v",
+        "journal_abbrev": "Phys. Rev. Lett.",
+        "volume": "137",
+        "issue": "26",
+        "pages": "265202",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/nstm-n95v",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "3c27d564278acaa28a80ad319c19ce0185e7db4a89d73eba9634c94a0c072681"
+      }
+    ],
+    "journal_published": "2026-12-23",
+    "merge_evidence": [
+      "record-id"
+    ]
   },
   {
     "id": "3ab7679174594131",
@@ -231,7 +367,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/kvk5-1h1r",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "68de33f16b6ab82cdf192875f4af2f83b5f7aed80c85316ec727780c0dd6154b",
     "record_aliases": [],
@@ -348,7 +484,8 @@
         "publisher": "American Physical Society (APS)",
         "publisher_url": "https://link.aps.org/doi/10.1103/kvk5-1h1r",
         "citation_metadata_checked": true,
-        "translation_source_hash": "68de33f16b6ab82cdf192875f4af2f83b5f7aed80c85316ec727780c0dd6154b"
+        "translation_source_hash": "68de33f16b6ab82cdf192875f4af2f83b5f7aed80c85316ec727780c0dd6154b",
+        "pdf_url": "https://arxiv.org/pdf/2603.18966"
       }
     ],
     "journal_published": "2026-12-22",
@@ -510,7 +647,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/smcg-h16w",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -803,7 +940,7 @@
     "publisher_url": "https://www.nature.com/articles/s41566-026-02057-0",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b59d8ba407f39c5f25b1568c87df2455da63aa8e0fcccbea5161c51c27062df2",
     "record_aliases": [],
@@ -822,7 +959,7 @@
     "type": "paper",
     "title": "Search for top quark flavor-changing neutral currents in multilepton final states using an effective field theory approach in proton-proton collisions at s = 13 TeV",
     "abstract": "",
-    "abstract_status": "missing",
+    "abstract_status": "unavailable",
     "abstract_source": "",
     "authors": [
       "A. Gevorgyan",
@@ -950,7 +1087,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/2pl8-bscm",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -970,6 +1107,7 @@
     "abstract_checked_sources": [
       "期刊官网/Cite",
       "OpenAlex",
+      "Semantic Scholar",
       "INSPIRE"
     ],
     "translation_source_hash": "2176edad2af25eb05a5155c23d6b2e89a50d7a2fcf00696cf90b2577d0001378",
@@ -982,7 +1120,12 @@
     },
     "merge_evidence": [
       "record-id"
-    ]
+    ],
+    "semantic_scholar_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-25T02:05:07+00:00",
+      "source": "Semantic Scholar"
+    }
   },
   {
     "id": "090834764afdb2ad",
@@ -1051,7 +1194,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80858-1",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1693b6b95bb4717afe46e0518058a76e5bae712f3224ef3ff03b2a7c7a1105ce",
     "record_aliases": [],
@@ -1157,7 +1300,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80052-3",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3c5effe727edb7f6bb1b5cb1da0f78e5887a859463bcd148c0949d0d51e0b2ac",
     "record_aliases": [],
@@ -1269,7 +1412,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-79898-4",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4fb54ebf5e682dd86ab5d137eb96a018fca7d13afcce27f4219b2c06d04d6dd4",
     "record_aliases": [],
@@ -1342,7 +1485,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei8611",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "35d6e7448f4020180022f1c87b08eac2978f1123a8ba87938f1323c961c1b138",
     "record_aliases": [],
@@ -1431,7 +1574,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80622-5",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b4c7702781d1f62a22863f0081d6ef5a5a9f459e4147082ef9c53ad058a38ed1",
     "record_aliases": [],
@@ -1522,7 +1665,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aem9401",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "618129e59050e00a9785e4f941f8765927331ca0490f303f2574ee21ca86a25d",
     "record_aliases": [],
@@ -1686,7 +1829,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nfpy-9zjc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1bacedfe09ee0fe376fccf18414652cf0f3fc976664777f38a690a3c25ef7fe6",
     "record_aliases": [],
@@ -1768,7 +1911,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80336-8",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "66663129babcb6a3d1b598bbdad946d833252cff09edcbe37187eb515996e62c",
     "record_aliases": [],
@@ -1930,7 +2073,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/sbzy-wrhr",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "24d86674e6ee5f0e5a9d58e7c30adc4779e9272a8f6525b31b000308e6ce3206",
     "record_aliases": [],
@@ -2139,7 +2282,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/science.adz3871",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "d7c89a9b44d1dc3c541ac0c2591fed99538594861e9322f909b6bd7a4f76b31b",
     "record_aliases": [],
@@ -2226,7 +2369,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80337-7",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "240cce30e38f097462175569bc0fd9a9ea4f7d62796cc64f07af3ed761fabc19",
     "record_aliases": [],
@@ -2331,7 +2474,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-10T01:26:47+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "206af17f87fdb936eea7118e32a6da0e605d5b36f0bc88baf1592f97c3322a9d",
     "arxiv_publication_checked": "2026-11-25T04:45:08+00:00",
@@ -2647,7 +2790,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/dgc1-f2pz",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "ebeb170dfbe3b52c78674a5816d6b3b64e974dec38a98b2ae68d3ac91545e761",
     "record_aliases": [],
@@ -2780,7 +2923,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei0433",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "12e14b264a09a8a9757df0ef4ccff4648bb485384c581439a1ee3d00aafb80fe",
     "record_aliases": [],
@@ -2862,7 +3005,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/t24f-3ym7",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-16T09:41:33+00:00",
@@ -2996,7 +3139,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/r7s2-rsgb",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-08T01:30:34+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "history_month": "2026-10",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -3191,7 +3334,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/xk1x-3jmg",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1c517ae845eadbcf27fd431f971fb248097559ee58ebff839f88a630873eb832",
     "record_aliases": [],
@@ -3305,7 +3448,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei0720",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-12T11:40:43+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "cd27fd15255c69ccca8a3ae9e03ca36b16f8a11ffd3f5a854c4c2c3301941192",
     "record_aliases": [],
@@ -3392,7 +3535,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aeg4680",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-12T11:40:43+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "17128b39514dcd76151076bb9d96d8f38f8948393b0d61d06aac4e44045dbbbe",
     "record_aliases": [],
@@ -3459,7 +3602,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aek2452",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "9df718f21e7416645ee5276f11a0576d1108b463c9e10cd3b11da4adfbbbf6a1",
     "record_aliases": [],
@@ -3544,7 +3687,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aeg2831",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
+    "last_seen": "2026-12-25T02:05:07+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "53ed94d9f9058860be18b480788753a8f4762eda5bb459f6ea43dc52be113d56",
     "record_aliases": [],
@@ -10995,125 +11138,6 @@
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
       "fe97ae8c94bbdb7b": "1ef1f49545d328519dcd5c4bbd075e84e826ed634bf2d52b23c5512c120b38de"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "be923471f162620e",
-    "type": "paper",
-    "title": "Recent application studies of an INTPIX4NA SOIPIX detector-based X-ray camera using an SiTCP-XG 10GbE-based high-speed readout system at KEK facilities",
-    "abstract": "The Silicon-On-Insulator PIXel (SOIPIX) detector is a unique monolithic structure imaging device currently being developed by the SOIPIX group, led by the High Energy Accelerator Research Organization (KEK). Our detector team at the KEK Photon Factory (PF) has developed an X-ray camera based on the INTPIX4NA SOIPIX detector. This detector provides a sensitive area of 14.1 $\\times$ 8.7 $\\mathrm{mm^2}$, with 425,984 pixels arranged in an 832-column $\\times$ 512-row matrix and a pixel size of 17 $\\times$ 17 $\\mathrm{\\mu m^{2}}$, and offers high spatial resolution and excellent sensitivity under low-intensity X-ray conditions. The readout system used in the X-ray camera is developed at the PF. It is equipped with SiTCP-XG, a 10 Gb Ethernet network controller implemented on a field-programmable gate array, enabling high-frame-rate imaging at several hundred hertz. We are currently investigating the applicability of this X-ray camera in several experiments at KEK. Herein, we report three recent application studies: (1) X-ray zooming microscope optics using two Fresnel zone plates at PF AR-NE1A; (2) phase-contrast X-ray imaging system using a two-crystal X-ray interferometer at PF BL-14C; and (3) nondestructive lithium detection in Li-ion battery electrode materials using muonic X-rays at J-PARC MLF Muon D2.",
-    "abstract_status": "full",
-    "abstract_source": "Semantic Scholar",
-    "authors": [
-      "Ryutaro Nishimura",
-      "Noriyuki Igarashi",
-      "Daisuke Wakabayashi",
-      "Yuki Shibazaki",
-      "Yoshio Suzuki",
-      "Keiichi Hirano",
-      "Hiromi Miki",
-      "Akio Yoneyama",
-      "Hiroshi Sugiyama",
-      "Kazuyuki Hyodo",
-      "Izumi Umegaki",
-      "Koichiro Shimomura",
-      "Yasuo Arai"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171861",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171861",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "accelerators"
-    ],
-    "tags": [
-      "accelerator"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "accelerator"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Nishimura, Ryutaro",
-      "Igarashi, Noriyuki",
-      "Wakabayashi, Daisuke",
-      "Shibazaki, Yuki",
-      "Suzuki, Yoshio",
-      "Hirano, Keiichi",
-      "Miki, Hiromi",
-      "Yoneyama, Akio",
-      "Sugiyama, Hiroshi",
-      "Hyodo, Kazuyuki",
-      "Umegaki, Izumi",
-      "Shimomura, Koichiro",
-      "Arai, Yasuo"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171861",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005875",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar"
-    ],
-    "translation_source_hash": "60d835f95e3479816ca650603234247584451aaf088f706e153897a0aa3f4893",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "be923471f162620e": "60d835f95e3479816ca650603234247584451aaf088f706e153897a0aa3f4893"
     },
     "merge_evidence": [
       "record-id"
