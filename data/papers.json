@@ -1,5 +1,75 @@
 [
   {
+    "id": "59609447e1c5f115",
+    "type": "paper",
+    "title": "Photometric redshift estimation of quasars using cross-modal spectral generation with conditional diffusion models",
+    "abstract": "Abstract In imaging-only surveys, the lack of spectroscopic data often substantially limits the accuracy of photometric redshift estimation for quasars. To address this problem, we propose a novel framework that uses cross-modal generation to transfer information learned from paired imaging and spectroscopic training samples to target quasars without spectroscopic observations. It integrates the generated spectral latent features via multimodal fusion to improve photometric redshift estimation. The framework first employs a spectral attention residual autoencoder with Fourier consistency (SpecRA-FC) to compress real high-dimensional spectra into 64-dimensional spectral features. Subsequently, a conditional diffusion model, QuasarCDM, is trained conditioned on five-band (u, g, r, i, z) photometric images. During the inference phase, QuasarCDM derives the generated spectral features directly from the input photometric images, eliminating the reliance on real spectroscopic data. The final redshift estimate is then obtained via a Photometric Redshift Multimodal Gated Regression Network (PhotoRedshift-MGRN). We evaluate our method on a dataset of 361,232 SDSS quasars and use the fraction of sources with |Δz| &lt; 0.1 as the primary evaluation metric. Experimental results demonstrate that a bimodal model constructed from photometric images and the generated 64-dimensional spectral features achieves a high accuracy of 82.85 per cent for |Δz| &lt; 0.1, significantly outperforming the image-only baseline (80.73 per cent). Moreover, when the framework is further extended to a trimodal input by incorporating 15-dimensional photometric data, the redshift estimation accuracy increases to 84.51 per cent. This study explores a feasible generative-augmented approach for downstream parameter estimation in future large-scale photometric surveys.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "Shuya Dong",
+      "Feng Zhang",
+      "YuChen Gao",
+      "Zhiqiang Zou",
+      "Bixin Dong",
+      "A-Li Luo",
+      "Xiao Kong"
+    ],
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "source": "Monthly Notices of the Royal Astronomical Society",
+    "source_short": "MNRAS",
+    "source_type": "journal",
+    "doi": "10.1093/mnras/stag2354",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1093/mnras/stag2354",
+    "pdf_url": "",
+    "categories": [
+      "nuclear-astrophysics"
+    ],
+    "tags": [],
+    "primary_topic": "nuclear-astrophysics",
+    "methods": [],
+    "classification_confidence": 0.38,
+    "classification_evidence": [],
+    "importance": 42,
+    "score_reasons": [
+      "来源权重 +32",
+      "核物理研究侧重 +8",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Dong, Shuya",
+      "Zhang, Feng",
+      "Gao, YuChen",
+      "Zou, Zhiqiang",
+      "Dong, Bixin",
+      "Luo, A-Li",
+      "Kong, Xiao"
+    ],
+    "journal_abbrev": "",
+    "volume": "",
+    "issue": "",
+    "pages": "stag2354",
+    "numpages": "",
+    "publisher": "Oxford University Press (OUP)",
+    "publisher_url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2354/9286575",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-27T01:09:16+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "2e876b07744a18cafa36caea22d635de2434294650cf1a1c89d2a62d59139f5e"
+  },
+  {
     "id": "627214b2884d9369",
     "type": "paper",
     "title": "Microscopic three-dimensional dynamical study of $^{252}$Cf spontaneous fission: Fragment yield and total kinetic energy distributions",
@@ -64,7 +134,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "37a2888c709e69b5eed7612b879b5795023e31619d6d34e461ea2c231192150d"
+    "translation_source_hash": "37a2888c709e69b5eed7612b879b5795023e31619d6d34e461ea2c231192150d",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "38127bba366d2a4a",
@@ -120,7 +191,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "7106267c1b553c85247530bb6bcbddcfafed045c6b2361c7fea9da0f17332627"
+    "translation_source_hash": "7106267c1b553c85247530bb6bcbddcfafed045c6b2361c7fea9da0f17332627",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "cf143abf679ce963",
@@ -176,7 +248,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "2dbaf9eafd2e4d4feab0cc250439258eba891b0b832c3ce9e24acc7508cad4e6"
+    "translation_source_hash": "2dbaf9eafd2e4d4feab0cc250439258eba891b0b832c3ce9e24acc7508cad4e6",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "7a1b342e3a5e8f41",
@@ -229,7 +302,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "8786ce272baea4fe9e717b49875a682b5bbaa1fe6938926b799795ab9f606189"
+    "translation_source_hash": "8786ce272baea4fe9e717b49875a682b5bbaa1fe6938926b799795ab9f606189",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "264a1d10817ddfbc",
@@ -486,7 +560,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "4b701ec750d1b59883a7c0eed2198293bf14ff528431e873a5cdf9a98e3a15a1"
+    "translation_source_hash": "4b701ec750d1b59883a7c0eed2198293bf14ff528431e873a5cdf9a98e3a15a1",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "fad314d48b5700f9",
@@ -550,7 +625,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "5086b21e05aae0a372637c1a8f4aa8c3ff848b3b4da59470b0352307e90b84d8"
+    "translation_source_hash": "5086b21e05aae0a372637c1a8f4aa8c3ff848b3b4da59470b0352307e90b84d8",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "5b8e6b87e0eff57c",
@@ -608,7 +684,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "99f0153c50965a5d42f398012460465e04669afa2e1f04d794f6252486fee629"
+    "translation_source_hash": "99f0153c50965a5d42f398012460465e04669afa2e1f04d794f6252486fee629",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "a64599319e11fdc7",
@@ -931,7 +1008,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "f9a6e296861e6551be6dfcb25c0a72b3fe733d8a7f27c1ac813f95fa16915f71"
+    "translation_source_hash": "f9a6e296861e6551be6dfcb25c0a72b3fe733d8a7f27c1ac813f95fa16915f71",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "4d167b8e4338a82f",
@@ -993,9 +1071,15 @@
     "arxiv_url": "https://arxiv.org/abs/2612.39909",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2612.39909",
     "abstract_source_type": "preprint",
-    "publication_links": [],
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1063/5.0360949",
+        "id_type": "doi"
+      }
+    ],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "4d167b8e4338a82f": "6a06a9b5a8ffd2359bdc59802fa9ebc0320295e22b3c0015d0df495dd3eb09f4"
     },
@@ -1024,7 +1108,9 @@
       "record-id"
     ],
     "translation_source_hash": "6a06a9b5a8ffd2359bdc59802fa9ebc0320295e22b3c0015d0df495dd3eb09f4",
-    "abstract_checked_sources": []
+    "abstract_checked_sources": [],
+    "journal_ref": "Appl. Phys. Lett. 129, 243502 (2026)",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "b323cc4596caf3e6",
@@ -1077,7 +1163,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "1dc4ec4be29befd6ee87bab90cc11263634d76ff31502822662b2f30deb99280"
+    "translation_source_hash": "1dc4ec4be29befd6ee87bab90cc11263634d76ff31502822662b2f30deb99280",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "26ff4f081513b5ef",
@@ -1136,65 +1223,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "dbe7cc5d989a1a27ea4c20c32dea7f05fb1d07aca980312cbcf5f215d01c62fd"
-  },
-  {
-    "id": "cc69b153725f6230",
-    "type": "paper",
-    "title": "$ np \\leftrightarrow d\\gamma $ reactions calculated up to $E_{\\gamma}=20$ MeV",
-    "abstract": "We calculate the electromagnetic dipole transition cross sections for the $np \\rightarrow d\\gamma$ and $ d\\gamma \\rightarrow np$ reactions over a broad range of energies. We use the LENPIC nucleon-nucleon interaction obtained from chiral effective field theory ($\\chi$EFT) up to next-to-next-to-next-to-next-to-leading order (N4LO) and effective electromagnetic dipole transition operators obtained from the same $\\chi$EFT up to N2LO. Our results agree with existing experiments. We get results at energies for which experimental data and/or modern theoretical calculations have not been reported. In this study, we utilize a new approach, namely, our adaptation of the Efros [V. D. Efros, Phys. Rev. C 99, 034620 (2019)] method that is prospective for future many-body applications in calculations of bound and continuum state wave functions.",
-    "abstract_status": "full",
-    "abstract_source": "arXiv RSS",
-    "authors": [
-      "Mamoon A. Sharaf",
-      "Weijie Du",
-      "Andrey M. Shirokov"
-    ],
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "source": "arXiv nucl-th",
-    "source_short": "nucl-th",
-    "source_type": "preprint",
-    "doi": "",
-    "arxiv_id": "2601.03602",
-    "url": "https://arxiv.org/abs/2601.03602",
-    "pdf_url": "https://arxiv.org/pdf/2601.03602",
-    "categories": [
-      "theoretical-nuclear",
-      "nuclear-general"
-    ],
-    "tags": [
-      "chiral effective",
-      "many-body",
-      "nucleon-nucleon"
-    ],
-    "primary_topic": "theoretical-nuclear",
-    "methods": [
-      "theoretical"
-    ],
-    "classification_confidence": 0.72,
-    "classification_evidence": [
-      "chiral effective",
-      "many-body",
-      "nucleon-nucleon"
-    ],
-    "importance": 51,
-    "score_reasons": [
-      "来源权重 +32",
-      "核物理研究侧重 +15",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": true,
-    "license": "http://creativecommons.org/licenses/by/4.0/",
-    "publisher_licenses": [],
-    "rights_status": "reusable",
-    "figures": [],
-    "figure_status": "pending",
-    "first_seen": "2026-12-26T01:59:36+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
-    "abstract_checked_sources": [],
-    "translation_source_hash": "e8b0f4c3b4a2673628abd1e7645db17ae22826c19fc21d9518024e9ed3403e4e"
+    "translation_source_hash": "dbe7cc5d989a1a27ea4c20c32dea7f05fb1d07aca980312cbcf5f215d01c62fd",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "01dc76fa3a6b9898",
@@ -1243,7 +1273,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "dabf0cb890dea9fefbc95207c78aaf947ac09b3fe1283296a28cc1793f92a1a4"
+    "translation_source_hash": "dabf0cb890dea9fefbc95207c78aaf947ac09b3fe1283296a28cc1793f92a1a4",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "8c226c17949c8c2e",
@@ -1290,7 +1321,17 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "9f89b9c959a3d8232a95b8eef090927f802707eb1687c2dbdb1fe88cb1d1477e"
+    "translation_source_hash": "9f89b9c959a3d8232a95b8eef090927f802707eb1687c2dbdb1fe88cb1d1477e",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1103/physreva.108.062813",
+        "id_type": "doi"
+      }
+    ],
+    "journal_ref": "Phys. Rev. A 108, 062813 (2023)",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "774407f0f90044c4",
@@ -1424,7 +1465,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "4917931767a882f7e58ec4585fdd1d61d17c6f3f234df3ae222b59a16251c94d"
+    "translation_source_hash": "4917931767a882f7e58ec4585fdd1d61d17c6f3f234df3ae222b59a16251c94d",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "cf09402ccfb46fcc",
@@ -1472,7 +1514,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "5e00e4e062f0e9f47f7a2aed3473b7848b738948abc0b693283ad5d492faee15"
+    "translation_source_hash": "5e00e4e062f0e9f47f7a2aed3473b7848b738948abc0b693283ad5d492faee15",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "e8b542c958c8b5df",
@@ -1523,7 +1566,7 @@
     "abstract_source_type": "preprint",
     "publication_links": [],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "e8b542c958c8b5df": "632e64968d4129983e4c7e2ee9b702b6ab25cbc79687b0497e92244d4a6944ca"
     },
@@ -1604,7 +1647,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "3227fdb56c5a3cc792df1c21ba5fd335b8cf429884942da7494671a99b8a4b69"
+    "translation_source_hash": "3227fdb56c5a3cc792df1c21ba5fd335b8cf429884942da7494671a99b8a4b69",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "5bb117b3f6c90aaa",
@@ -2017,7 +2061,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "4379947b20cc79b1e8de10499dbcf15b5b685128f4119b565524e1e54b23735b"
+    "translation_source_hash": "4379947b20cc79b1e8de10499dbcf15b5b685128f4119b565524e1e54b23735b",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "57c8a6f33d391188",
@@ -2345,7 +2390,7 @@
     "abstract_source_type": "preprint",
     "publication_links": [],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "a3679e8d3326dc54": "19eedf4d5b59aba14d16c0021422da998394ad0e8a289609d73221f8786429ec"
     },
@@ -2594,7 +2639,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "43e8ba7df1927edfb8ea6d73cb3662f3dacc2e3ee38cae44433356f95e4e62a5"
+    "translation_source_hash": "43e8ba7df1927edfb8ea6d73cb3662f3dacc2e3ee38cae44433356f95e4e62a5",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "bf80baa02f491654",
@@ -2648,7 +2694,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "ef61bf7632a7bc54526a7a6ff36856786081b13797121b980161e9f74f393625"
+    "translation_source_hash": "ef61bf7632a7bc54526a7a6ff36856786081b13797121b980161e9f74f393625",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "7adcb4145fabd2c7",
@@ -2696,7 +2743,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "f19698cd288904e7ff8453f84c3ed8a846389902af2ea45626abe8cf804dd1db"
+    "translation_source_hash": "f19698cd288904e7ff8453f84c3ed8a846389902af2ea45626abe8cf804dd1db",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "569157decfe5dc88",
@@ -2751,7 +2799,7 @@
     "abstract_source_type": "preprint",
     "publication_links": [],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "569157decfe5dc88": "e6eacf4621cee0a4ad2166ed0705910f86d0f67111296468b684c661a0960a9f"
     },
@@ -2841,9 +2889,19 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aed33c",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-26T01:59:36+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "d9157d23d441043583643c71f176d2636177c5cba643224bcf6ef974640e0893"
+    "translation_source_hash": "d9157d23d441043583643c71f176d2636177c5cba643224bcf6ef974640e0893",
+    "record_aliases": [],
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "b8a83476cb0d778b": "d9157d23d441043583643c71f176d2636177c5cba643224bcf6ef974640e0893"
+    },
+    "merge_evidence": [
+      "record-id"
+    ]
   },
   {
     "id": "15e6b85ce838cc2d",
@@ -2899,7 +2957,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "7eadf0fbd36b5247b09947d1e53f475fed8ed52dfd3ad5c5fd59b79ed72c85fa"
+    "translation_source_hash": "7eadf0fbd36b5247b09947d1e53f475fed8ed52dfd3ad5c5fd59b79ed72c85fa",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "7ba823822f2197f7",
@@ -3049,9 +3108,15 @@
     "arxiv_url": "https://arxiv.org/abs/2501.17121",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2501.17121",
     "abstract_source_type": "preprint",
-    "publication_links": [],
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1103/n4m8-yjzl",
+        "id_type": "doi"
+      }
+    ],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "1ba5e3934ea3ebcd": "6a882fbaca5d22c4e97ce6a2b6b334696bef2ea448a7ea96e43aec9476af9c0f"
     },
@@ -3085,7 +3150,9 @@
       "record-id"
     ],
     "translation_source_hash": "6a882fbaca5d22c4e97ce6a2b6b334696bef2ea448a7ea96e43aec9476af9c0f",
-    "abstract_checked_sources": []
+    "abstract_checked_sources": [],
+    "journal_ref": "",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "d9bb6d06221d4d20",
@@ -3143,7 +3210,7 @@
     "abstract_source_type": "preprint",
     "publication_links": [],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "d9bb6d06221d4d20": "6d117fa3d1b942b8a0ff1d51b343238c5c2afaa7ac64c269b6626192c12d98cb"
     },
@@ -3237,7 +3304,7 @@
     "abstract_source_type": "preprint",
     "publication_links": [],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "c87779ac8ad86071": "df386dc2e7147c1296d5ef04e473c12e96b3a7bccf74c8bf50de80086d6546d2"
     },
@@ -3319,7 +3386,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "cfe85ba87976f7d998ffb3b7b723310d0f1f482b2b26f245ee8c2253c3c2ee5a"
+    "translation_source_hash": "cfe85ba87976f7d998ffb3b7b723310d0f1f482b2b26f245ee8c2253c3c2ee5a",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "a0f1742653e5cd91",
@@ -3370,7 +3438,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "bee0cffc1a7dbf646f8fcc6d3b07aa61c7712024b082a599f697ae10c5d15df2"
+    "translation_source_hash": "bee0cffc1a7dbf646f8fcc6d3b07aa61c7712024b082a599f697ae10c5d15df2",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "3d08d64f3048ad7a",
@@ -3427,53 +3496,17 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "5b4870e476c2b3bcf225aba85808e6b473f211fd83db9429c7bc63906e2f0540"
-  },
-  {
-    "id": "ce9d7aa8eb938021",
-    "type": "paper",
-    "title": "Quantitative Evaluation of a Hybrid Target for Ultraslow-Muon Production in $\\mu$TRISTAN",
-    "abstract": "We present the first quantitative evaluation of the hybrid target concept proposed in $\\mu$TRISTAN. The $\\mu$TRISTAN project is a positive-muon collider concept based on the ultraslow-muon production technique, in which thermal muonium emitted from a material surface is subsequently laser-ionized. The hybrid target consists of a pion production target and a surrounding pion- and muon-stopping target that also serves as a muonium-production target. In this paper, Monte Carlo simulations of the hybrid target are performed to evaluate the yield of positive muons stopped near the tungsten surface, where they can contribute to muonium emission. The ultraslow-muon yield at the hybrid target before extraction is estimated to reach the 10$^{-3}$ level per p--Li nuclear collision, assuming unit muon-to-muonium conversion efficiency, for a characteristic target size of approximately $10~\\mathrm{m}\\times3~\\mathrm{m}\\times5~\\mathrm{m}$. This study provides a quantitative benchmark for hybrid-target design toward an intense ultraslow-muon source.",
-    "abstract_status": "full",
-    "abstract_source": "arXiv RSS",
-    "authors": [
-      "Yasuhito Sakaki",
-      "Shusei Kamioka",
-      "Mitsuhiro Yoshida"
+    "translation_source_hash": "5b4870e476c2b3bcf225aba85808e6b473f211fd83db9429c7bc63906e2f0540",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1103/yp1k-gjh9",
+        "id_type": "doi"
+      }
     ],
-    "published": "2026-12-25",
-    "updated": "2026-12-25",
-    "source": "arXiv physics.acc-ph",
-    "source_short": "physics.acc-ph",
-    "source_type": "preprint",
-    "doi": "",
-    "arxiv_id": "2605.25580",
-    "url": "https://arxiv.org/abs/2605.25580",
-    "pdf_url": "https://arxiv.org/pdf/2605.25580",
-    "categories": [
-      "accelerators"
-    ],
-    "tags": [],
-    "primary_topic": "accelerators",
-    "methods": [],
-    "classification_confidence": 0.38,
-    "classification_evidence": [],
-    "importance": 36,
-    "score_reasons": [
-      "来源权重 +24",
-      "核物理研究侧重 +10",
-      "完整摘要 +2"
-    ],
-    "open_access": true,
-    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
-    "publisher_licenses": [],
-    "rights_status": "source_restricted",
-    "figures": [],
-    "figure_status": "license_blocked",
-    "first_seen": "2026-12-26T01:59:36+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
-    "abstract_checked_sources": [],
-    "translation_source_hash": "75edf417e608aacd454f8c394318c91e8e93a819aca5c6ca17d943da604f0bd9"
+    "journal_ref": "Phys. Rev. E 114, 065207 (2026)",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "b18a01256685dffb",
@@ -3521,7 +3554,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "89cdd931661b33a9079798edf98a262210f10819d0e9559c396d684ce47b6600"
+    "translation_source_hash": "89cdd931661b33a9079798edf98a262210f10819d0e9559c396d684ce47b6600",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "7c26ccdd107bd695",
@@ -3663,7 +3697,17 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "4f7563f1528614c0816ec8283c47e56d9e5f67ef7a48623818e1d015646c9b4b"
+    "translation_source_hash": "4f7563f1528614c0816ec8283c47e56d9e5f67ef7a48623818e1d015646c9b4b",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.3847/2041-8213/aebb23",
+        "id_type": "doi"
+      }
+    ],
+    "journal_ref": "The Astrophysical Journal Letters, 1014:L8 (8pp), 2027 January 1",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "b67a8ce89c6ab636",
@@ -3721,7 +3765,7 @@
     "abstract_source_type": "preprint",
     "publication_links": [],
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "translation_legacy_hashes": {
       "b67a8ce89c6ab636": "52947745cfc0ae260daef007f700ef252509901825fef8a30ba061f3e92dfdf9"
     },
@@ -3800,7 +3844,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "120ec4d98beab508350cfe7b2a9d1bdb5d8c84232648d702852e6c7fb13eae66"
+    "translation_source_hash": "120ec4d98beab508350cfe7b2a9d1bdb5d8c84232648d702852e6c7fb13eae66",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "46357fbdc7a120e2",
@@ -3843,7 +3888,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "2a8490d28a5f40f6fcfe64a80ec63cbb862f0e195db1942e99a8a0a7e080a09b"
+    "translation_source_hash": "2a8490d28a5f40f6fcfe64a80ec63cbb862f0e195db1942e99a8a0a7e080a09b",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "33036c58680c7b4f",
@@ -3889,7 +3935,8 @@
     "first_seen": "2026-12-26T01:59:36+00:00",
     "last_seen": "2026-12-26T01:59:36+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "9e69b06055adfc418244ff31ed03a91cc22c7484716673a93ca924175ae65bc4"
+    "translation_source_hash": "9e69b06055adfc418244ff31ed03a91cc22c7484716673a93ca924175ae65bc4",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "f49907a8b099403f",
@@ -3961,7 +4008,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nwt1-w5v1",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-19T00:59:27+00:00",
@@ -4072,7 +4119,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/zhxk-4gd2",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "8923ec775a12d61919158ede8e1c55475ebbc4c9cf072c796a3430cd5c87846a",
     "record_aliases": [],
@@ -4115,7 +4162,8 @@
         "publisher": "American Physical Society (APS)",
         "publisher_url": "https://link.aps.org/doi/10.1103/zhxk-4gd2",
         "citation_metadata_checked": true,
-        "translation_source_hash": "8923ec775a12d61919158ede8e1c55475ebbc4c9cf072c796a3430cd5c87846a"
+        "translation_source_hash": "8923ec775a12d61919158ede8e1c55475ebbc4c9cf072c796a3430cd5c87846a",
+        "pdf_url": "https://arxiv.org/pdf/2607.25001"
       }
     ],
     "journal_published": "2026-12-24",
@@ -4247,7 +4295,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/fhhj-17f1",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -4414,7 +4462,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aed30c",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "50990c9408feca45df85f7f81b2b9136c396ee9719678f687ad454567ad7b858",
     "record_aliases": [],
@@ -5230,7 +5278,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-11-03T03:15:49+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "citation_authors": [
       "Fraga, Eduardo S.",
       "Palhares, Letícia F."
@@ -5678,7 +5726,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4b99eeaf1670b1146f9fb59fac9abfb5449dcca84a73998ebb0e7e3442a8fb3d",
     "arxiv_publication_checked": "2026-12-12T11:40:43+00:00",
@@ -5753,14 +5801,17 @@
         "publisher": "American Astronomical Society",
         "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec012",
         "citation_metadata_checked": true,
-        "translation_source_hash": "4b99eeaf1670b1146f9fb59fac9abfb5449dcca84a73998ebb0e7e3442a8fb3d"
+        "translation_source_hash": "4b99eeaf1670b1146f9fb59fac9abfb5449dcca84a73998ebb0e7e3442a8fb3d",
+        "arxiv_id": "2607.01357",
+        "pdf_url": "https://arxiv.org/pdf/2607.01357"
       }
     ],
     "preprint_published": "2026-12-11",
     "journal_published": "2026-12-24",
     "publication_status": "published",
     "merge_evidence": [
-      "exact-title-and-authors"
+      "exact-title-and-authors",
+      "record-id"
     ]
   },
   {
@@ -6195,7 +6246,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/9blt-g84z",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -6296,7 +6347,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed312",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "86fd49101fb21e41838036535b0facb92ee1ae46d79b24d7d24c2fe42d0ca2c5",
     "record_aliases": [],
@@ -6366,7 +6417,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "6f5a8af2ba0cf1530b591774bf26e07fa182327e7a40e75ab56173d8a15b612a",
     "arxiv_publication_checked": "2026-12-25T02:05:07+00:00",
@@ -6465,14 +6516,17 @@
         "publisher": "American Astronomical Society",
         "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf9b",
         "citation_metadata_checked": true,
-        "translation_source_hash": "6f5a8af2ba0cf1530b591774bf26e07fa182327e7a40e75ab56173d8a15b612a"
+        "translation_source_hash": "6f5a8af2ba0cf1530b591774bf26e07fa182327e7a40e75ab56173d8a15b612a",
+        "arxiv_id": "2605.00391",
+        "pdf_url": "https://arxiv.org/pdf/2605.00391"
       }
     ],
     "preprint_published": "2026-12-23",
     "journal_published": "2026-12-24",
     "publication_status": "published",
     "merge_evidence": [
-      "exact-title-and-authors"
+      "exact-title-and-authors",
+      "record-id"
     ]
   },
   {
@@ -6556,7 +6610,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed30d",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "11ca79303e6aa1e61efa751c08c6a4290b7d12d37076e8d0deb02f6589a8eab4",
     "record_aliases": [],
@@ -6717,7 +6771,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed310",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "47775f83a454e81048e5fe3139a9ec638ca305fbb0a51c609334a1fa05c06833",
     "record_aliases": [],
@@ -6798,7 +6852,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed311",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "9b29f5cd691989cbd23f772a842e1acc8b923d33a590e2a60f092606e0847430",
     "record_aliases": [],
@@ -6911,7 +6965,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed30e",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "52ca78cb93746c0a0c85a69c1872f0f99b76758002a0ecc222602a59c6754468",
     "record_aliases": [],
@@ -7064,7 +7118,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec4ee",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "7306b8d0cf94344f37d721e0e6245c4afb246762c7074877d389a7caed5cca9b",
     "record_aliases": [],
@@ -7145,7 +7199,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed30f",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "999678b598409643274ed810f7eec712ae7aa386209999e12c80cd4067398a84",
     "record_aliases": [],
@@ -7717,7 +7771,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/7tkj-bcjn",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -9610,7 +9664,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/3bjf-mpf9",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -9779,7 +9833,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/yqk7-3chs",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -9941,7 +9995,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nstm-n95v",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3c27d564278acaa28a80ad319c19ce0185e7db4a89d73eba9634c94a0c072681",
     "record_aliases": [],
@@ -10289,7 +10343,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/rdwh-dhqc",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-11-20T02:48:32+00:00",
@@ -10674,7 +10728,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/t8qz-v87p",
     "citation_metadata_checked": true,
     "first_seen": "2026-08-21T22:17:52+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-09-20T23:47:15+00:00",
@@ -10979,7 +11033,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "record_aliases": [
       "1b74d83987848699"
     ],
@@ -11648,7 +11702,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-11-14T01:56:34+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "109109ed9638a2fba43445a58d0a86e66348846d7bd79aa2b04b996418031480",
     "arxiv_publication_checked": "2026-11-15T01:29:15+00:00",
@@ -12304,7 +12358,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/cptw-2w6y",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-05T03:16:43+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -12593,7 +12647,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecd94",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-12T11:40:43+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "824350758e6db3b4b1f828fb865bfb0d83c77fa1fda97c462dbb8ca82eee4038",
     "record_aliases": [],
@@ -12822,7 +12876,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeca63",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-05T03:16:43+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3ac91d6650791921c5c7a783a880a7b53d01584ae1726b0788ede688e7fdc1c6",
     "record_aliases": [],
@@ -12969,7 +13023,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/78bn-rj6r",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "034a30a8a3ab259da7351ff9d491bad1a16d7291e954205477fbc13b280ade05",
     "record_aliases": [],
@@ -13221,7 +13275,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/znsh-b4hj",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -13631,7 +13685,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/kqrw-6q36",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -15498,7 +15552,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-09T01:39:44+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "citation_authors": [
       "Ray, D.",
       "Vassh, N.",
@@ -15869,7 +15923,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/kvk5-1h1r",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "68de33f16b6ab82cdf192875f4af2f83b5f7aed80c85316ec727780c0dd6154b",
     "record_aliases": [],
@@ -16051,7 +16105,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-24T00:11:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "0901e9675763e83d328686417a646cadb6d9bfab4b7d6281b13e966f494bc66f",
     "publication_links": [],
@@ -16230,7 +16284,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/11ll-4d2l",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-18T01:10:15+00:00",
@@ -16400,7 +16454,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-04T23:38:31+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "citation_authors": [
       "Leon, A.",
@@ -16621,7 +16675,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-15T00:15:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "f2303c0448d60a8c8410552f52935b51f503429c29965085073b0369c9f960d0",
     "arxiv_publication_checked": "2026-11-23T02:08:19+00:00",
@@ -16856,7 +16910,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [
       "期刊官网/Cite",
       "OpenAlex",
@@ -17184,7 +17238,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-23T00:21:25+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "7e6328f2b155046c826ce3938ac63a1af0d8a07c83db8ab4f13db5dd0c902349",
     "arxiv_publication_checked": "2026-11-18T03:16:34+00:00",
@@ -17805,7 +17859,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aed1f1",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "e70211fc561b04bc035d958da40d4ee4bf53190521cbd2468cf51e6698bbdc10",
     "record_aliases": [],
@@ -18324,7 +18378,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aed1f2",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "40cf6df8204e9f0b92ea69b91996b7f0600202967909ae0b93187b162e0301a0",
     "record_aliases": [],
@@ -18460,7 +18514,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/hy1p-lrsh",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-19T00:59:27+00:00",
@@ -18598,7 +18652,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/f3nn-s4nw",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-18T03:16:34+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-19T00:59:27+00:00",
@@ -18779,7 +18833,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-22T00:22:02+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b0ff05982d5692aa0809329735a0cc27f36f25fbe215424e8c2486569e1aab54",
     "arxiv_publication_checked": "2026-11-19T02:55:06+00:00",
@@ -18907,7 +18961,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-11-21T02:57:39+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "6a960cbf8fc47720d5738b8759322ae372f85893a9ce9bd78f1e702e540d4013",
     "arxiv_publication_checked": "2026-11-22T01:52:07+00:00",
@@ -19055,7 +19109,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-04T10:54:14+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "594a3b3f53fbd7a5b18f817b0ce9c93a39434201915a5e3affc97d0b1e69a5ba",
     "arxiv_publication_checked": "2026-12-05T03:16:43+00:00",
@@ -19216,7 +19270,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/hgh2-dhmp",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -19962,7 +20016,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/ws27-xnsg",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -20051,7 +20105,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/37pd-ms7b",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -20144,7 +20198,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/b6ff-r9k1",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -20433,7 +20487,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/2v86-h55f",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -20533,7 +20587,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aebbd0",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-31T01:22:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-10",
     "abstract_checked_sources": [],
     "summary": "",
@@ -20607,7 +20661,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-01T00:56:38+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "citation_authors": [
       "Mushtukov, Alexander A",
       "Tsygankov, Sergey S",
@@ -20790,7 +20844,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeccb6",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "7b1d0855483102dddb73747c42398b2bcbfce991ccc12ec7ecff6cd943a79e47",
     "record_aliases": [],
@@ -20899,7 +20953,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aece1b",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "2248e5e23fbb1ed26a77be186ea0437430609c9bb7b4870c9aaea26135374595",
     "record_aliases": [],
@@ -21008,7 +21062,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed23c",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "6d9d48f2a9d835598ae732f3d666e85ad2538d88b031fe9e296deafe95ed7986",
     "record_aliases": [],
@@ -22853,7 +22907,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-31T01:22:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "68bbd2000a710b5f4efc473c2b92987deea432f9994dffd45597219dedba3191",
     "arxiv_publication_checked": "2026-11-14T01:56:34+00:00",
@@ -23073,7 +23127,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/sdjl-lzx9",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -24152,7 +24206,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/gvgf-mqhy",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -24248,7 +24302,7 @@
     "publisher_url": "https://www.aanda.org/10.1051/0004-6361/202664073",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "977c56855933c7249b9c7fb9e846daaef6bbddd88d6a73a032bcb48c45786e1f",
     "record_aliases": [],
@@ -24323,7 +24377,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/qtd1-nvhc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -24422,7 +24476,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/gt15-hd3b",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -24617,7 +24671,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aed24d",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "69dfeb3960036a124932218f547a022edd0b1475749201ee5efeccd2713270cc",
     "record_aliases": [],
@@ -24887,7 +24941,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/2632-2153/aed289",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "8e308baf2dece7ef0165a4455dda7320448bdacd8d627a12d848e10628df888e",
     "record_aliases": [],
@@ -27953,7 +28007,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/smcg-h16w",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -28186,7 +28240,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/3c6v-s3qg",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-18T01:10:15+00:00",
@@ -28286,7 +28340,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publication_links": [],
     "citation_authors": [
       "Ando, Shung-Ichi"
@@ -28528,7 +28582,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/85g1-t5wx",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-14T01:56:34+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-11-14T01:56:34+00:00",
@@ -28684,7 +28738,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/kjvd-ynsy",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -28792,7 +28846,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/p4ls-fhnz",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -28905,7 +28959,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/57sz-ss2y",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -28995,7 +29049,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-28T00:54:05+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [
       "期刊官网/Cite",
       "OpenAlex",
@@ -29255,7 +29309,7 @@
     "publisher_url": "https://www.nature.com/articles/s41566-026-02057-0",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b59d8ba407f39c5f25b1568c87df2455da63aa8e0fcccbea5161c51c27062df2",
     "record_aliases": [],
@@ -29350,7 +29404,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/qngl-tywv",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -29521,7 +29575,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec943",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "d01dd70e235c8829ea7f1d64e83a11cfdc138e46e095141600c29dbe54e234fb",
     "record_aliases": [],
@@ -29608,7 +29662,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aed11d",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3e320123cdb85c674d8dad84efd6d48f81e68447cbe9a47343fae4738cc9dbbd",
     "record_aliases": [],
@@ -29702,7 +29756,7 @@
     "publisher_url": "https://www.aanda.org/10.1051/0004-6361/202661937",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-21T00:53:12+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "d460cdb3152efb7a903836f99a73192ceda7fa2bb87421d832a39d7509c5a4cf",
     "record_aliases": [],
@@ -30008,7 +30062,7 @@
     "publisher_url": "https://www.aanda.org/10.1051/0004-6361/202663291",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-21T00:53:12+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "ef30f57e3a01146725e19625d4a4b975dd42cdf217ed1f223743a18165203a03",
     "record_aliases": [],
@@ -30806,7 +30860,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-04T10:54:14+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "04bed62c5c7da942cf84b76d61a5590e1e0841f913e4564b6c8c660b918bc291",
     "arxiv_publication_checked": "2026-12-05T03:16:43+00:00",
@@ -30978,7 +31032,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/t6dg-gfbh",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-18T01:10:15+00:00",
@@ -31133,7 +31187,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publication_links": [
       {
         "relation": "has-preprint",
@@ -31866,7 +31920,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/2pl8-bscm",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -31999,7 +32053,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec307",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-18T03:16:34+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "b81d658903bad1245cdb4011caf5ff2bed2aedfef1b0a3917ff0c2f801d73ed9",
@@ -32137,7 +32191,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/g1sj-p6wc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -32415,7 +32469,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/33sh-sjdv",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -32514,7 +32568,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/bgvj-8dpw",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -32613,7 +32667,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/hkry-k9m3",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -32948,7 +33002,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec88f",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "daa726cf04ed8817d3c0cc4b13612378783e54bd05cea123bd3276dfce0e3c93",
     "record_aliases": [],
@@ -33141,7 +33195,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecc57",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "bcab027e128d27e8ba40645c84c9ea9b7e26e16df9143dcb526b746c91c8dcd0",
     "record_aliases": [],
@@ -33443,7 +33497,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeacfb",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -33557,7 +33611,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/s63d-x8jl",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-13T02:20:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-11-13T02:20:15+00:00",
@@ -34343,7 +34397,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/w48w-7rs5",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -34446,7 +34500,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/71kd-lxs6",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -34565,7 +34619,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/2yr3-l8rx",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -34664,7 +34718,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nb3d-923n",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -34871,7 +34925,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/lgtp-w5hy",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-22T02:59:08+00:00",
@@ -34978,7 +35032,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aed11e",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "a3ba527b77b1d57bcd36484b36907f423bae7e4f393aa5c6bea5a23e54c791f9",
     "record_aliases": [],
@@ -36363,7 +36417,7 @@
     "publisher_url": "https://www.worldscientific.com/doi/10.1142/S0218301327500030",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-28T03:41:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "25b1e31f2dc6c85fd8f67cefa0cfe27865978eed4a98248630822feea81e60e5",
     "record_aliases": [],
@@ -36444,7 +36498,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80858-1",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1693b6b95bb4717afe46e0518058a76e5bae712f3224ef3ff03b2a7c7a1105ce",
     "record_aliases": [],
@@ -36555,7 +36609,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeca62",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-05T03:16:43+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "dcf36997453d2c68c6abf9e5b6ccd2e51ecfd148b60a113f9a610a53c2159133",
     "record_aliases": [],
@@ -36642,7 +36696,7 @@
     "publisher_url": "https://www.worldscientific.com/doi/10.1142/S0218301327410060",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-21T00:53:12+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "8c14c84c30c844259c13ae4047f206d4d6b272ed3312ef278ac6a6a17e75f8aa",
     "record_aliases": [],
@@ -36748,7 +36802,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80052-3",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3c5effe727edb7f6bb1b5cb1da0f78e5887a859463bcd148c0949d0d51e0b2ac",
     "record_aliases": [],
@@ -36924,7 +36978,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-79898-4",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4fb54ebf5e682dd86ab5d137eb96a018fca7d13afcce27f4219b2c06d04d6dd4",
     "record_aliases": [],
@@ -37062,7 +37116,7 @@
     "publisher_url": "https://www.worldscientific.com/doi/10.1142/S0218301327410011",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-28T03:41:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "941a779b92a07c543f6a8a1292db6869a791c5aced03664fdec445ebf5907f4f",
     "record_aliases": [],
@@ -37137,7 +37191,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1361-6471/aed0cf",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "c622e0c6949cd31fb83987af0d08f754cfe52c2e2f4685f6b3ab8dbecbe32389",
     "record_aliases": [],
@@ -37259,7 +37313,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-31T01:22:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "11cc7ae329336348446889c6a92ad79314fee1937b2724caa7a20fbd4accdd73",
     "arxiv_publication_checked": "2026-11-14T01:56:34+00:00",
@@ -37408,7 +37462,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publication_links": [],
     "citation_authors": [
       "Lanza, Antonio",
@@ -37733,7 +37787,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei8611",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "35d6e7448f4020180022f1c87b08eac2978f1123a8ba87938f1323c961c1b138",
     "record_aliases": [],
@@ -37822,7 +37876,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80622-5",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b4c7702781d1f62a22863f0081d6ef5a5a9f459e4147082ef9c53ad058a38ed1",
     "record_aliases": [],
@@ -37913,7 +37967,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aem9401",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "618129e59050e00a9785e4f941f8765927331ca0490f303f2574ee21ca86a25d",
     "record_aliases": [],
@@ -37972,7 +38026,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-08-21T22:17:52+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "citation_authors": [
       "Disberg, Paul",
       "Mandel, Ilya",
@@ -38113,7 +38167,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-08-20T22:21:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "citation_authors": [
       "Lukyanov, Sergiy V."
@@ -38261,7 +38315,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec3a0",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "2f8647588d03d1ce3904f6577ee66833daac544373972e71bb447ea74445073e",
     "record_aliases": [],
@@ -38841,7 +38895,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/6tvf-gkdn",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-26T01:59:36+00:00",
@@ -39007,7 +39061,7 @@
     "publisher_url": "https://www.worldscientific.com/doi/10.1142/S0218301327500017",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4261e858b25d189c9c0769f08be1c76d972c936ac675b491527bb5a21f7bbcd7",
     "record_aliases": [],
@@ -39090,7 +39144,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeca64",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-05T03:16:43+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "fb10f86bad94aff43cf91ed0d32c6e8a2a760fed0f8930901da4730c6c118de9",
     "record_aliases": [],
@@ -39232,7 +39286,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec96f",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "85eb1fff4b3a3b0d062e5d749656dbaa892962890dad6fa89147a3e80b31e62f",
     "record_aliases": [],
@@ -39401,7 +39455,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aed0cc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3f969315684948d70e42f4b2f7f45152fb69de30dcb78db34afbcd4277df3bf2",
     "record_aliases": [],
@@ -39502,7 +39556,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecb83",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-09T06:20:41+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "e98a6e39f202f6f4aba6d0381dc54e40347bb413d0f4e0c39fa97c1181856aff",
     "record_aliases": [],
@@ -39583,7 +39637,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec9dd",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "f012007f5eda3664b9059020dc1288230966217f1413c4c420a297981fb23216",
     "record_aliases": [],
@@ -39700,7 +39754,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecc58",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "285b03871daf6ed7f45f560fa11f422f1155d4856e6e97f072e3b17e21902223",
     "record_aliases": [],
@@ -39983,7 +40037,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publication_links": [],
     "citation_authors": [
       "Murase, Kohta",
@@ -40176,7 +40230,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-29T01:24:38+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "citation_authors": [
       "Cohen, I.",
       "Yao, W.",
@@ -40426,7 +40480,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-17T23:51:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "citation_authors": [
       "Kvikne, Erik",
@@ -40825,7 +40879,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/sqzs-px5c",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-26T01:59:36+00:00",
@@ -40930,7 +40984,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/yc4f-2m31",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-26T01:59:36+00:00",
@@ -41028,7 +41082,7 @@
     "publisher_url": "https://link.springer.com/article/10.1140/epja/s10050-026-02017-w",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "2263b7c4779a674f3be2335b21ee516110b178763ca595c8737ca2ecef1880a8",
     "record_aliases": [],
@@ -41126,7 +41180,7 @@
     "publisher_url": "https://www.aanda.org/10.1051/0004-6361/202661741",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "286b7097344422a1b340c9fbf59a9e9c444612b95f3574b78b1be172c0d24c29",
     "record_aliases": [],
@@ -41203,7 +41257,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aed07f",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "c2b74b9f00de2fdeb9c358e1fe06d87995201d5b8309026868967d5b2da3321e",
     "record_aliases": [],
@@ -41271,7 +41325,7 @@
     "publisher_url": "https://www.worldscientific.com/doi/10.1142/S0218301327500066",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-21T00:53:12+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "10a8fed53fb8eff871174e3e976efcbfd60f7049b68be3a28e1d02b95ccec858",
     "record_aliases": [],
@@ -42659,7 +42713,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nfpy-9zjc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1bacedfe09ee0fe376fccf18414652cf0f3fc976664777f38a690a3c25ef7fe6",
     "record_aliases": [],
@@ -42734,7 +42788,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-11-12T02:39:57+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "9caf452550ce1a70924362b4e32a496b23663eceeb2ac6f92c9774c1fec4680b",
     "arxiv_publication_checked": "2026-11-13T02:20:15+00:00",
@@ -42892,7 +42946,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/6qxz-24lx",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -43000,7 +43054,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80336-8",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "66663129babcb6a3d1b598bbdad946d833252cff09edcbe37187eb515996e62c",
     "record_aliases": [],
@@ -43109,7 +43163,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/38xg-7j2p",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-18T01:10:15+00:00",
@@ -43202,7 +43256,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-01T00:56:38+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "632f5d72526eb90f964dfea201bc49f4e277282174df5902385790b1a6eb3044",
     "record_aliases": [
@@ -43451,7 +43505,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/sbzy-wrhr",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "24d86674e6ee5f0e5a9d58e7c30adc4779e9272a8f6525b31b000308e6ce3206",
     "record_aliases": [],
@@ -43657,7 +43711,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/tq3z-jjtw",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -43964,7 +44018,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/h186-vpqg",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -44206,7 +44260,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/science.adz3871",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "d7c89a9b44d1dc3c541ac0c2591fed99538594861e9322f909b6bd7a4f76b31b",
     "record_aliases": [],
@@ -44299,7 +44353,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/4plf-yz7x",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-06T01:57:29+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-11-13T02:20:15+00:00",
@@ -44795,7 +44849,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/hsyf-p8mm",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-13T02:20:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-11-13T02:20:15+00:00",
@@ -45006,7 +45060,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-15T23:53:58+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3fe84ae7289d1e03afffcd49d449996412cda2d2a50d63b7715634b035387e94",
     "arxiv_publication_checked": "2026-12-11T11:21:30+00:00",
@@ -45154,7 +45208,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebc78",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "dad1804d8f6cf1c95bba5c044947aec2dadad1d9aa91e00cf85dd441681aac24",
     "record_aliases": [],
@@ -45243,7 +45297,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec7cc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4b4f8e84cc2984704c357bc57c88d8cd652dc3d851b4cb0654857d70223e4aca",
     "record_aliases": [],
@@ -45639,7 +45693,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec246",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "8c9399ee8a92dd30969c2db569c71c46ef496cf3da2b032eb6a2081af44dc95c",
     "record_aliases": [],
@@ -45704,7 +45758,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-09T23:46:01+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "citation_authors": [
       "Becerra, L. M.",
       "Rodríguez-Ruiz, José F.",
@@ -45886,7 +45940,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec68b",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3f919bb794524032328499ac7d768835407cb5abe048b2e3f894ee1dab3cc831",
     "record_aliases": [],
@@ -45973,7 +46027,7 @@
     "publisher_url": "https://www.nature.com/articles/s41467-026-80337-7",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-20T00:22:23+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "240cce30e38f097462175569bc0fd9a9ea4f7d62796cc64f07af3ed761fabc19",
     "record_aliases": [],
@@ -46045,7 +46099,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/tg4v-8hfm",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-24T05:42:54+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -46841,7 +46895,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/9cps-jtp4",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -46972,7 +47026,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/t5hw-2cmn",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -47121,7 +47175,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/3nnr-djdp",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -47220,7 +47274,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/4g5r-77rd",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -47321,7 +47375,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/4xjb-fmtg",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -47638,7 +47692,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecc5a",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "bca0c9163896775f210abc71747fb9f09c9942f953ee8f372e95eb230724df06",
     "record_aliases": [],
@@ -47719,7 +47773,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecc59",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "0be44f7b222d4f38b56d9c5d31d1359f9708c9670c1a1f9ecdd5d91f7c5c2a89",
     "record_aliases": [],
@@ -48482,7 +48536,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/chnn-c8wm",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -48601,7 +48655,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/d59x-hh2v",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -49597,7 +49651,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/6rz8-956q",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "257ab6ddfa7101f250283d094fa4d140fa7488681fe2b16e86db72bf42c3ba2e",
     "record_aliases": [],
@@ -50278,7 +50332,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-10T01:26:47+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "206af17f87fdb936eea7118e32a6da0e605d5b36f0bc88baf1592f97c3322a9d",
     "arxiv_publication_checked": "2026-11-25T04:45:08+00:00",
@@ -50594,7 +50648,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/dgc1-f2pz",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "ebeb170dfbe3b52c78674a5816d6b3b64e974dec38a98b2ae68d3ac91545e761",
     "record_aliases": [],
@@ -50781,7 +50835,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/y7ml-h1bt",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-05T01:57:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-11-12T02:39:57+00:00",
@@ -50898,7 +50952,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/zz1j-8b8c",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-17T02:00:40+00:00",
@@ -51007,7 +51061,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/t56m-k3b5",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-17T02:00:40+00:00",
@@ -51326,7 +51380,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aecf38",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "2e0c085fb2ce3addec8a311409e77e60f033da0c3aa83ce947b658043b471ec2",
     "record_aliases": [],
@@ -51410,7 +51464,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec249",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "a4e1ec227444549c11be59fc5cb00a52e1e8ac344f0248a7b46e5efc70b51be8",
     "record_aliases": [],
@@ -51920,7 +51974,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-09-22T23:57:40+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "8e285548d79464e6ba763c1029da10fd228f551f0dfc5c1b38fcfec1dc3d8c7f",
     "arxiv_publication_checked": "2026-12-07T02:58:31+00:00",
@@ -52603,7 +52657,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/vpjb-vgmh",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-17T02:00:40+00:00",
@@ -52718,7 +52772,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei0433",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "12e14b264a09a8a9757df0ef4ccff4648bb485384c581439a1ee3d00aafb80fe",
     "record_aliases": [],
@@ -52786,7 +52840,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "97b312961910e21d1722ba9e015aceabe5c9343755fb46a2fb318601ed0b0d0b",
     "arxiv_publication_checked": "2026-12-04T10:54:14+00:00",
@@ -53471,7 +53525,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/srgy-s555",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -53810,7 +53864,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/5vwj-xyvf",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -53984,7 +54038,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/kjqb-98vz",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -54086,7 +54140,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/m3vs-mslk",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -54305,7 +54359,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/c87l-cjj1",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-03T00:53:03+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-10-03T00:53:03+00:00",
@@ -54462,7 +54516,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec6b2",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "d34ee21a1b72f6254ead0a4d036725c9b798c110ff3acd3942220defed3713fd",
@@ -54548,7 +54602,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec6ae",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "cc3642769d94810c14ad66145571a655b304ae136e305ea7074f62f1b875c1b0",
@@ -54628,7 +54682,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecf35",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "e9ebac38430029505d079976a0f7786a65818b3e957369ea73b84ccbd97b2407",
     "record_aliases": [],
@@ -54737,7 +54791,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec96d",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "f9e4ec180f5cc56bfb8908d986ebc43426956c618eb50ae5da8631ad2c3d06ec",
     "record_aliases": [],
@@ -54844,7 +54898,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecaea",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-08T07:23:10+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "8c26b795abaf8fa2663fd9272789a77c3b438e2875c7d13b030d77de801448bf",
     "record_aliases": [],
@@ -54911,7 +54965,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "defc073a3b9d6d1a396e5429782e4b48cea25576fbc5289a5be5bf5e0eabf12b",
     "arxiv_publication_checked": "2026-12-02T17:13:07+00:00",
@@ -55093,7 +55147,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec613",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-25T04:45:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "076f470f0b7bf8e68b3436e068fbc684596f64b57d2d37e95ed818499fd825ba",
@@ -55995,7 +56049,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/scvd-4frc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-17T02:00:40+00:00",
@@ -56097,7 +56151,7 @@
     "publisher_url": "https://www.aanda.org/10.1051/0004-6361/202660994",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "c33641e3b7fada9c0efc4b9d59967b2afcd4be274f150b77f9b84576133d36cf",
     "record_aliases": [],
@@ -56509,7 +56563,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-10-07T01:10:59+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "c69d8274b555fc3bfe240eab8640bd0b56d08533339ab86668ae509ba72b3c44",
     "arxiv_publication_checked": "2026-11-28T03:41:23+00:00",
@@ -56672,7 +56726,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aecf39",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "58df7d88b4e95408680e6adc16ddf6814057e23f533830d9d7a9653a1f5208cb",
     "record_aliases": [],
@@ -56752,7 +56806,7 @@
     "publisher_url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2414/9258276",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4fc2079ea3b70bb42cb444d5bc34a91d4d1052602acb6d17a4a331b1d19d1371",
     "record_aliases": [],
@@ -56825,7 +56879,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/vmrz-6s4p",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -56936,7 +56990,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/v285-3ddf",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -57040,7 +57094,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "90e336a9c79c8b192e08c198993408a15d09347b556985b89e78ff258d42a9c1",
     "arxiv_publication_checked": "2026-12-04T10:54:14+00:00",
@@ -57279,7 +57333,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/j7b7-wmx6",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -57381,7 +57435,7 @@
     "publisher_url": "https://www.worldscientific.com/doi/10.1142/S0218301327500029",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "dd8da47f07ad9d9645ec7b3525248028d0d3c8dca9a9ba8eb82772add66ad197",
     "record_aliases": [],
@@ -59247,7 +59301,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/t24f-3ym7",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-16T09:41:33+00:00",
@@ -59381,7 +59435,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/r7s2-rsgb",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-08T01:30:34+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-10",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -59655,7 +59709,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/37wv-nynp",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-16T09:41:33+00:00",
@@ -59766,7 +59820,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/pmd5-xz1b",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-16T09:41:33+00:00",
@@ -59864,7 +59918,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/x3dj-n426",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-15T15:54:40+00:00",
@@ -59975,7 +60029,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/7nmt-7rc8",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-16T09:41:33+00:00",
@@ -60480,7 +60534,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec88e",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "fff579175ecfc6c0799e8f5b7303963e769ca0ccf5f2cf0327aec6562bba37ba",
     "record_aliases": [],
@@ -61137,7 +61191,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1361-6471/aeceb6",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "cb59f4827d6c8b0ea6567be21126795be8a85d21c9b9378aadebe0d300018d13",
     "record_aliases": [],
@@ -62086,7 +62140,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec446",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "e525eb4d44696b8be3d45c8d669a91431c3e64d42514dfd353a068cdd199d2ad",
     "record_aliases": [],
@@ -62498,7 +62552,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec5c9",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "810cf57362779c16b1bf94f1cdefd82aa9d674f4fa7d3764ad34af47acbe0876",
     "record_aliases": [],
@@ -62826,7 +62880,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/7fqf-vyym",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-16T09:41:33+00:00",
@@ -63019,7 +63073,7 @@
     "publisher_url": "https://www.aanda.org/10.1051/0004-6361/202663064",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "c8abde8ea6d1ac65419c367c0f1441bcc04bb3de6d8e6411a5e5ae20c1f92af8",
     "record_aliases": [],
@@ -63957,7 +64011,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/v7jm-fs88",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-23T01:56:06+00:00",
@@ -64086,7 +64140,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/26wd-m7xk",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-24T02:11:22+00:00",
@@ -64263,7 +64317,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeceae",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "acb2827f0f96114e0664bec802e66d5147071e79fae22149024248d73b310466",
     "record_aliases": [],
@@ -64338,7 +64392,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec970",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "079a6848ec30d28b4975175a83d08ef4b86810585d9e38a063d5775dfb474303",
     "record_aliases": [],
@@ -64526,7 +64580,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec616",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-25T04:45:08+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "f6ccce825a22522c56ef036c2f4168cc453c4f288fc744e1fdaa0cb63f1fd76b",
@@ -64614,7 +64668,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec892",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "7b53b55a28634b4d064c21447054636cc47fd65c405daa3ba5efc9fd11b6e5b0",
     "record_aliases": [],
@@ -64693,7 +64747,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec4ef",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-21T02:57:39+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "2a5c83a550ce04cf7c3e0809a5a25208689ee623d0834878a3fe4cdba396a315",
@@ -64762,7 +64816,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-08-12T04:12:38+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "citation_authors": [
       "Ghai, Yashika",
@@ -64964,7 +65018,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec96e",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-03T21:18:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "46e041d74a502b7358edcc2a3fe6de21c9c0b1a02c8247a588e65d00bcb09c03",
     "record_aliases": [],
@@ -65057,7 +65111,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aecae9",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-08T07:23:10+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "07ee62cf056aa5423b6a1bd0f952b3520567887875dc375a08c47e2ae4665c83",
     "record_aliases": [],
@@ -65142,7 +65196,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec893",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "7294a323382a3ee7168251d1f7fe95c6117641ae68419d8ff6a02f74502483d9",
     "record_aliases": [],
@@ -65303,7 +65357,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec894",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "35bde8dfadb1e54b71b82fe46271d5df91c5f522b338b404af821816bedd9229",
     "record_aliases": [],
@@ -65430,7 +65484,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeccf9",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "2b4b0ae03775bc5122e03f2b231ef5d52511f6a061f817b8ff8a715d061b00ae",
     "record_aliases": [],
@@ -65549,7 +65603,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aeceaf",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3f0d03a0ef4fe5ad027e9d33c183a776e81501ce02a4937575471caf2dbdf218",
     "record_aliases": [],
@@ -65642,7 +65696,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec891",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "d6abbba00f3ef3f944cbbc0537eccc87ae99a3c0fc46ceb0210a3d26bef3018a",
     "record_aliases": [],
@@ -65747,7 +65801,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec88d",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-02T17:13:07+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "6a007171fa96ff6fc3a5bb69eeb604e6ce810e631e75b7f9e262fe12d665085c",
     "record_aliases": [],
@@ -65874,7 +65928,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec420",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "448c0d614f2b8da20f383431724836a950a18103b363415b5e634b517bd76240",
@@ -65956,7 +66010,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec3be",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "7554cdd0088711f900dc8da505f862d0ceb7454e5cff0e5e11c41ad7bddf8c2e",
@@ -66625,7 +66679,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec5e4",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-17T02:00:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-12-17T02:00:40+00:00",
@@ -67588,7 +67642,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/6f2v-s49d",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-16T09:41:33+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-16T09:41:33+00:00",
@@ -69768,7 +69822,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/w3xh-v4rf",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-15T15:54:40+00:00",
@@ -69869,7 +69923,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/6dc4-ptxl",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-07T01:10:59+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-10-15T00:15:33+00:00",
@@ -69962,7 +70016,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publication_links": [],
     "citation_authors": [
       "Vorabbi, M.",
@@ -70145,7 +70199,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/xk1x-3jmg",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1c517ae845eadbcf27fd431f971fb248097559ee58ebff839f88a630873eb832",
     "record_aliases": [],
@@ -70599,7 +70653,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publication_links": [
       {
         "relation": "has-preprint",
@@ -70829,7 +70883,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/555k-9p7v",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-08T01:30:34+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-10-23T00:21:25+00:00",
@@ -70939,7 +70993,7 @@
     "publisher_url": "https://link.springer.com/article/10.1140/epja/s10050-026-02006-z",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-14T09:48:49+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "ready",
       "checked_at": "2026-12-14T09:48:49+00:00",
@@ -71319,7 +71373,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/7ygl-yv9f",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-15T15:54:40+00:00",
@@ -71426,7 +71480,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/b29h-c1hc",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-05T01:57:11+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
       "checked_at": "2026-11-12T02:39:57+00:00",
@@ -71638,7 +71692,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/wstk-kwr8",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-20T02:48:32+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-11-27T03:54:50+00:00",
@@ -72124,7 +72178,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec3a7",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-14T09:48:49+00:00",
-    "last_seen": "2026-12-25T02:05:07+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "00ffa0edb3254fe265716f507d4e25a68748aa1ee97b281716324b3bb8418e79",
     "record_aliases": [],
@@ -72583,7 +72637,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publication_links": [],
     "citation_authors": [
       "Meschini, Samuele",
@@ -73304,7 +73358,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/3ckh-kp5p",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-15T15:54:40+00:00",
@@ -74121,7 +74175,7 @@
     "publisher_url": "https://www.aanda.org/10.1051/0004-6361/202663503",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-15T15:54:40+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "cd82157527fdeb9d7edaf125ab1244cdefecb5d74bcfd51e85cf01bf2619d45c",
     "record_aliases": [],
@@ -74186,7 +74240,7 @@
     "figures": [],
     "figure_status": "rights_unknown",
     "first_seen": "2026-08-10T04:06:29+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "citation_authors": [
       "Li, Jun-Qian",
       "Qin, Ying",
@@ -74452,7 +74506,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aecdce",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-14T09:48:49+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "54b3741be56b8208c29b92178b7ac5082603096fb95a2224886332f0f2452d0b",
     "record_aliases": [],
@@ -75520,7 +75574,7 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aecdca",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-14T09:48:49+00:00",
-    "last_seen": "2026-12-26T01:59:36+00:00",
+    "last_seen": "2026-12-27T01:09:16+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "e84054c99e6a44f00f8ab3681be88e6985a5d950a2a6a4627a58468351ee5789",
     "record_aliases": [],
@@ -100494,6 +100548,171 @@
     ]
   },
   {
+    "id": "ce9d7aa8eb938021",
+    "type": "paper",
+    "title": "Quantitative evaluation of a hybrid target for ultraslow-muon production in μ TRISTAN",
+    "abstract": "We present the first quantitative evaluation of the hybrid target concept proposed in $\\mu$TRISTAN. The $\\mu$TRISTAN project is a positive-muon collider concept based on the ultraslow-muon production technique, in which thermal muonium emitted from a material surface is subsequently laser-ionized. The hybrid target consists of a pion production target and a surrounding pion- and muon-stopping target that also serves as a muonium-production target. In this paper, Monte Carlo simulations of the hybrid target are performed to evaluate the yield of positive muons stopped near the tungsten surface, where they can contribute to muonium emission. The ultraslow-muon yield at the hybrid target before extraction is estimated to reach the 10$^{-3}$ level per p--Li nuclear collision, assuming unit muon-to-muonium conversion efficiency, for a characteristic target size of approximately $10~\\mathrm{m}\\times3~\\mathrm{m}\\times5~\\mathrm{m}$. This study provides a quantitative benchmark for hybrid-target design toward an intense ultraslow-muon source.",
+    "abstract_status": "full",
+    "abstract_source": "arXiv RSS",
+    "authors": [
+      "Yasuhito Sakaki",
+      "Shusei Kamioka",
+      "Mitsuhiro Yoshida"
+    ],
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "source": "Physical Review Accelerators and Beams",
+    "source_short": "PRAB",
+    "source_type": "journal",
+    "doi": "10.1103/xvmj-bbkr",
+    "arxiv_id": "2605.25580",
+    "url": "https://doi.org/10.1103/xvmj-bbkr",
+    "pdf_url": "https://arxiv.org/pdf/2605.25580",
+    "categories": [
+      "accelerators"
+    ],
+    "tags": [],
+    "primary_topic": "accelerators",
+    "methods": [
+      "review"
+    ],
+    "classification_confidence": 0.38,
+    "classification_evidence": [],
+    "importance": 44,
+    "score_reasons": [
+      "来源权重 +32",
+      "核物理研究侧重 +10",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "publisher_licenses": [
+      "https://link.aps.org/licenses/aps-default-license"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "first_seen": "2026-12-09T06:20:41+00:00",
+    "last_seen": "2026-12-26T01:59:36+00:00",
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "Semantic Scholar",
+      "INSPIRE"
+    ],
+    "translation_source_hash": "f57bc87097b9dc4a12d4567e1e0428b8c71460c9c459dc8459426d97c26e2ac4",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1103/xvmj-bbkr",
+        "id_type": "doi"
+      }
+    ],
+    "journal_ref": "",
+    "publication_link_source": "arXiv API",
+    "citation_authors": [
+      "Sakaki, Yasuhito",
+      "Kamioka, Shusei",
+      "Yoshida, Mitsuhiro"
+    ],
+    "journal_abbrev": "Phys. Rev. Accel. Beams",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "numpages": "",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/xvmj-bbkr",
+    "citation_metadata_checked": true,
+    "publisher_abstract_enrichment": {
+      "status": "blocked",
+      "checked_at": "2026-12-24T02:11:22+00:00",
+      "source": "Publisher",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-09T06:20:41+00:00",
+      "source": "OpenAlex"
+    },
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-09T06:20:41+00:00",
+      "source": "INSPIRE"
+    },
+    "record_aliases": [
+      "a367c24c2c40b64c"
+    ],
+    "abstract_source_type": "preprint",
+    "figure_enrichment": "",
+    "translation_legacy_hashes": {
+      "a367c24c2c40b64c": "593f4bf68fa635777295839e1739c84264e1f3012cde7b0c82bd9a26f46abc03",
+      "ce9d7aa8eb938021": "75edf417e608aacd454f8c394318c91e8e93a819aca5c6ca17d943da604f0bd9"
+    },
+    "merge_evidence": [
+      "record-id",
+      "doi-or-publisher-relation"
+    ],
+    "semantic_scholar_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-10T10:07:10+00:00",
+      "source": "Semantic Scholar"
+    },
+    "arxiv_url": "https://arxiv.org/abs/2605.25580",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2605.25580",
+    "versions": [
+      {
+        "id": "ce9d7aa8eb938021",
+        "title": "Quantitative Evaluation of a Hybrid Target for Ultraslow-Muon Production in $\\mu$TRISTAN",
+        "abstract": "We present the first quantitative evaluation of the hybrid target concept proposed in $\\mu$TRISTAN. The $\\mu$TRISTAN project is a positive-muon collider concept based on the ultraslow-muon production technique, in which thermal muonium emitted from a material surface is subsequently laser-ionized. The hybrid target consists of a pion production target and a surrounding pion- and muon-stopping target that also serves as a muonium-production target. In this paper, Monte Carlo simulations of the hybrid target are performed to evaluate the yield of positive muons stopped near the tungsten surface, where they can contribute to muonium emission. The ultraslow-muon yield at the hybrid target before extraction is estimated to reach the 10$^{-3}$ level per p--Li nuclear collision, assuming unit muon-to-muonium conversion efficiency, for a characteristic target size of approximately $10~\\mathrm{m}\\times3~\\mathrm{m}\\times5~\\mathrm{m}$. This study provides a quantitative benchmark for hybrid-target design toward an intense ultraslow-muon source.",
+        "abstract_source": "arXiv RSS",
+        "authors": [
+          "Yasuhito Sakaki",
+          "Shusei Kamioka",
+          "Mitsuhiro Yoshida"
+        ],
+        "published": "2026-12-25",
+        "updated": "2026-12-25",
+        "source": "arXiv physics.acc-ph",
+        "source_short": "physics.acc-ph",
+        "source_type": "preprint",
+        "arxiv_id": "2605.25580",
+        "url": "https://arxiv.org/abs/2605.25580",
+        "pdf_url": "https://arxiv.org/pdf/2605.25580",
+        "translation_source_hash": "75edf417e608aacd454f8c394318c91e8e93a819aca5c6ca17d943da604f0bd9"
+      },
+      {
+        "id": "a367c24c2c40b64c",
+        "title": "Quantitative evaluation of a hybrid target for ultraslow-muon production in μ TRISTAN",
+        "authors": [
+          "Yasuhito Sakaki",
+          "Shusei Kamioka",
+          "Mitsuhiro Yoshida"
+        ],
+        "citation_authors": [
+          "Sakaki, Yasuhito",
+          "Kamioka, Shusei",
+          "Yoshida, Mitsuhiro"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "source": "Physical Review Accelerators and Beams",
+        "source_short": "PRAB",
+        "source_type": "journal",
+        "doi": "10.1103/xvmj-bbkr",
+        "url": "https://doi.org/10.1103/xvmj-bbkr",
+        "journal_abbrev": "Phys. Rev. Accel. Beams",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/xvmj-bbkr",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "593f4bf68fa635777295839e1739c84264e1f3012cde7b0c82bd9a26f46abc03"
+      }
+    ],
+    "preprint_published": "2026-12-25",
+    "journal_published": "2026-12-08",
+    "publication_status": "published"
+  },
+  {
     "id": "909a6ff0d014d18c",
     "type": "paper",
     "title": "Continuous-wave operation at 30 MV/m of a superconducting radio-frequency gun cryomodule with an exchangeable cathode plug",
@@ -100882,105 +101101,6 @@
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
       "4b25ab9dd4ded780": "04549ccc33e7744de94c1c55dd7e3aebab665cc7935a9fb8ec100fdc21eec95e"
-    },
-    "merge_evidence": [
-      "record-id"
-    ],
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-10T10:07:10+00:00",
-      "source": "Semantic Scholar"
-    }
-  },
-  {
-    "id": "a367c24c2c40b64c",
-    "type": "paper",
-    "title": "Quantitative evaluation of a hybrid target for ultraslow-muon production in μ TRISTAN",
-    "abstract": "",
-    "abstract_status": "unavailable",
-    "abstract_source": "",
-    "authors": [
-      "Yasuhito Sakaki",
-      "Shusei Kamioka",
-      "Mitsuhiro Yoshida"
-    ],
-    "published": "2026-12-08",
-    "updated": "2026-12-08",
-    "source": "Physical Review Accelerators and Beams",
-    "source_short": "PRAB",
-    "source_type": "journal",
-    "doi": "10.1103/xvmj-bbkr",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1103/xvmj-bbkr",
-    "pdf_url": "",
-    "categories": [
-      "accelerators"
-    ],
-    "tags": [],
-    "primary_topic": "accelerators",
-    "methods": [
-      "review"
-    ],
-    "classification_confidence": 0.38,
-    "classification_evidence": [],
-    "importance": 42,
-    "score_reasons": [
-      "来源权重 +32",
-      "核物理研究侧重 +10"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://link.aps.org/licenses/aps-default-license"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Sakaki, Yasuhito",
-      "Kamioka, Shusei",
-      "Yoshida, Mitsuhiro"
-    ],
-    "journal_abbrev": "Phys. Rev. Accel. Beams",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "numpages": "",
-    "publisher": "American Physical Society (APS)",
-    "publisher_url": "https://link.aps.org/doi/10.1103/xvmj-bbkr",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-09T06:20:41+00:00",
-    "last_seen": "2026-12-22T02:59:08+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "blocked",
-      "checked_at": "2026-12-24T02:11:22+00:00",
-      "source": "Publisher",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-09T06:20:41+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-09T06:20:41+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "593f4bf68fa635777295839e1739c84264e1f3012cde7b0c82bd9a26f46abc03",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "a367c24c2c40b64c": "593f4bf68fa635777295839e1739c84264e1f3012cde7b0c82bd9a26f46abc03"
     },
     "merge_evidence": [
       "record-id"
@@ -104497,7 +104617,7 @@
     ]
   },
   {
-    "id": "d8d1827b6f7aa967",
+    "id": "cc69b153725f6230",
     "type": "paper",
     "title": "n p ↔ d γ reactions calculated up to E γ = 20 MeV",
     "abstract": "Abstract We calculate the electromagnetic dipole transition cross sections for the n p → d γ and d γ → n p reactions over a broad range of energies. We use the LENPIC nucleon-nucleon interaction obtained from chiral effective field theory ( χ EFT) up to next-to-next-to-next-to-next-to-leading order and effective electromagnetic dipole transition operators obtained from the same χ EFT up to N2LO. Our results agree with existing experiments. We get results at energies for which experimental data and/or modern theoretical calculations have not been reported. In this study, we utilize a new approach, namely, our adaptation of the Efros method that is prospective for future many-body applications in calculations of bound and continuum state wave functions.",
@@ -104514,10 +104634,16 @@
     "source_short": "J. Phys. G",
     "source_type": "journal",
     "doi": "10.1088/1361-6471/aec181",
-    "arxiv_id": "",
-    "publication_links": [],
+    "arxiv_id": "2601.03602",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1088/1361-6471/aec181",
+        "id_type": "doi"
+      }
+    ],
     "url": "https://doi.org/10.1088/1361-6471/aec181",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2601.03602",
     "categories": [
       "theoretical-nuclear",
       "nuclear-general"
@@ -104545,12 +104671,12 @@
       "完整摘要 +2"
     ],
     "open_access": null,
-    "license": "",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
     "publisher_licenses": [
       "https://publishingsupport.iopscience.iop.org/iop-standard/v1",
       "https://iopscience.iop.org/info/page/text-and-data-mining"
     ],
-    "rights_status": "unknown",
+    "rights_status": "reusable",
     "figures": [],
     "figure_status": "rights_unknown",
     "citation_authors": [
@@ -104567,20 +104693,86 @@
     "publisher_url": "https://iopscience.iop.org/article/10.1088/1361-6471/aec181",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-13T02:20:15+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
+    "last_seen": "2026-12-26T01:59:36+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [],
     "translation_source_hash": "1afcd5f205044667fa92b067ec51362364d5732ac093da67b44f3ec73fb4dbee",
-    "record_aliases": [],
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "journal_ref": "J. Phys. G 53, 125103 (2026)",
+    "publication_link_source": "arXiv API",
+    "record_aliases": [
+      "d8d1827b6f7aa967"
+    ],
     "abstract_source_type": "journal",
     "figure_enrichment": "",
-    "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
-      "d8d1827b6f7aa967": "5870ebc0d36d8395931e5a3921211884f8cb65fbedebe6d8350a364184ed0ab3"
+      "d8d1827b6f7aa967": "5870ebc0d36d8395931e5a3921211884f8cb65fbedebe6d8350a364184ed0ab3",
+      "cc69b153725f6230": "e8b0f4c3b4a2673628abd1e7645db17ae22826c19fc21d9518024e9ed3403e4e"
     },
     "merge_evidence": [
-      "record-id"
-    ]
+      "record-id",
+      "doi-or-publisher-relation"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2601.03602",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2601.03602",
+    "versions": [
+      {
+        "id": "cc69b153725f6230",
+        "title": "$ np \\leftrightarrow d\\gamma $ reactions calculated up to $E_{\\gamma}=20$ MeV",
+        "abstract": "We calculate the electromagnetic dipole transition cross sections for the $np \\rightarrow d\\gamma$ and $ d\\gamma \\rightarrow np$ reactions over a broad range of energies. We use the LENPIC nucleon-nucleon interaction obtained from chiral effective field theory ($\\chi$EFT) up to next-to-next-to-next-to-next-to-leading order (N4LO) and effective electromagnetic dipole transition operators obtained from the same $\\chi$EFT up to N2LO. Our results agree with existing experiments. We get results at energies for which experimental data and/or modern theoretical calculations have not been reported. In this study, we utilize a new approach, namely, our adaptation of the Efros [V. D. Efros, Phys. Rev. C 99, 034620 (2019)] method that is prospective for future many-body applications in calculations of bound and continuum state wave functions.",
+        "abstract_source": "arXiv RSS",
+        "authors": [
+          "Mamoon A. Sharaf",
+          "Weijie Du",
+          "Andrey M. Shirokov"
+        ],
+        "published": "2026-12-25",
+        "updated": "2026-12-25",
+        "source": "arXiv nucl-th",
+        "source_short": "nucl-th",
+        "source_type": "preprint",
+        "arxiv_id": "2601.03602",
+        "url": "https://arxiv.org/abs/2601.03602",
+        "pdf_url": "https://arxiv.org/pdf/2601.03602",
+        "translation_source_hash": "e8b0f4c3b4a2673628abd1e7645db17ae22826c19fc21d9518024e9ed3403e4e"
+      },
+      {
+        "id": "cc69b153725f6230",
+        "title": "n p ↔ d γ reactions calculated up to E γ = 20 MeV",
+        "abstract": "Abstract We calculate the electromagnetic dipole transition cross sections for the n p → d γ and d γ → n p reactions over a broad range of energies. We use the LENPIC nucleon-nucleon interaction obtained from chiral effective field theory ( χ EFT) up to next-to-next-to-next-to-next-to-leading order and effective electromagnetic dipole transition operators obtained from the same χ EFT up to N2LO. Our results agree with existing experiments. We get results at energies for which experimental data and/or modern theoretical calculations have not been reported. In this study, we utilize a new approach, namely, our adaptation of the Efros method that is prospective for future many-body applications in calculations of bound and continuum state wave functions.",
+        "abstract_source": "Crossref",
+        "authors": [
+          "Mamoon A Sharaf",
+          "Weijie Du",
+          "Andrey M Shirokov"
+        ],
+        "citation_authors": [
+          "Sharaf, Mamoon A",
+          "Du, Weijie",
+          "Shirokov, Andrey M"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "source": "Journal of Physics G",
+        "source_short": "J. Phys. G",
+        "source_type": "journal",
+        "doi": "10.1088/1361-6471/aec181",
+        "url": "https://doi.org/10.1088/1361-6471/aec181",
+        "journal_abbrev": "J. Phys. G: Nucl. Part. Phys.",
+        "volume": "53",
+        "issue": "12",
+        "pages": "125103",
+        "publisher": "IOP Publishing",
+        "publisher_url": "https://iopscience.iop.org/article/10.1088/1361-6471/aec181",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "1afcd5f205044667fa92b067ec51362364d5732ac093da67b44f3ec73fb4dbee",
+        "arxiv_id": "2601.03602",
+        "pdf_url": "https://arxiv.org/pdf/2601.03602"
+      }
+    ],
+    "preprint_published": "2026-12-25",
+    "journal_published": "2026-12-07",
+    "publication_status": "published"
   },
   {
     "id": "455970c14598681e",
@@ -192759,7 +192951,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "7049e162df1ae7caa24f3140e43ab6b1bd5127e80c82a901eb1b28037164471e",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "record_aliases": [],
     "arxiv_url": "https://arxiv.org/abs/2609.11610",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2609.11610",
@@ -214431,6 +214623,118 @@
     "abstract_checked_sources": []
   },
   {
+    "id": "046532690e6ab228",
+    "type": "paper",
+    "title": "Probing the neutron skin with extreme collision geometries in heavy-ion collisions",
+    "abstract": "Understanding how protons and neutrons are located differently in an atomic nucleus can provide fundamental information on nuclear structure and have far-reaching implications for astrophysics. A precise determination of this important difference, often quantified by the so-called neutron skin thickness, is challenging both theoretically and experimentally. Here we show a category of observables in heavy-ion collisions could directly access the neutron skin by leveraging extreme collision geometries. In super-central collisions, the neutrons in the skin have an appreciable probability of missing the bulk collisions and flying down the collision beam pipeline, thus becoming countable by dedicated detectors there. In peripheral collisions, the nucleons in the overlapping collision zone are dominantly from the neutron skin and induce a measurable isospin asymmetry. These observables are demonstrated by quantitative simulations to have robust sensitivity for constraining the thickness of both 208 Pb and 48 Ca nuclei. The asymmetric collision between 48 Ca and 40 Ca nuclei is found to be a unique and powerful way for probing the neutron skin.",
+    "abstract_status": "full",
+    "abstract_source": "OpenAlex",
+    "authors": [
+      "Hui Zhang",
+      "Alex Akridge",
+      "Charles J. Horowitz",
+      "Jinfeng Liao",
+      "Hongxi Xing"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "source": "Physical Review Letters",
+    "source_short": "PRL",
+    "source_type": "journal",
+    "doi": "10.1103/6sjz-g7hs",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1103/6sjz-g7hs",
+    "pdf_url": "",
+    "categories": [
+      "nuclear-structure",
+      "frontiers"
+    ],
+    "tags": [
+      "nuclear structure",
+      "neutron skin"
+    ],
+    "primary_topic": "nuclear-structure",
+    "methods": [
+      "review"
+    ],
+    "classification_confidence": 0.64,
+    "classification_evidence": [
+      "nuclear structure",
+      "neutron skin"
+    ],
+    "importance": 70,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +20",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://link.aps.org/licenses/aps-default-license"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Zhang, Hui",
+      "Akridge, Alex",
+      "Horowitz, Charles J.",
+      "Liao, Jinfeng",
+      "Xing, Hongxi"
+    ],
+    "journal_abbrev": "Phys. Rev. Lett.",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "numpages": "",
+    "publisher": "American Physical Society (APS)",
+    "publisher_url": "https://link.aps.org/doi/10.1103/6sjz-g7hs",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-11-26T03:54:29+00:00",
+    "last_seen": "2026-12-09T06:20:41+00:00",
+    "history_month": "2026-11",
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "Semantic Scholar",
+      "INSPIRE"
+    ],
+    "publisher_abstract_enrichment": {
+      "status": "blocked",
+      "checked_at": "2026-12-26T01:59:36+00:00",
+      "source": "Publisher",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "ready",
+      "checked_at": "2026-12-27T01:09:16+00:00",
+      "source": "OpenAlex"
+    },
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-11-26T03:54:29+00:00",
+      "source": "INSPIRE"
+    },
+    "translation_source_hash": "8c14c6223f1ee014dee0bfb1c6ce4c1dd4f7a42a8dd419cd4b6fff4133bc774c",
+    "record_aliases": [],
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "046532690e6ab228": "a6cfd1d9b1f6f5bb6e1e460c764d1b47497f2e46b7909cf9f5987b9ecb866b64"
+    },
+    "merge_evidence": [
+      "record-id"
+    ],
+    "semantic_scholar_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-11-27T03:54:50+00:00",
+      "source": "Semantic Scholar"
+    }
+  },
+  {
     "id": "9efaa1e60d0a7289",
     "type": "paper",
     "title": "Identification of a new 1 2 + state in Br 84 : A benchmark case for model interactions near N = 50",
@@ -217345,109 +217649,6 @@
     "abstract_checked_sources": [],
     "translation_source_hash": "49935ea6989d518d19b1a120b42fe137a0c6927c83b2abe6f98ed4ff458430ee",
     "arxiv_publication_checked": "2026-11-27T03:54:50+00:00"
-  },
-  {
-    "id": "046532690e6ab228",
-    "type": "paper",
-    "title": "Probing the neutron skin with extreme collision geometries in heavy-ion collisions",
-    "abstract": "",
-    "abstract_status": "missing",
-    "abstract_source": "",
-    "authors": [
-      "Hui Zhang",
-      "Alex Akridge",
-      "Charles J. Horowitz",
-      "Jinfeng Liao",
-      "Hongxi Xing"
-    ],
-    "published": "2026-11-25",
-    "updated": "2026-11-25",
-    "source": "Physical Review Letters",
-    "source_short": "PRL",
-    "source_type": "journal",
-    "doi": "10.1103/6sjz-g7hs",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1103/6sjz-g7hs",
-    "pdf_url": "",
-    "categories": [
-      "frontiers"
-    ],
-    "tags": [],
-    "primary_topic": "frontiers",
-    "methods": [
-      "review"
-    ],
-    "classification_confidence": 0.38,
-    "classification_evidence": [],
-    "importance": 48,
-    "score_reasons": [
-      "来源权重 +48"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://link.aps.org/licenses/aps-default-license"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Zhang, Hui",
-      "Akridge, Alex",
-      "Horowitz, Charles J.",
-      "Liao, Jinfeng",
-      "Xing, Hongxi"
-    ],
-    "journal_abbrev": "Phys. Rev. Lett.",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "numpages": "",
-    "publisher": "American Physical Society (APS)",
-    "publisher_url": "https://link.aps.org/doi/10.1103/6sjz-g7hs",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-11-26T03:54:29+00:00",
-    "last_seen": "2026-12-09T06:20:41+00:00",
-    "history_month": "2026-11",
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "publisher_abstract_enrichment": {
-      "status": "blocked",
-      "checked_at": "2026-12-26T01:59:36+00:00",
-      "source": "Publisher",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-11-26T03:54:29+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-11-26T03:54:29+00:00",
-      "source": "INSPIRE"
-    },
-    "translation_source_hash": "a6cfd1d9b1f6f5bb6e1e460c764d1b47497f2e46b7909cf9f5987b9ecb866b64",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "046532690e6ab228": "a6cfd1d9b1f6f5bb6e1e460c764d1b47497f2e46b7909cf9f5987b9ecb866b64"
-    },
-    "merge_evidence": [
-      "record-id"
-    ],
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-11-27T03:54:50+00:00",
-      "source": "Semantic Scholar"
-    }
   },
   {
     "id": "b8e40b4a50e72cc4",
@@ -243694,7 +243895,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "9d21af000593510736ae643cc1fe15ab7bb8564869e16856765d298fdedd7431",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "record_aliases": [],
     "arxiv_url": "https://arxiv.org/abs/2610.15615",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2610.15615",
@@ -249655,7 +249856,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "cd43d044256b0d7cb78a3a8c8c52a4d6baeb3793424aad400cda17dbcf94d321",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "record_aliases": [],
     "arxiv_url": "https://arxiv.org/abs/2611.05635",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2611.05635",
@@ -252017,7 +252218,7 @@
     "last_seen": "2026-11-18T03:16:34+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "a771e6c4409d4fcac492e348ad7e4c9ba52eae15b50528db4b8ac810b168bcb5",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "record_aliases": [],
     "arxiv_url": "https://arxiv.org/abs/2611.05494",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2611.05494",
@@ -278519,7 +278720,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "657f57f559734728d8bf0904aa72dcf9e8a2518560ea0ed155ac9a4cd1b7b7d6",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "record_aliases": [],
     "arxiv_url": "https://arxiv.org/abs/2606.17132",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2606.17132",
@@ -293627,7 +293828,7 @@
     "last_seen": "2026-11-10T03:56:23+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1be37fd5e48947e3ad53f3c5b147818e28f7fd7780cd9756c16fbe5b91a51732",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "record_aliases": [],
     "arxiv_url": "https://arxiv.org/abs/2611.06609",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2611.06609",
@@ -295806,7 +296007,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "2732ea66a189dc5ecbfb3105ccab65b7362333991f0da442f51bff600fceff4f",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "record_aliases": [],
     "arxiv_url": "https://arxiv.org/abs/2610.17787",
     "arxiv_pdf_url": "https://arxiv.org/pdf/2610.17787",
@@ -301355,7 +301556,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "90c7df50c7f34041549f22eb1d295557f37fe72beab9ef1543818591ed534d77",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "9ac40ab1bfe23b64",
@@ -301431,7 +301632,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "c941caed68d170f4dbdec0139819268927d3b2c2223198fb0a222883cc98a9bf",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "78b112960819f968",
@@ -301667,7 +301868,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "46d14a05afefe62629319cdba6273372bc16c173da89bf03959708d8b4aacca4",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "87ec179ee8149261",
@@ -301820,7 +302021,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "ab30790382163e0011e2380bf7291f1dd976e4c5f4828f18c81d4e6f5ccc5c04",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "e1b8283b168db6dd",
@@ -301983,7 +302184,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "dd74c5977919d6c75664ac06d58640eda1f0f46a18e62d3cba6a452dafadd213",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "c6dc197ed4c2f38d",
@@ -302384,7 +302585,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "271a3cd89320e200d34da15d0252e89cedb15436754c1f282ed8c3994e887cdf",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "e7210bf565e8d275",
@@ -302511,7 +302712,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "803376ac5273d39be4daa0afaa1026d72c082455f8ca13df1dac316d77da8094",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "f171ace46f30616f",
@@ -302569,7 +302770,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "df08137f3ae63a244e896039418f74102584e3cd906540c7f4f66c33601b0cbe",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "858ae181ea2aa6db",
@@ -303064,7 +303265,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "7f78e021f67ac82dd45540ad5de13dfe34a1531544a13a2674128f219e8b1bd0",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "d5a1f71dda0be734",
@@ -303123,7 +303324,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "2bf25aa90e6a27bd54f1084f0a17257c3afe33b43b47effb14a353f4dc392c3a",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "019ce69667a7e1b0",
@@ -303181,7 +303382,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "8250ad16bbe3cf04b4d96e12f57fce0f896c9ddb60ad830fb6f9b5e84e892a5d",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "b35606c75fe4f0e7",
@@ -303237,7 +303438,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "5076e3d03593e1de96d3c97cc92ab0bf9623aa407acd22ba71e576fec277d2d6",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "d04fb9f3d23c6643",
@@ -303311,7 +303512,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "b4e4a24bca5d58d9ee7a5257b74aaa3f4c6ba04eb3739edf8a5ca05da1020328",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "f5159189707ef7e6",
@@ -303492,7 +303693,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "e7754623f1356c8d15878ab72a610b3da349e5366b55e9ba6f6b866969d13314",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "76855ba70f3af654",
@@ -303551,7 +303752,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "f16e56c3a85ac20cdce6b8dd5f5a6f4e7a460ab8687e3f6a55c9fb0f75aeab45",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "5fac68807935457e",
@@ -303609,7 +303810,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4682332f12d30b61fe9dfcb054c36b5fb41b648fbd67988009a1fd11a5aab3c8",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "9d883062cb1e4a72",
@@ -303667,7 +303868,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "4da3010eb306784f75f0546aefa62986c23f7cf59dab24647b5c947ff2d2e3cd",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "publication_links": [
       {
         "relation": "is-preprint-of",
@@ -303917,7 +304118,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "36c5dd6f1bd0302cf99a1e97e7bc78f64e1f2c5613a91e8be00687be89234b17",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "publication_links": [
       {
         "relation": "is-preprint-of",
@@ -303992,7 +304193,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "fb44080d64637e1efc3d202a792ff4fcf9c8e07951c309ef122c82c64169c721",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "a8af638f4aee6119",
@@ -304711,7 +304912,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "167470d1658048103322f822167711b58fb0c16f8b3798ccbe8549106e402ea1",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "b4e15029b5bb003d",
@@ -304888,7 +305089,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "d99730dfda7c87d798a422cdcd256378ac18c9bfa5049b9e8863fa12c9df82e9",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "9c85d946336250b9",
@@ -304958,7 +305159,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "9d0f37e1a67543aa5fc8bcb256de9bd6250005dbb81f08ea8831fe11a1bc044e",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "50cb8b67065a9e0d",
@@ -305023,7 +305224,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "1fc12b57c4334e9a91943c6ae6adedd3c5f5050026f4d8185cf90f1dad2bbaf4",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "51053192c5c61651",
@@ -305451,7 +305652,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "6ad234971da3fd8accd5b58c02c835e02dea9eff157aa3dc1c2ecc21d1cf72d5",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "6c4117e3e4043cf6",
@@ -305511,7 +305712,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "a167d2ebd082aec76284260ee227b4ff63af5786091b8dc54259885b77fa460f",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "63135422f090e4b8",
@@ -305606,7 +305807,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "14cf22b0a392283645b5dfbf5ffd752f6cb97b494b9732038396ae9ec7dd7664",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "b010913126ffe33a",
@@ -305664,7 +305865,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "2e2831d09e70b266d6cd22f3dfb502719e60b1ba7627c34fb627f99b2c07ccf1",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "f2ff73e1da5d57a7",
@@ -305727,7 +305928,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "fbe7f92a1da9136fd9b9d73550e93672924ce9e35fc16a4c6bb2af5c24c821c9",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "c55bc2549417b7ab",
@@ -305785,7 +305986,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1283eedc80bad0b89440fc363bb4fe57f49940f0a1f192495f724304c4d1d8d2",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "0f8beb3b6b1d1ae2",
@@ -305905,7 +306106,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "2895f575f92745ce3e6b85a2b7840055cd444ea89a395580757da4e57c33cdc7",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "9a8fe1352f691d9f",
@@ -305958,7 +306159,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "45b438c56837fc0e6de0c1ea07348ae155736c13a698a0361500f064396c2f5a",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "578c3bed59d25deb",
@@ -306063,7 +306264,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "48c48272902ed4821d65bddc414e22ed4ab2ee2e0b13c5f4dd011456e6f1c415",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "14f8d39564369c31",
@@ -306122,7 +306323,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "bb35847d543554a0da22a8966db52650b9f547807afa19a2a4a28ef914c3f62c",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "a139160ae7918d4d",
@@ -306169,7 +306370,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "5aab55552da52b97d7da2d9b278fad4cbbb91aeb9ce4430efa0aaae9cec9a0d0",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "publication_links": [
       {
         "relation": "is-preprint-of",
@@ -306238,7 +306439,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b9c76d6285924ffb6b2d4a20f803236f04c9a487df9fd78466de7bcc4194a142",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
     "publication_links": [
       {
         "relation": "is-preprint-of",
@@ -306313,7 +306514,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "36750262b3d8112d2ada62b27bcc8fd0e05026ae0b29bbc705f065919fa6685e",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "d7cfd2bb3b2fdab1",
@@ -306362,7 +306563,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "e39bb546669c62af2873a8162abf997f10c1bfe202751fa2a8cd9487d8f2e56c",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "459f86f335519ba2",
@@ -306425,7 +306626,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "7443c3c1b58e974dcd6ed00ae274ddef8a9a764b1748b2cbdf4223599d70d704",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "5150e87b7f65320a",
@@ -306477,7 +306678,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "0038cb5ab824106674785054b2dc22f8c6206f406d2b200d2830063949cfc3ba",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "fbacc40289d5795e",
@@ -306543,7 +306744,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "132475a236c98fc92829e589ee6c36c487f4a5ce599b4f5022eb8614e572564a",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "19f7cd93ed161eb3",
@@ -306601,7 +306802,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "f700bb38d0c9796875e950965b086bc503a436aaa72c417bf9334f74926b80d9",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "6f7890fb3b931418",
@@ -306652,7 +306853,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b6df43a4b0dcec874fd358c3375c29cd23dc8d34f23519741e4ae4054dd91ee2",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "0f86cfdd10f0e668",
@@ -306709,7 +306910,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "c59c0d310e0649abf189c568736f702b33a7cd4311857eb7468a6f7aa282a2e4",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "e24f009e62d86ea7",
@@ -306909,7 +307110,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "e3a04bd48b411f7b088630ec5473cbce81bd6bf6b21bf235febfe6fac3ddaf88",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "e66e20b3cb720be6",
@@ -306964,7 +307165,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "02592574d8ea86bee2c00af05bcacb44e02dd22d980eea7c588c74b19e99582f",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "07b10f698d17c8cb",
@@ -307021,7 +307222,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "5e90fb9c97a2c3be967c59102cba05a6c0a6479961e0e82b29e805713d7c388e",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "76f407dc61bc32ee",
@@ -307075,7 +307276,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "7462a94cc13fdd972dd5ff912cdece980031b37f4b5d7e3fab4af791e38a9421",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "f6f6d5cffafa1996",
@@ -307124,7 +307325,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "ef9929412719734eeaf5f9f68f062c38600c787b46f76aacd84ca26ce207bd5a",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "963c61232375a988",
@@ -307246,7 +307447,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "f8bd6e002386d5850f0c4b291ae0e66348bff1e01f1370f3dcefbfe5eabe4d4b",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "3559a765757dc2e9",
@@ -307302,7 +307503,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b9af398756f0c928cdca7d288ea0e6bcf9d85c738ccfa5cda6e44c622999589f",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "7153a883249e2509",
@@ -307354,7 +307555,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "02ed95d37198c773859488fa3ac57b01f5fcdb38c4f03b5d145fbac301744a7a",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "7ffe7d90cbd5a591",
@@ -307410,7 +307611,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "fb8bf61a29b26c01fc99600576f575a44708a603dcab734f863c1f3ef3e2db98",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "1d58a25d36da00c8",
@@ -307477,7 +307678,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "588c4b3a55a905fbbd6ca435ee71a360bd328804e2e46b05399b55d88d7511a1",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "f7745d1d88f6147a",
@@ -307578,7 +307779,7 @@
     "content": "",
     "abstract_checked_sources": [],
     "translation_source_hash": "a262e1e2f8a4d2d16953b9df0c431a8a1591f4290c5e3e9600e151f4360845f6",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "a5992080b2b25fd0",
@@ -307660,7 +307861,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "184126d03879be8abfc261478954bf8a5baaae6a03f5962925fca953deaee48d",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "704d4395cabf083b",
@@ -307707,7 +307908,7 @@
     "last_seen": "2026-11-06T01:57:29+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "5c825f07b9874245199440402d24c97256d182f556b5213b960322ff166a6508",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "6fde0508de1100c2",
@@ -307777,7 +307978,7 @@
     "summary": "",
     "content": "",
     "translation_source_hash": "ea11812241071584724dc9ea2d383ae4b5b2d2ba9068730ef067627904fab56d",
-    "arxiv_publication_checked": "2026-11-09T01:22:03+00:00"
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "f0a8de8e66a6d4a5",
@@ -383773,7 +383974,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-09T01:22:03+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004102"
     }
@@ -383884,7 +384085,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004060"
     }
@@ -384001,7 +384202,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004151"
     }
@@ -384126,7 +384327,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26004962"
     }
@@ -384205,7 +384406,7 @@
     "last_seen": "2026-11-15T01:29:15+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-13T02:20:15+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26010340"
     },
@@ -384356,7 +384557,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626003777"
     }
@@ -384471,7 +384672,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626003881"
     }
@@ -384582,7 +384783,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S092037962600428X"
     }
@@ -384703,7 +384904,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0306454926003671"
     }
@@ -384812,7 +385013,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004011"
     }
@@ -384921,7 +385122,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26004871"
     }
@@ -385042,7 +385243,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004175"
     }
@@ -385195,7 +385396,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004059"
     }
@@ -385303,7 +385504,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004199"
     }
@@ -385412,7 +385613,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004126"
     }
@@ -385529,7 +385730,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004229"
     }
@@ -385628,7 +385829,7 @@
     "translation_source_hash": "942600ccb174246e7860f9ccf218d689b74578e7c8cccdc490da258f0d41623c",
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26010212"
     }
@@ -385745,7 +385946,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004072"
     }
@@ -385856,7 +386057,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26005086"
     }
@@ -385969,7 +386170,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26004433"
     }
@@ -386090,7 +386291,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626003704"
     }
@@ -386182,7 +386383,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004382"
     }
@@ -386289,7 +386490,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26005402"
     }
@@ -386394,7 +386595,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626004266"
     }
@@ -386501,7 +386702,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26005396"
     }
@@ -386620,7 +386821,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0306454926003762"
     }
@@ -386693,7 +386894,7 @@
     "last_seen": "2026-11-15T01:29:15+00:00",
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-12T02:39:57+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26010285"
     },
@@ -386807,7 +387008,7 @@
     },
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-11T01:40:22+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0920379626003285"
     },
@@ -386992,7 +387193,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-10T03:56:23+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S092037962600390X"
     }
@@ -387107,7 +387308,7 @@
     ],
     "publisher_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-11T01:40:22+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "Publisher",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969806X26004470"
     }
@@ -829972,7 +830173,7 @@
     },
     "openalex_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-26T03:54:29+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "OpenAlex"
     },
     "semantic_scholar_abstract_enrichment": {
@@ -829982,7 +830183,7 @@
     },
     "abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-26T03:54:29+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "INSPIRE"
     },
     "abstract_checked_sources": [
@@ -830125,7 +830326,7 @@
     },
     "openalex_abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-26T03:54:29+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "OpenAlex"
     },
     "semantic_scholar_abstract_enrichment": {
@@ -830135,7 +830336,7 @@
     },
     "abstract_enrichment": {
       "status": "not_found",
-      "checked_at": "2026-11-26T03:54:29+00:00",
+      "checked_at": "2026-12-27T01:09:16+00:00",
       "source": "INSPIRE"
     },
     "abstract_checked_sources": [
@@ -902777,7 +902978,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "8a02be4623c60a1818d3eb4a0647820cbc68836a1654f070cb9ace010a8539cd"
+    "translation_source_hash": "8a02be4623c60a1818d3eb4a0647820cbc68836a1654f070cb9ace010a8539cd",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "3b285c79aec5236b",
@@ -903346,7 +903548,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "fd7e160a70b8e413233cb4f897b8ebe109775bc790644763f3210391d0d85834"
+    "translation_source_hash": "fd7e160a70b8e413233cb4f897b8ebe109775bc790644763f3210391d0d85834",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "dca85ca28d2ac775",
@@ -903634,7 +903837,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "a68f91c44d02e0249e83511111aa2f1fdac4556a537d76f6ebf8adb06970a550"
+    "translation_source_hash": "a68f91c44d02e0249e83511111aa2f1fdac4556a537d76f6ebf8adb06970a550",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "1acb3b2cda552f42",
@@ -903838,7 +904042,17 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "90cda566678089dfa0b02767f95b5491a3829cf8f532d4106d35d99f4175ea97"
+    "translation_source_hash": "90cda566678089dfa0b02767f95b5491a3829cf8f532d4106d35d99f4175ea97",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1016/j.physletb.2026.141210",
+        "id_type": "doi"
+      }
+    ],
+    "journal_ref": "Phys. Lett. B 884 (2027) 141210",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "686c203f82ad54cc",
@@ -903989,7 +904203,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "7c28b7fc28ae29b12063a866970b51d3eba9cfc453d6fcdbed7c3daafb4dc8c1"
+    "translation_source_hash": "7c28b7fc28ae29b12063a866970b51d3eba9cfc453d6fcdbed7c3daafb4dc8c1",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "63bbfd944af93228",
@@ -904241,7 +904456,17 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "ab1ef581b3767c6bb8734946eb5d0e1062ac4b1b09bf69f6f4665f6861b566ea"
+    "translation_source_hash": "ab1ef581b3767c6bb8734946eb5d0e1062ac4b1b09bf69f6f4665f6861b566ea",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.1038/s41586-026-10859-z",
+        "id_type": "doi"
+      }
+    ],
+    "journal_ref": "Nature 656, 590-594 (2026)",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "c060d787b1c2d354",
@@ -904312,7 +904537,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "3beb67c4139c2d059a5daaeb814e6cbedd7d4d7841fd17dd1998e4c76ce11e0b"
+    "translation_source_hash": "3beb67c4139c2d059a5daaeb814e6cbedd7d4d7841fd17dd1998e4c76ce11e0b",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "876f6d9260846e9f",
@@ -904386,7 +904612,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "afebde523b2a2ca5a35b3d1031b4575a6a49c30f42945340deecaebf3f9df20f"
+    "translation_source_hash": "afebde523b2a2ca5a35b3d1031b4575a6a49c30f42945340deecaebf3f9df20f",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "68f2bd70579d450b",
@@ -904478,7 +904705,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "d5550888518020879dd11b07a2f4f922c44b80541f796aef6d8d7451ac92ee13"
+    "translation_source_hash": "d5550888518020879dd11b07a2f4f922c44b80541f796aef6d8d7451ac92ee13",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "fe3d1561c64ace4c",
@@ -904619,7 +904847,17 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "a16cccea5dc2a4de6bd47a5e15d6d0dd0c991ba3c0cd62a1500d30089067a781"
+    "translation_source_hash": "a16cccea5dc2a4de6bd47a5e15d6d0dd0c991ba3c0cd62a1500d30089067a781",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00",
+    "publication_links": [
+      {
+        "relation": "is-preprint-of",
+        "id": "10.3847/2041-8213/ae8992",
+        "id_type": "doi"
+      }
+    ],
+    "journal_ref": "",
+    "publication_link_source": "arXiv API"
   },
   {
     "id": "230271c224b0c40a",
@@ -904715,7 +904953,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "c6cbb1a904260064c6489005c49bb76916c76ca6eacd70afa10a778a83ed2643"
+    "translation_source_hash": "c6cbb1a904260064c6489005c49bb76916c76ca6eacd70afa10a778a83ed2643",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "e715b72370a557fa",
@@ -904782,7 +905021,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "50081d7e9e18e17991894756b8a41bbfceda5329577193e920ed684208e5eef6"
+    "translation_source_hash": "50081d7e9e18e17991894756b8a41bbfceda5329577193e920ed684208e5eef6",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "9d72c73eb4ed8388",
@@ -905007,7 +905247,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "9eb3e7840740cd5c744c281ce94d1b0f04a193018354e9b9b1ccd9dcd55b17ad"
+    "translation_source_hash": "9eb3e7840740cd5c744c281ce94d1b0f04a193018354e9b9b1ccd9dcd55b17ad",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "c968b397a0b747cb",
@@ -905076,7 +905317,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "4e72a5400f3d0bcaa2838fe1d6982bfa07ead1fb4031677126754592650e3361"
+    "translation_source_hash": "4e72a5400f3d0bcaa2838fe1d6982bfa07ead1fb4031677126754592650e3361",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "181a87ddb0452202",
@@ -905167,7 +905409,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "b2e4d399b778a3fa01ec53b789a3fa439083cc45ecc03d4aea7ad8dfaea2b65e"
+    "translation_source_hash": "b2e4d399b778a3fa01ec53b789a3fa439083cc45ecc03d4aea7ad8dfaea2b65e",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "0386bfa1561fc5f8",
@@ -905223,7 +905466,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "ea092673e664c64ba02458b69b40b689b448c0606898f4fbacb9deeb940c7be6"
+    "translation_source_hash": "ea092673e664c64ba02458b69b40b689b448c0606898f4fbacb9deeb940c7be6",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "746817c55b37d5e6",
@@ -905285,7 +905529,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "f553e34fa768d3b23e8f72b6f004b1f8d8f48a8538d2c221ad594c3bb78a12ef"
+    "translation_source_hash": "f553e34fa768d3b23e8f72b6f004b1f8d8f48a8538d2c221ad594c3bb78a12ef",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "4fce72e797370e5f",
@@ -905344,7 +905589,8 @@
     "publisher": "",
     "publisher_url": "",
     "citation_metadata_checked": false,
-    "translation_source_hash": "f1f6a6c1c5c93af182c00113e0f1c245db2d7acb2b2d14bed76015d3d2054c20"
+    "translation_source_hash": "f1f6a6c1c5c93af182c00113e0f1c245db2d7acb2b2d14bed76015d3d2054c20",
+    "arxiv_publication_checked": "2026-12-27T01:09:16+00:00"
   },
   {
     "id": "88ab8562da00ca0a",
