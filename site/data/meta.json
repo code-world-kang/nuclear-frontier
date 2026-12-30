@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-29T04:17:45.412949+00:00",
+  "built_at": "2026-12-30T02:33:49.094357+00:00",
   "site": {
     "site_name": "小康康的物理世界",
     "site_subtitle": "核实验·核理论·核结构·团簇结构·核反应·核探测器",
@@ -573,11 +573,11 @@
     ]
   },
   "status": {
-    "started_at": "2026-12-29T04:06:33+00:00",
-    "last_success": "2026-12-29T04:14:52+00:00",
+    "started_at": "2026-12-30T02:22:50+00:00",
+    "last_success": "2026-12-30T02:30:54+00:00",
     "window": {
-      "from": "2026-12-15",
-      "to": "2026-12-29"
+      "from": "2026-12-16",
+      "to": "2026-12-30"
     },
     "source_results": [
       {
@@ -586,7 +586,7 @@
         "ok": true,
         "count": 80,
         "message": "",
-        "duration_ms": 408
+        "duration_ms": 330
       },
       {
         "name": "CERN News",
@@ -594,7 +594,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 1894
+        "duration_ms": 2184
       },
       {
         "name": "GSI/FAIR",
@@ -602,7 +602,7 @@
         "ok": false,
         "count": 0,
         "message": "The read operation timed out",
-        "duration_ms": 80645
+        "duration_ms": 81024
       },
       {
         "name": "IAEA",
@@ -610,23 +610,23 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 100
+        "duration_ms": 89
       },
       {
         "name": "Nature Machine Intelligence",
         "kind": "news",
-        "ok": false,
+        "ok": true,
         "count": 0,
-        "message": "HTTP Error 503: Backend is unhealthy",
-        "duration_ms": 4593
+        "message": "",
+        "duration_ms": 1192
       },
       {
         "name": "Nature Physics",
         "kind": "news",
-        "ok": false,
-        "count": 0,
-        "message": "HTTP Error 503: Backend is unhealthy",
-        "duration_ms": 4607
+        "ok": true,
+        "count": 8,
+        "message": "",
+        "duration_ms": 58
       },
       {
         "name": "上海应用物理所科研动态",
@@ -634,7 +634,7 @@
         "ok": true,
         "count": 2,
         "message": "",
-        "duration_ms": 6891
+        "duration_ms": 7041
       },
       {
         "name": "中国散裂中子源科研动态",
@@ -642,7 +642,7 @@
         "ok": false,
         "count": 0,
         "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
-        "duration_ms": 3063
+        "duration_ms": 4500
       },
       {
         "name": "北大核物理与核技术全国重点实验室",
@@ -650,7 +650,7 @@
         "ok": true,
         "count": 13,
         "message": "",
-        "duration_ms": 6455
+        "duration_ms": 7267
       },
       {
         "name": "强流重离子加速器 HIAF 动态",
@@ -658,7 +658,7 @@
         "ok": true,
         "count": 5,
         "message": "",
-        "duration_ms": 10505
+        "duration_ms": 8133
       },
       {
         "name": "近代物理所核物理动态",
@@ -666,7 +666,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 5134
+        "duration_ms": 3872
       },
       {
         "name": "高能物理所科研新闻",
@@ -674,7 +674,7 @@
         "ok": true,
         "count": 5,
         "message": "",
-        "duration_ms": 9988
+        "duration_ms": 7180
       },
       {
         "name": "Argonne ATLAS PAC",
@@ -682,7 +682,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 203
+        "duration_ms": 363
       },
       {
         "name": "DFG Funding Opportunities",
@@ -690,7 +690,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 1317
+        "duration_ms": 1978
       },
       {
         "name": "DOE Office of Science",
@@ -698,7 +698,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 657
+        "duration_ms": 1401
       },
       {
         "name": "European Research Council",
@@ -706,7 +706,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 384
+        "duration_ms": 402
       },
       {
         "name": "FRIB Calls",
@@ -714,7 +714,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 652
+        "duration_ms": 850
       },
       {
         "name": "GANIL-SPIRAL2 Users",
@@ -722,7 +722,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2807
+        "duration_ms": 3882
       },
       {
         "name": "GSI/FAIR G-PAC",
@@ -730,7 +730,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 835
+        "duration_ms": 1314
       },
       {
         "name": "HIRFL 通知公告",
@@ -738,7 +738,7 @@
         "ok": true,
         "count": 7,
         "message": "",
-        "duration_ms": 9499
+        "duration_ms": 7548
       },
       {
         "name": "IAEA Meetings and Events",
@@ -746,7 +746,7 @@
         "ok": false,
         "count": 0,
         "message": "HTTP Error 403: Forbidden",
-        "duration_ms": 32
+        "duration_ms": 57
       },
       {
         "name": "IEEE NSS/MIC/RTSD",
@@ -754,7 +754,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 828
+        "duration_ms": 373
       },
       {
         "name": "J-PARC User Office",
@@ -762,7 +762,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 2592
+        "duration_ms": 1494
       },
       {
         "name": "JSPS Fellowships",
@@ -770,7 +770,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 245
+        "duration_ms": 189
       },
       {
         "name": "NUSYS 青年核物理学校",
@@ -778,7 +778,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 4673
+        "duration_ms": 3252
       },
       {
         "name": "RIBLL合作组公开通知",
@@ -786,7 +786,7 @@
         "ok": true,
         "count": 7,
         "message": "",
-        "duration_ms": 7806
+        "duration_ms": 5451
       },
       {
         "name": "TRIUMF Experimenter Portal",
@@ -794,7 +794,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 575
+        "duration_ms": 1489
       },
       {
         "name": "UKRI Opportunities",
@@ -802,7 +802,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 1013
+        "duration_ms": 1343
       },
       {
         "name": "上海光源 SSRF",
@@ -810,7 +810,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2295
+        "duration_ms": 1885
       },
       {
         "name": "上海市科委",
@@ -818,7 +818,7 @@
         "ok": true,
         "count": 16,
         "message": "",
-        "duration_ms": 3036
+        "duration_ms": 2308
       },
       {
         "name": "上海应用物理所通知公告",
@@ -826,7 +826,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 4417
+        "duration_ms": 5698
       },
       {
         "name": "中国博士后科学基金会",
@@ -834,7 +834,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 1446
+        "duration_ms": 1568
       },
       {
         "name": "中国散裂中子源 CSNS",
@@ -842,7 +842,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 1610
+        "duration_ms": 1532
       },
       {
         "name": "中国核学会会议（官方承办单位）",
@@ -850,7 +850,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2309
+        "duration_ms": 2463
       },
       {
         "name": "中国物理学会会议",
@@ -858,7 +858,7 @@
         "ok": true,
         "count": 8,
         "message": "",
-        "duration_ms": 4125
+        "duration_ms": 2916
       },
       {
         "name": "中国科大粒子与核物理 Indico",
@@ -866,7 +866,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 4924
+        "duration_ms": 4117
       },
       {
         "name": "中国科学院人才与教育",
@@ -874,7 +874,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2027
+        "duration_ms": 1516
       },
       {
         "name": "中国科学院通知公告",
@@ -882,7 +882,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 3066
+        "duration_ms": 2266
       },
       {
         "name": "全国先进气体探测器 Indico",
@@ -890,7 +890,7 @@
         "ok": true,
         "count": 2,
         "message": "",
-        "duration_ms": 2172
+        "duration_ms": 1531
       },
       {
         "name": "全国核结构大会",
@@ -898,7 +898,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 2997
+        "duration_ms": 2429
       },
       {
         "name": "北京同步辐射装置通知公告",
@@ -906,7 +906,7 @@
         "ok": true,
         "count": 15,
         "message": "",
-        "duration_ms": 7393
+        "duration_ms": 5770
       },
       {
         "name": "北京大学 Indico 核物理会议",
@@ -914,7 +914,7 @@
         "ok": true,
         "count": 5,
         "message": "",
-        "duration_ms": 6328
+        "duration_ms": 4312
       },
       {
         "name": "北京市科委",
@@ -922,7 +922,7 @@
         "ok": true,
         "count": 9,
         "message": "",
-        "duration_ms": 4279
+        "duration_ms": 6174
       },
       {
         "name": "国家留学基金委 CSC",
@@ -930,7 +930,7 @@
         "ok": false,
         "count": 0,
         "message": "HTTP Error 412: Precondition Failed",
-        "duration_ms": 1446
+        "duration_ms": 2053
       },
       {
         "name": "国家自然科学基金委数理科学部",
@@ -938,7 +938,7 @@
         "ok": true,
         "count": 18,
         "message": "",
-        "duration_ms": 4679
+        "duration_ms": 4137
       },
       {
         "name": "国家自然科学基金委项目指南",
@@ -946,7 +946,7 @@
         "ok": true,
         "count": 18,
         "message": "",
-        "duration_ms": 3432
+        "duration_ms": 2424
       },
       {
         "name": "复旦大学核物理 Indico",
@@ -954,7 +954,7 @@
         "ok": true,
         "count": 7,
         "message": "",
-        "duration_ms": 4957
+        "duration_ms": 6781
       },
       {
         "name": "安徽省科技厅",
@@ -962,7 +962,7 @@
         "ok": false,
         "count": 0,
         "message": "HTTP Error 403: Forbidden",
-        "duration_ms": 1694
+        "duration_ms": 6206
       },
       {
         "name": "广东省科技厅",
@@ -970,7 +970,7 @@
         "ok": true,
         "count": 2,
         "message": "",
-        "duration_ms": 4178
+        "duration_ms": 3189
       },
       {
         "name": "核物理与核技术全国重点实验室会议",
@@ -978,7 +978,7 @@
         "ok": true,
         "count": 6,
         "message": "",
-        "duration_ms": 6411
+        "duration_ms": 5648
       },
       {
         "name": "核电子学与核探测技术分会",
@@ -986,7 +986,7 @@
         "ok": false,
         "count": 0,
         "message": "HTTP Error 403: Forbidden",
-        "duration_ms": 1759
+        "duration_ms": 1294
       },
       {
         "name": "江苏省科技厅",
@@ -994,7 +994,7 @@
         "ok": true,
         "count": 6,
         "message": "",
-        "duration_ms": 3350
+        "duration_ms": 5426
       },
       {
         "name": "浙江省科技厅",
@@ -1002,7 +1002,7 @@
         "ok": false,
         "count": 0,
         "message": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "duration_ms": 52832
+        "duration_ms": 52656
       },
       {
         "name": "湖北省科技厅",
@@ -1010,7 +1010,7 @@
         "ok": true,
         "count": 3,
         "message": "",
-        "duration_ms": 3342
+        "duration_ms": 2402
       },
       {
         "name": "湖南省科技厅",
@@ -1018,7 +1018,7 @@
         "ok": false,
         "count": 0,
         "message": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>",
-        "duration_ms": 3076
+        "duration_ms": 9570
       },
       {
         "name": "甘肃省科技厅",
@@ -1026,7 +1026,7 @@
         "ok": false,
         "count": 0,
         "message": "HTTP Error 412: Precondition Failed",
-        "duration_ms": 2298
+        "duration_ms": 1983
       },
       {
         "name": "科技部国家科技管理信息系统",
@@ -1034,7 +1034,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2239
+        "duration_ms": 1671
       },
       {
         "name": "近代物理所 Indico",
@@ -1042,7 +1042,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2212
+        "duration_ms": 1813
       },
       {
         "name": "近代物理所 Indico 全量",
@@ -1050,7 +1050,7 @@
         "ok": false,
         "count": 0,
         "message": "HTTP Error 403: Forbidden",
-        "duration_ms": 1393
+        "duration_ms": 1613
       },
       {
         "name": "近代物理所学术活动",
@@ -1058,7 +1058,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 4542
+        "duration_ms": 5956
       },
       {
         "name": "近代物理所通知公告",
@@ -1066,7 +1066,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2540
+        "duration_ms": 2148
       },
       {
         "name": "陕西省科技厅",
@@ -1074,15 +1074,15 @@
         "ok": false,
         "count": 0,
         "message": "<urlopen error [Errno 101] Network is unreachable>",
-        "duration_ms": 52017
+        "duration_ms": 52052
       },
       {
         "name": "高能所 Indico",
         "kind": "notice",
         "ok": true,
-        "count": 3,
+        "count": 2,
         "message": "",
-        "duration_ms": 3692
+        "duration_ms": 2279
       },
       {
         "name": "高能所 Indico 核物理全量",
@@ -1090,7 +1090,7 @@
         "ok": true,
         "count": 5,
         "message": "",
-        "duration_ms": 6024
+        "duration_ms": 5634
       },
       {
         "name": "Annals of Nuclear Energy",
@@ -1098,15 +1098,15 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2759
+        "duration_ms": 7878
       },
       {
         "name": "Annual Review of Nuclear and Particle Science",
         "kind": "paper",
-        "ok": false,
+        "ok": true,
         "count": 0,
-        "message": "HTTP Error 429: Too Many Requests",
-        "duration_ms": 7598
+        "message": "",
+        "duration_ms": 6823
       },
       {
         "name": "Applied Radiation and Isotopes",
@@ -1114,7 +1114,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 15609
+        "duration_ms": 11160
       },
       {
         "name": "Astronomy and Astrophysics",
@@ -1122,7 +1122,7 @@
         "ok": true,
         "count": 9,
         "message": "",
-        "duration_ms": 10259
+        "duration_ms": 76351
       },
       {
         "name": "Atomic Data and Nuclear Data Tables",
@@ -1130,7 +1130,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 31724
+        "duration_ms": 97010
       },
       {
         "name": "Chinese Physics C",
@@ -1138,7 +1138,7 @@
         "ok": true,
         "count": 11,
         "message": "",
-        "duration_ms": 22929
+        "duration_ms": 27919
       },
       {
         "name": "Communications Physics",
@@ -1146,7 +1146,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 8546
+        "duration_ms": 8153
       },
       {
         "name": "Fusion Engineering and Design",
@@ -1154,7 +1154,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 85977
+        "duration_ms": 5663
       },
       {
         "name": "IEEE Transactions on Nuclear Science",
@@ -1162,15 +1162,15 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 51990
+        "duration_ms": 4872
       },
       {
         "name": "International Journal of Modern Physics E",
         "kind": "paper",
         "ok": true,
-        "count": 8,
+        "count": 9,
         "message": "",
-        "duration_ms": 17265
+        "duration_ms": 70233
       },
       {
         "name": "Journal of Instrumentation",
@@ -1178,15 +1178,15 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 11621
+        "duration_ms": 2796
       },
       {
         "name": "Journal of Physics G",
         "kind": "paper",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "message": "",
-        "duration_ms": 23039
+        "duration_ms": 30188
       },
       {
         "name": "Machine Learning Science and Technology",
@@ -1194,7 +1194,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 4831
+        "duration_ms": 133530
       },
       {
         "name": "Monthly Notices of the Royal Astronomical Society",
@@ -1202,7 +1202,7 @@
         "ok": true,
         "count": 3,
         "message": "",
-        "duration_ms": 26617
+        "duration_ms": 13585
       },
       {
         "name": "Nature",
@@ -1210,7 +1210,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 10013
+        "duration_ms": 20600
       },
       {
         "name": "Nature Astronomy",
@@ -1218,7 +1218,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 25180
+        "duration_ms": 44161
       },
       {
         "name": "Nature Communications",
@@ -1226,7 +1226,7 @@
         "ok": false,
         "count": 0,
         "message": "HTTP Error 429: Too Many Requests",
-        "duration_ms": 21590
+        "duration_ms": 7998
       },
       {
         "name": "Nature Computational Science",
@@ -1234,7 +1234,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 7109
+        "duration_ms": 8329
       },
       {
         "name": "Nature Materials",
@@ -1242,7 +1242,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 24337
+        "duration_ms": 47455
       },
       {
         "name": "Nature Photonics",
@@ -1250,7 +1250,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 38985
+        "duration_ms": 23018
       },
       {
         "name": "Nature Physics",
@@ -1258,7 +1258,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 59765
+        "duration_ms": 21937
       },
       {
         "name": "Nuclear Data Sheets",
@@ -1266,23 +1266,23 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 144792
+        "duration_ms": 77465
       },
       {
         "name": "Nuclear Fusion",
         "kind": "paper",
         "ok": true,
-        "count": 50,
+        "count": 34,
         "message": "",
-        "duration_ms": 25127
+        "duration_ms": 28116
       },
       {
         "name": "Nuclear Instruments and Methods in Physics Research A",
         "kind": "paper",
-        "ok": true,
+        "ok": false,
         "count": 0,
-        "message": "",
-        "duration_ms": 30094
+        "message": "HTTP Error 429: Too Many Requests",
+        "duration_ms": 29025
       },
       {
         "name": "Nuclear Instruments and Methods in Physics Research B",
@@ -1290,15 +1290,15 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 5787
+        "duration_ms": 8422
       },
       {
         "name": "Nuclear Physics A",
         "kind": "paper",
-        "ok": false,
+        "ok": true,
         "count": 0,
-        "message": "HTTP Error 429: Too Many Requests",
-        "duration_ms": 32184
+        "message": "",
+        "duration_ms": 16552
       },
       {
         "name": "Nuclear Physics B",
@@ -1306,7 +1306,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 10811
+        "duration_ms": 14847
       },
       {
         "name": "Nuclear Science and Techniques",
@@ -1314,31 +1314,31 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 4219
+        "duration_ms": 2985
       },
       {
         "name": "Physical Review Accelerators and Beams",
         "kind": "paper",
-        "ok": true,
-        "count": 25,
-        "message": "",
-        "duration_ms": 7733
+        "ok": false,
+        "count": 0,
+        "message": "HTTP Error 429: Too Many Requests",
+        "duration_ms": 8092
       },
       {
         "name": "Physical Review C",
         "kind": "paper",
-        "ok": false,
-        "count": 0,
-        "message": "HTTP Error 429: Too Many Requests",
-        "duration_ms": 7730
+        "ok": true,
+        "count": 62,
+        "message": "",
+        "duration_ms": 16166
       },
       {
         "name": "Physical Review D",
         "kind": "paper",
         "ok": true,
-        "count": 23,
+        "count": 22,
         "message": "",
-        "duration_ms": 49354
+        "duration_ms": 28963
       },
       {
         "name": "Physical Review E",
@@ -1346,15 +1346,15 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 9371
+        "duration_ms": 24720
       },
       {
         "name": "Physical Review Letters",
         "kind": "paper",
         "ok": true,
-        "count": 12,
+        "count": 13,
         "message": "",
-        "duration_ms": 43847
+        "duration_ms": 49003
       },
       {
         "name": "Physical Review Research",
@@ -1362,7 +1362,7 @@
         "ok": true,
         "count": 4,
         "message": "",
-        "duration_ms": 5310
+        "duration_ms": 19492
       },
       {
         "name": "Physics Letters B",
@@ -1370,15 +1370,15 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 9699
+        "duration_ms": 31639
       },
       {
         "name": "Physics of Plasmas",
         "kind": "paper",
-        "ok": true,
+        "ok": false,
         "count": 0,
-        "message": "",
-        "duration_ms": 54397
+        "message": "HTTP Error 429: Too Many Requests",
+        "duration_ms": 69628
       },
       {
         "name": "Plasma Physics and Controlled Fusion",
@@ -1386,15 +1386,15 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 11756
+        "duration_ms": 6433
       },
       {
         "name": "Progress in Particle and Nuclear Physics",
         "kind": "paper",
-        "ok": false,
+        "ok": true,
         "count": 0,
-        "message": "HTTP Error 429: Too Many Requests",
-        "duration_ms": 87602
+        "message": "",
+        "duration_ms": 2758
       },
       {
         "name": "Progress of Theoretical and Experimental Physics",
@@ -1402,7 +1402,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 23356
+        "duration_ms": 15283
       },
       {
         "name": "Radiation Measurements",
@@ -1410,15 +1410,15 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 12391
+        "duration_ms": 50934
       },
       {
         "name": "Radiation Physics and Chemistry",
         "kind": "paper",
-        "ok": false,
+        "ok": true,
         "count": 0,
-        "message": "HTTP Error 429: Too Many Requests",
-        "duration_ms": 7638
+        "message": "",
+        "duration_ms": 5507
       },
       {
         "name": "Review of Scientific Instruments",
@@ -1426,7 +1426,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 42721
+        "duration_ms": 9127
       },
       {
         "name": "Reviews of Modern Physics",
@@ -1434,7 +1434,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 49387
+        "duration_ms": 7778
       },
       {
         "name": "Science",
@@ -1442,7 +1442,7 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 4806
+        "duration_ms": 14118
       },
       {
         "name": "Science Advances",
@@ -1450,7 +1450,7 @@
         "ok": true,
         "count": 3,
         "message": "",
-        "duration_ms": 21961
+        "duration_ms": 14423
       },
       {
         "name": "Science Bulletin",
@@ -1458,15 +1458,15 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 20924
+        "duration_ms": 50593
       },
       {
         "name": "The Astrophysical Journal",
         "kind": "paper",
         "ok": true,
-        "count": 19,
+        "count": 17,
         "message": "",
-        "duration_ms": 27920
+        "duration_ms": 9235
       },
       {
         "name": "The European Physical Journal A",
@@ -1474,103 +1474,103 @@
         "ok": true,
         "count": 1,
         "message": "",
-        "duration_ms": 4649
+        "duration_ms": 4511
       },
       {
         "name": "arXiv astro-ph.HE",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 14,
         "message": "",
-        "duration_ms": 6265
+        "duration_ms": 6269
       },
       {
         "name": "arXiv astro-ph.SR",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 6,
         "message": "",
-        "duration_ms": 8223
+        "duration_ms": 6892
       },
       {
         "name": "arXiv cs.AI",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "message": "",
-        "duration_ms": 11277
+        "duration_ms": 11358
       },
       {
         "name": "arXiv cs.LG",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "message": "",
-        "duration_ms": 13927
+        "duration_ms": 13655
       },
       {
         "name": "arXiv hep-ex",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 13,
         "message": "",
-        "duration_ms": 3886
+        "duration_ms": 4785
       },
       {
         "name": "arXiv hep-lat",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "message": "",
-        "duration_ms": 15660
+        "duration_ms": 12735
       },
       {
         "name": "arXiv hep-ph",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 16,
         "message": "",
-        "duration_ms": 6254
+        "duration_ms": 6777
       },
       {
         "name": "arXiv nucl-ex",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 19,
         "message": "",
-        "duration_ms": 137
+        "duration_ms": 233
       },
       {
         "name": "arXiv nucl-th",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 44,
         "message": "",
-        "duration_ms": 3128
+        "duration_ms": 3311
       },
       {
         "name": "arXiv physics.acc-ph",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 9,
         "message": "",
-        "duration_ms": 15635
+        "duration_ms": 12578
       },
       {
         "name": "arXiv physics.ins-det",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 19,
         "message": "",
-        "duration_ms": 9392
+        "duration_ms": 8871
       },
       {
         "name": "arXiv physics.plasm-ph",
         "kind": "paper",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "message": "",
-        "duration_ms": 9387
+        "duration_ms": 9201
       },
       {
         "name": "npj Quantum Information",
@@ -1578,7 +1578,7 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 11152
+        "duration_ms": 7631
       },
       {
         "name": "科学通报",
@@ -1586,30 +1586,30 @@
         "ok": true,
         "count": 0,
         "message": "",
-        "duration_ms": 2750
+        "duration_ms": 31886
       }
     ],
     "counts": {
-      "papers": 8749,
+      "papers": 8838,
       "news": 514,
-      "notices": 513,
+      "notices": 514,
       "featured": 80
     },
     "new_counts": {
-      "papers": 8,
+      "papers": 90,
       "news": 0,
-      "notices": 6
+      "notices": 4
     },
-    "publication_updates": 2,
+    "publication_updates": 0,
     "arxiv_publication_enrichment": {
       "attempted": 120,
-      "linked": 14,
+      "linked": 11,
       "failed": 0
     },
     "fetched_counts": {
-      "papers": 175,
-      "news": 106,
-      "notices": 143
+      "papers": 340,
+      "news": 114,
+      "notices": 142
     },
     "figure_enrichment": {
       "checked": 0,
@@ -1617,39 +1617,39 @@
       "no_figures": 0,
       "failed": 0,
       "deferred": 0,
-      "skipped": 3142
+      "skipped": 3182
     },
     "publisher_abstract_enrichment": {
       "checked": 30,
       "enriched": 0,
       "from_metadata": 0,
       "from_citation": 0,
-      "not_found": 9,
-      "blocked": 12,
-      "failed": 9,
-      "deferred": 395,
-      "remaining": 395
+      "not_found": 22,
+      "blocked": 8,
+      "failed": 0,
+      "deferred": 373,
+      "remaining": 373
     },
     "openalex_abstract_enrichment": {
-      "checked": 1,
+      "checked": 0,
       "enriched": 0,
-      "not_found": 1,
+      "not_found": 0,
       "failed_batches": 0,
       "deferred": 0,
       "remaining": 0
     },
     "semantic_scholar_abstract_enrichment": {
+      "checked": 4,
+      "enriched": 0,
+      "not_found": 4,
+      "failed_batches": 0,
+      "deferred": 0,
+      "remaining": 0
+    },
+    "abstract_enrichment": {
       "checked": 0,
       "enriched": 0,
       "not_found": 0,
-      "failed_batches": 1,
-      "deferred": 0,
-      "remaining": 4
-    },
-    "abstract_enrichment": {
-      "checked": 1,
-      "enriched": 0,
-      "not_found": 1,
       "failed_batches": 0,
       "remaining": 0
     },
@@ -1658,27 +1658,27 @@
       "updated": 3
     },
     "notice_detail_enrichment": {
-      "attempted": 57,
-      "updated": 46
+      "attempted": 56,
+      "updated": 45
     },
     "paper_identity": {
-      "linked_versions": 302,
-      "alias_ids": 363
+      "linked_versions": 305,
+      "alias_ids": 366
     }
   },
   "insights": {
-    "latest_day": "2026-12-29",
-    "latest_count": 2,
-    "journal_count": 5047,
-    "preprint_count": 3702,
+    "latest_day": "2026-12-30",
+    "latest_count": 1,
+    "journal_count": 5050,
+    "preprint_count": 3788,
     "source_counts": [
       {
         "name": "arXiv nucl-th",
-        "count": 1044
+        "count": 1074
       },
       {
         "name": "arXiv physics.ins-det",
-        "count": 820
+        "count": 838
       },
       {
         "name": "Physical Review C",
@@ -1690,11 +1690,11 @@
       },
       {
         "name": "arXiv astro-ph.HE",
-        "count": 489
+        "count": 498
       },
       {
         "name": "arXiv hep-ph",
-        "count": 460
+        "count": 470
       },
       {
         "name": "Nuclear Fusion",
@@ -1710,7 +1710,7 @@
       },
       {
         "name": "arXiv physics.acc-ph",
-        "count": 287
+        "count": 295
       },
       {
         "name": "Fusion Engineering and Design",
@@ -1730,7 +1730,7 @@
       },
       {
         "name": "arXiv astro-ph.SR",
-        "count": 180
+        "count": 185
       },
       {
         "name": "Chinese Physics C",
@@ -1742,7 +1742,7 @@
       },
       {
         "name": "Astronomy and Astrophysics",
-        "count": 161
+        "count": 162
       },
       {
         "name": "Physical Review Accelerators and Beams",
@@ -1750,7 +1750,7 @@
       },
       {
         "name": "Physical Review Letters",
-        "count": 128
+        "count": 130
       },
       {
         "name": "Journal of Instrumentation",
@@ -1758,7 +1758,7 @@
       },
       {
         "name": "arXiv hep-ex",
-        "count": 107
+        "count": 109
       },
       {
         "name": "Plasma Physics and Controlled Fusion",
@@ -1789,12 +1789,12 @@
         "count": 79
       },
       {
-        "name": "Nature Communications",
+        "name": "arXiv physics.plasm-ph",
         "count": 67
       },
       {
-        "name": "arXiv physics.plasm-ph",
-        "count": 65
+        "name": "Nature Communications",
+        "count": 67
       },
       {
         "name": "Journal of Physics G",
@@ -1809,15 +1809,15 @@
         "count": 48
       },
       {
+        "name": "arXiv hep-lat",
+        "count": 46
+      },
+      {
         "name": "Physics of Plasmas",
         "count": 46
       },
       {
         "name": "International Journal of Modern Physics E",
-        "count": 45
-      },
-      {
-        "name": "arXiv hep-lat",
         "count": 45
       },
       {
@@ -1845,12 +1845,12 @@
         "count": 16
       },
       {
-        "name": "Progress of Theoretical and Experimental Physics",
+        "name": "arXiv cs.LG",
         "count": 14
       },
       {
-        "name": "arXiv cs.LG",
-        "count": 13
+        "name": "Progress of Theoretical and Experimental Physics",
+        "count": 14
       },
       {
         "name": "Annual Review of Nuclear and Particle Science",
@@ -1898,31 +1898,35 @@
       }
     ],
     "category_counts": {
-      "nuclear-astrophysics": 1341,
-      "frontiers": 1408,
-      "nuclear-reactions": 851,
-      "high-energy-nuclear": 876,
-      "nuclear-structure": 566,
-      "particle-cross": 1146,
-      "ai-science": 486,
-      "accelerators": 1092,
-      "theoretical-nuclear": 1473,
-      "nuclear-decay": 261,
-      "nuclear-clusters": 38,
+      "nuclear-reactions": 860,
+      "nuclear-astrophysics": 1349,
+      "detectors-daq": 1972,
+      "particle-cross": 1160,
+      "nuclear-structure": 574,
+      "theoretical-nuclear": 1505,
+      "high-energy-nuclear": 895,
+      "accelerators": 1102,
+      "nuclear-decay": 263,
+      "nuclear-data-applications": 639,
       "experimental-nuclear": 236,
-      "detectors-daq": 1952,
-      "fusion": 977,
-      "nuclear-general": 737,
-      "nuclear-data-applications": 636
+      "fusion": 979,
+      "nuclear-general": 741,
+      "ai-science": 490,
+      "frontiers": 1419,
+      "nuclear-clusters": 38
     },
     "daily_counts": [
       {
+        "date": "2026-12-30",
+        "count": 1
+      },
+      {
         "date": "2026-12-29",
-        "count": 2
+        "count": 109
       },
       {
         "date": "2026-12-28",
-        "count": 11
+        "count": 19
       },
       {
         "date": "2026-12-26",
@@ -1930,11 +1934,11 @@
       },
       {
         "date": "2026-12-25",
-        "count": 50
+        "count": 48
       },
       {
         "date": "2026-12-24",
-        "count": 69
+        "count": 68
       },
       {
         "date": "2026-12-23",
@@ -1962,11 +1966,11 @@
       },
       {
         "date": "2026-12-16",
-        "count": 85
+        "count": 84
       },
       {
         "date": "2026-12-15",
-        "count": 128
+        "count": 127
       },
       {
         "date": "2026-12-14",
@@ -1994,7 +1998,7 @@
       },
       {
         "date": "2026-12-08",
-        "count": 39
+        "count": 38
       },
       {
         "date": "2026-12-07",
@@ -2002,15 +2006,15 @@
       },
       {
         "date": "2026-12-04",
-        "count": 92
+        "count": 91
       },
       {
         "date": "2026-12-03",
-        "count": 80
+        "count": 77
       },
       {
         "date": "2026-12-02",
-        "count": 105
+        "count": 100
       },
       {
         "date": "2026-12-01",
@@ -2031,70 +2035,67 @@
       {
         "date": "2026-11-26",
         "count": 56
-      },
-      {
-        "date": "2026-11-25",
-        "count": 65
       }
     ]
   },
   "paper_library": {
-    "total": 93172,
-    "complete": 39342,
-    "translated": 39341,
+    "total": 93261,
+    "complete": 39327,
+    "translated": 39326,
     "native": 1,
-    "pending": 53830,
+    "pending": 53934,
     "published_counts": {
-      "2026-12-29": 2,
-      "2026-12-28": 11,
+      "2026-12-30": 1,
+      "2026-12-29": 109,
+      "2026-12-28": 19,
       "2026-12-26": 2,
-      "2026-12-25": 50,
-      "2026-12-24": 69,
+      "2026-12-25": 48,
+      "2026-12-24": 68,
       "2026-12-23": 73,
       "2026-12-22": 135,
       "2026-12-21": 87,
       "2026-12-19": 2,
       "2026-12-18": 69,
       "2026-12-17": 86,
-      "2026-12-16": 85,
-      "2026-12-15": 128,
+      "2026-12-16": 84,
+      "2026-12-15": 127,
       "2026-12-14": 65,
       "2026-12-13": 1,
       "2026-12-12": 4,
       "2026-12-11": 71,
       "2026-12-10": 81,
       "2026-12-09": 87,
-      "2026-12-08": 39,
+      "2026-12-08": 38,
       "2026-12-07": 41,
-      "2026-12-04": 92,
-      "2026-12-03": 80,
-      "2026-12-02": 105,
+      "2026-12-04": 91,
+      "2026-12-03": 77,
+      "2026-12-02": 100,
       "2026-12-01": 664,
       "2026-11-30": 23,
       "2026-11-29": 1,
       "2026-11-27": 11,
       "2026-11-26": 56,
       "2026-11-25": 65,
-      "2026-11-24": 111,
+      "2026-11-24": 109,
       "2026-11-23": 17,
       "2026-11-21": 5,
       "2026-11-20": 63,
-      "2026-11-19": 64,
+      "2026-11-19": 63,
       "2026-11-18": 72,
       "2026-11-17": 95,
       "2026-11-16": 76,
       "2026-11-15": 1,
       "2026-11-14": 2,
-      "2026-11-13": 102,
+      "2026-11-13": 101,
       "2026-11-12": 22,
       "2026-11-11": 67,
       "2026-11-10": 88,
       "2026-11-09": 53,
       "2026-11-07": 2,
-      "2026-11-06": 31,
+      "2026-11-06": 30,
       "2026-11-05": 61,
       "2026-11-04": 82,
-      "2026-11-03": 108,
+      "2026-11-03": 106,
       "2026-11-02": 65,
       "2026-11-01": 410,
       "2026-10-31": 3,
@@ -2146,7 +2147,7 @@
       "2026-09-12": 17,
       "2026-09-11": 39,
       "2026-09-10": 59,
-      "2026-09-09": 114,
+      "2026-09-09": 113,
       "2026-09-08": 58,
       "2026-09-07": 36,
       "2026-09-05": 2,
@@ -2156,17 +2157,17 @@
       "2026-09-01": 496,
       "2026-08-31": 59,
       "2026-08-29": 3,
-      "2026-08-28": 40,
+      "2026-08-28": 39,
       "2026-08-27": 12,
-      "2026-08-26": 49,
+      "2026-08-26": 48,
       "2026-08-25": 67,
-      "2026-08-24": 43,
+      "2026-08-24": 42,
       "2026-08-22": 3,
       "2026-08-21": 31,
       "2026-08-20": 36,
       "2026-08-19": 13,
       "2026-08-18": 43,
-      "2026-08-17": 37,
+      "2026-08-17": 36,
       "2026-08-14": 40,
       "2026-08-13": 46,
       "2026-08-12": 59,
@@ -8518,22 +8519,22 @@
       "2001-01-01": 248
     },
     "category_counts": {
-      "nuclear-astrophysics": 2740,
-      "frontiers": 4293,
-      "nuclear-reactions": 4627,
-      "high-energy-nuclear": 4432,
-      "particle-cross": 8438,
-      "nuclear-structure": 2075,
-      "ai-science": 975,
-      "accelerators": 3984,
-      "theoretical-nuclear": 3057,
-      "nuclear-decay": 1101,
-      "nuclear-clusters": 122,
+      "nuclear-astrophysics": 2748,
+      "nuclear-reactions": 4636,
+      "particle-cross": 8452,
+      "detectors-daq": 35684,
+      "nuclear-structure": 2083,
+      "theoretical-nuclear": 3089,
+      "high-energy-nuclear": 4451,
+      "accelerators": 3994,
+      "nuclear-data-applications": 1039,
+      "nuclear-decay": 1103,
       "experimental-nuclear": 436,
-      "detectors-daq": 35664,
-      "fusion": 9962,
-      "nuclear-general": 28144,
-      "nuclear-data-applications": 1036
+      "fusion": 9964,
+      "nuclear-general": 28148,
+      "ai-science": 979,
+      "frontiers": 4304,
+      "nuclear-clusters": 122
     }
   },
   "translation_service": {
@@ -8542,51 +8543,30 @@
       "model": "gpt-5.6-sol",
       "automatic": true,
       "workers": 10,
-      "scope": "papers",
+      "scope": "all",
       "content_validation": "disabled",
-      "started_at": "2026-12-28T14:43:30.255858+00:00",
-      "attempted": 60,
-      "completed": 20,
-      "failed": 40,
-      "deferred": 40,
+      "started_at": "2026-12-29T14:32:45.071922+00:00",
+      "attempted": 11,
+      "completed": 0,
+      "failed": 11,
+      "deferred": 0,
       "errors": {
-        "模型报告执行失败": 40
+        "模型调用失败：RuntimeError": 11
       },
-      "finished_at": "2026-12-28T14:45:45.076979+00:00",
-      "elapsed_seconds": 134.71,
-      "pending": 53955,
-      "pending_papers": 53819,
-      "service_status": "partial",
+      "finished_at": "2026-12-29T14:32:52.979819+00:00",
+      "elapsed_seconds": 7.91,
+      "pending": 53966,
+      "pending_papers": 53830,
+      "service_status": "failed",
       "execution_location": "local",
-      "published_ids": [
-        "06c854b77e27e4e5",
-        "81b5cff3c627da7f",
-        "58400dd5a7103c19",
-        "4308e762d60df2af",
-        "66e6d382e4a029ac",
-        "83b4b1e0d3d06b9e",
-        "72962c6858e47dbe",
-        "eac7c38045edff27",
-        "57d5f4e6420be551",
-        "01ec9eb76e9a55e3",
-        "f1bb67f9aa2356b5",
-        "db79ae99fc48eadb",
-        "66c9dd4720b74f2b",
-        "65d169d1679961ee",
-        "e31a92535719582c",
-        "c057a9099b42f6c5",
-        "98d23535bf9e5b83",
-        "93066169a6d21693",
-        "e75e4b9b8b980c72",
-        "b671fe0a94589197"
-      ],
+      "published_ids": [],
       "skipped_already_translated": 0,
       "deferred_source_changed": 0,
-      "publication_started_at": "2026-12-28T14:46:11.350869+00:00"
+      "publication_started_at": "2026-12-29T14:33:20.588191+00:00"
     },
     "service_status": "local_scheduled",
-    "pending": 53966,
-    "generated_at": "2026-12-29T04:16:01.880725+00:00",
+    "pending": 54070,
+    "generated_at": "2026-12-30T02:32:04.949331+00:00",
     "model": "gpt-5.6-sol",
     "worker": {
       "backend": "codex_cli",
