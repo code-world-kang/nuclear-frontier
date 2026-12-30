@@ -5,22 +5,22 @@
   "workers": 10,
   "scope": "all",
   "content_validation": "disabled",
-  "started_at": "2026-12-29T14:32:45.071922+00:00",
-  "attempted": 11,
+  "started_at": "2026-12-30T14:28:18.231833+00:00",
+  "attempted": 40,
   "completed": 0,
-  "failed": 11,
-  "deferred": 0,
+  "failed": 40,
+  "deferred": 60,
   "errors": {
-    "模型调用失败：RuntimeError": 11
+    "模型调用失败：RuntimeError": 40
   },
-  "finished_at": "2026-12-29T14:32:52.979819+00:00",
-  "elapsed_seconds": 7.91,
-  "pending": 53966,
-  "pending_papers": 53830,
+  "finished_at": "2026-12-30T14:29:28.972402+00:00",
+  "elapsed_seconds": 70.74,
+  "pending": 54070,
+  "pending_papers": 53934,
   "service_status": "failed",
   "execution_location": "local",
   "published_ids": [],
   "skipped_already_translated": 0,
   "deferred_source_changed": 0,
-  "publication_started_at": "2026-12-29T14:33:20.588191+00:00"
+  "publication_started_at": "2026-12-30T14:29:52.446875+00:00"
 }
