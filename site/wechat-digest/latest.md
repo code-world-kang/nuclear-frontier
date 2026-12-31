@@ -1,33 +1,21 @@
-# 小康康的物理世界 · 2026-12-28 科研简报
+# 小康康的物理世界 · 2026-12-31 科研简报
 
->今日精选 8 篇论文、4 条新闻、6 条通知；其中 7/18 条已有中文内容。
+>今日精选 4 篇论文、4 条新闻、6 条通知；其中 0/14 条已有中文内容。
 
 ## 今日重点论文
 
-1. **[与 229Th 同步的核钟](https://doi.org/10.1038/s41586-026-11122-1)**  
-   Nature · 2026-10-07  
-   摘要 原子钟已使时间和频率成为物理学中测量最精确的量，从实现 SI 秒 1 的微波基准发展到具有前所未有精度 2 的光钟。核钟将频率参考从电子跃迁转移至核跃迁，而 229 Th 中独特的低能、激光可访问的同质异能跃迁目前为实现紧凑、稳健的计时以及对基础物理学的灵敏检验提供了最切实可行的途径 3–8。实现这样的钟需要将 229 Th 核共振的光谱学研究 9–17 转化为一个稳定的鉴频器，以调控可溯源振荡器。在此，我们通过将连续波、窄线宽 148.4 nm 真空紫外（VUV）激光器 18 稳定到 229 Th:CaF 2 晶体 20–22 中一条已分辨、温度敏感性弱的核跃迁 17,19，实现了 229 Th 核钟。由镉蒸气中的四波混频 18,23,24 产生的 10-μW VUV 光源，以及基于光电管的频率调制吸…
-2. **[轻原子核从头算 β 衰变计算在探索超越标准模型物理中的作用](https://doi.org/10.1016/j.ppnp.2026.104260)**  
-   Progress in Particle and Nuclear Physics · 2026-09-01  
-   精密 β 衰变实验是探索超越标准模型物理的有力手段，能够对自然界的基本对称性进行严格检验。特别是，这些实验主要聚焦于精确确定 Cabibbo-Kobayashi-Maskawa 矩阵元 Vud 以及寻找奇异弱流，而这两者都关键依赖于对辐射修正、反冲阶修正和同位旋破缺修正进行具有量化不确定度的理论计算。近年来，以现实的核子-核子相互作用和可系统改进的近似为基础的从头算核多体方法，在计算各种原子核的这些高阶修正方面取得了长足进展。本综述全面概述了最先进的 β 衰变修正从头算计算，涵盖辐射修正和反冲阶项，并考察了它们对于精密检验标准模型的重要意义。我们讨论了所采用的理论形式体系，包括将有效场论框架与多体方法相结合。本文特别关注了超允许 Fermi 衰变（例如 10C ->10B 和 14O ->14C）以及允许的…
-3. **[线粒体裂变因子感知并调控铁死亡](https://doi.org/10.1038/s41586-026-11020-6)**  
-   Nature · 2026-09-16  
-   铁死亡是一种由铁依赖性脂质过氧化驱动的调控性细胞死亡形式，与多种病理状态1–4有关。尽管线粒体和其他细胞器日益被认为是铁死亡的重要调节因子5–7，但将细胞器动力学与铁死亡执行过程相耦联的统一机制仍难以捉摸。在此，我们利用定量磷酸化蛋白质组学，将线粒体裂变因子 (MFF) 鉴定为一种关键的铁死亡选择性调节因子。在机制上，脂质介质 17-HETE 促进 MFF 的 Ser155 位点磷酸化，从而触发线粒体和过氧化物酶体协调发生碎片化和功能障碍。这种重塑增强了细胞器间串扰、放大了氧化应激并加速了铁死亡。为了监测活细胞中的这一磷酸化事件，我们开发了 MFF–SPARK，这是一种基于相分离的生物传感器，可通过 MFF 激活实时追踪铁死亡。利用 MFF–SPARK，我们将 PKCβ 和 DUSP22 鉴定为共同调控 MF…
-4. **[Anomalous Evolution of Binding Energies Revealed and Explained by Direct Mass Measurements at the N = 126 Shell Closure below Pb 208](https://doi.org/10.1103/nfpy-9zjc)**  
-   Physical Review Letters · 2026-12-17  
-   High-precision mass measurements of eight neutron-rich nuclei in the N = 126 region below Pb 208 have been performed using multiple-reflection time-of-flight mass spectrometry at the FRS Ion Catcher, GSI. The measurements include the first mass measurements of Au 204 , 205 and the first direct mass measurement of Tl 207 . The new masses reveal an apparent a…
-5. **[$^{76}$As 到 $^{76}$Ge 第一激发态的电子俘获测量](https://doi.org/10.1103/2w69-czyv)**  
-   Physical Review C · 2026-12-28  
-   大型实验 LEGEND 正在搜寻 $^{76}$Ge 的无中微子双 $β$ 衰变。测量该过程的半衰期可借助核矩阵元获得中微子质量。实验上，可通过其 $\beta^-$ 衰变和电子俘获衰变的分支比研究 $^{76}$As 基态对核矩阵元的贡献。尽管从能量上 $^{76}$As 到 $^{76}$Ge 第一激发态的电子俘获是可能的，且在本工作之前曾被测量过一次，但到 $^{76}$Ge 基态的电子俘获尚未被观测到。本研究考察由薄 As$_2$O$_3$ 样品上的 $^{75}$As(n,$\gamma$) 反应产生的 $^{76}$As 的分支。硅漂移探测器测量电子俘获后内层空位导致锗原子发出的特征 X 射线。高纯锗探测器用于测量电子俘获到激发态后发射的 562.9$\,$keV $\gamma$ 射线。对两台探…
-6. **[对碳、CH、铁和铅上包涵性电荷电流$\bar{\nu}_{\mu}$散射的测量，使用MINERvA，在$\langle E_{\bar{\nu}}\rangle \sim$ 6 GeV下进行](https://doi.org/10.1103/n7s9-8btb)**  
-   Physical Review Letters · 2026-12-16  
-   我们报告了MINERvA对碳、碳氢化合物、铁和铅上包涵性电荷电流$\bar{\nu}_\mu$截面的首次测量，以及这些截面相对于碳氢化合物截面的比值，作为反μ子横向动量$p_{\mathrm{T}}$的函数。使用一个宽能区$\bar{\nu}_\mu$束流，其平均能量为$\sim 6~\text{GeV}$，这些测量探测了所有相互作用模式，包括从共振产生到深层非弹性散射的过渡。绝对截面的总不确定度通常为$5-10\%$，比值的总不确定度为$2-5\%$。与多种中微子相互作用模型的比较显示，在$p_{\mathrm{T}}$依赖性方面存在显著差异，尤其是在较重核上。这些分歧在低$p_{\mathrm{T}}$时最为明显，但贯穿整个$p_{\mathrm{T}}$范围，表明存在未被考虑或建模错误的核效应。
-7. **[钾-54的β 衰变揭示了双体流在富中子原子核中的作用](https://doi.org/10.1038/s41467-026-79731-y)**  
-   Nature Communications · 2026-12-04  
-   富中子原子核的β 衰变探测极端条件下核介质中弱相互作用的微观本质。此类弱衰变驱动天体物理环境中的重元素合成，但仍未得到充分理解。在远离稳定线的区域，实验数据稀缺，这对从头算核理论提出了很高要求。双体弱流被认为是造成理论预测的 Gamow-Teller 衰变强度普遍淬灭的主导机制。然而，在富中子原子核中一直缺乏直接的实验验证。在此，我们测量了 54K 的β 衰变，它是处于放射性离子束设施实验前沿的一种原子核。在本工作中，子核 54Ca 的双幻数性质产生了极其简单的衰变模式，该模式由向 6.2 MeV 处一个中子非束缚态的单一跃迁主导，其比较分支半衰期为 $$\log ft=4.4(1)$$，或 Gamow-Teller 衰变强度为 $$B({{{\rm{GT}}}})=0.2{6}_{-0.04}^{+0.08…
-8. **[基于 Gamow-Teller 联合测量对 Landau 参数 G 0 ′ 的贝叶斯推断](https://doi.org/10.1103/kn6h-dkxb)**  
-   Physical Review Letters · 2026-11-23  
-   $G'_0$ 是表征自旋-同位旋依赖核子-核子相互作用的最低阶 Landau-Migdal 参数。因此，$G'_0$ 与 Gamow-Teller 共振（GTR）、有限原子核的 β 衰变和双 β 衰变率、会改变核心坍缩超新星（CCSNe）和双中子星（BNS）并合中中微子-核子吸收率的高温致密核子物质响应，以及最终中子星中发生 π 介子凝聚的临界密度密切相关。本文首次报告了贝叶斯推断框架下具有量化不确定度的 $G'_0$，其中采用自洽的标准 Skyrme 随机相位近似（RPA）模型，并使用来自 $^{208}\mathrm{Pb}$、$^{132}\mathrm{Sn}$、$^{90}\mathrm{Zr}$ 的实验 GTR 测量进行联合约束。我们提取的饱和密度下的 $G_0'$ 为 $0.48\pm0.034…
+1. **[Theoretical spin assignment and Phenomenological Analysis of Superdeformed Bands in the 130-140 mass region](https://doi.org/10.1142/s0218301327500091)**  
+   International Journal of Modern Physics E · 2026-12-31  
+   This paper is a detailed study and the analysis of the results obtained for superdeformed (SD) nuclei and their rotational dynamics, which occur due to large angular momentum and/or high spin influencing nuclear shapes. A study of SD bands for the 130 - 140 mass region, employing the Variable Moment of Inertia (VMI) model as a tool to predict band-head spin…
+2. **[Early 3He arrival in a gradual solar energetic particle event linked to distinct impulsive origins and magnetic connectivity](https://doi.org/10.1051/0004-6361/202664046)**  
+   Astronomy and Astrophysics · 2026-12-31  
+   On May 16, 2025, Solar Orbiter, located 0.76 AU from the Sun, observed an unusual gradual solar energetic particle (SEP) event characterized by (1) the early arrival of the rare isotope 3He and (2) exceptionally low heavy ion abundance ratios compared with typical gradual SEP events. Despite the earlier arrival of ^3He, the energy-dependent onset times of a…
+3. **[Charge-changing cross sections for 132 Xe fragmentation on lead target at 165 MeV/n](https://doi.org/10.1142/s021830132750008x)**  
+   International Journal of Modern Physics E · 2026-12-31  
+   The total and partial charge-changing cross sections of 132 Xe on lead target at energy of 165 MeV/n is investigated using CR-39 nuclear track detector. The total charge-changing cross section agree well with the prediction of Bradt-Peter semi-empirical formula within the experimental uncertainty. The partial charge-changing cross sections for projectile fr…
+4. **[Nuclear magnetization effects in explosive nucleosynthesis](https://doi.org/10.1142/s0218301327410084)**  
+   International Journal of Modern Physics E · 2026-12-31  
+   Explosive synthesis of ultramagnetized atomic nuclei corresponding to supernova explosions, neutron star mergers is analyzed. Linear magnetic response is demonstrated to dominate at fields of 0.1—10 teratesla and the Zeeman effect leads to an increase in the binding energy of antimagic atomic nuclei with open shells. Respective reactivity of nuclei can be d…
 
 ## 物理新闻
 
@@ -58,11 +46,11 @@
 - **[关于发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南的通告](https://www.nsfc.gov.cn/p1/3381/2824/100371.html)**  
    国家自然科学基金委项目指南 · 2029-12-31  
    国科金发计〔2026〕6号 国家自然科学基金委员会现发布可解释、可通用的下一代人工智能方法重大研究计划2026年度项目指南，请申请人及依托单位按项目指南所述要求和注意事项申请
-- **[关于转发国家科技重大专项煤炭重大专项2027年度第二批公开项目申报指南的通知](https://kxjst.jiangsu.gov.cn/art/2026/12/29/art_82540_11881154.html)**  
-   江苏省科技厅 · 2026-12-29  
-   首页 > 科技资讯 > 通知公告 关于转发国家科技重大专项煤炭重大专项2027年度第二批公开项目申报指南的通知 发布日期：2026-12-29 17:44 浏览次数： 点击正文.pdf 扫一扫在手机打开当前页 加入收藏 取消收藏 打印 关闭
-- **[关于转发国家重点研发计划“面向脑健康的脑机接口新技术开发与产业化应用”重点专项2026年度项目申报指南的通知](https://kw.beijing.gov.cn/zwgk/zcwj/202612/t20261228_5024077.html)**  
-   北京市科委 · 2026-12-28  
-   各有关单位： 根据上海市科学技术委员会《关于发布国家重点研发计划“面向脑健康的脑机接口新技术开发与产业化应用”重点专项2026年度项目申报指南的通知》，为做好专项的组织推荐工作，现提出如下要求： 一、申报要求 请有关单位严格按照上海市科学技术委员会《关于发布国家重点研发计划“面向脑健康的脑机接口新技术开发与产业化应用”重点专项2026年度项目申报指南的通知》要求进行项目申报。 二、填报要求 请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。 网上填报申报书的受理时间为：2026年12月29日8:00至2027年1月22日16:00。 三、联系方式 联系人：许老师 联系电话：010-62896868-888；010-55529424 特此通知。…
+- **[广东省科学技术厅关于征集2028年度电子信息、新材料、新能源等领域指南建议的通知](https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011482.html)**  
+   广东省科技厅 · 2026-12-30  
+   广东省科学技术厅 简体 繁体 无障碍 长者助手 首页 政务公开 科技资讯 党风廉政 办事服务 互动平台 搜 索 当前位置： 首页 > 政务公开 > 通知公告 广东省科学技术厅关于征集2028年度电子信息、新材料、新能源等领域指南建议的通知 时间 : 2026-12-30 09:35:18 来源 : 广东省科学技术厅 【字体: 大 中 小 】 【打印】 分享到： 上级政府部门 中国政府网 广东省人民政府 中华人民共和国科学技术部 各省市科技管理部门 新疆维吾尔自治区科技厅 青海省科技厅 宁夏回族自治区科技厅 甘肃省科技厅 西藏自治区科技厅 云南省科技厅 贵州省科技厅 四川省科技厅 重庆市科学技术局 海南省科技厅 广西壮族自治区科技厅 湖南省科技厅 湖北省科技厅 河南省科技厅 山东省科技厅 江西省科技厅 福建省科…
+- **[关于开展2027年度省科技重大专项指南建议调研的通知](https://kxjst.jiangsu.gov.cn/art/2026/12/30/art_82540_11881599.html)**  
+   江苏省科技厅 · 2026-12-30  
+   首页 > 科技资讯 > 通知公告 关于开展2027年度省科技重大专项指南建议调研的通知 发布日期：2026-12-30 17:26 浏览次数： 点击正文.pdf 扫一扫在手机打开当前页 加入收藏 取消收藏 打印 关闭
 
 [访问完整网站](https://code-world-kang.github.io/nuclear-frontier/)

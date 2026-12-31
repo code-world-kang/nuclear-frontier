@@ -1,5 +1,636 @@
 [
   {
+    "id": "f1417dc0653ec405",
+    "type": "paper",
+    "title": "Discovering quantum phenomena with interpretable machine learning",
+    "abstract": "Abstract Interpretable machine learning techniques are becoming essential tools for extracting physical insights from complex quantum data. We build on recent advances in variational autoencoders to demonstrate that such models can learn physically meaningful and interpretable representations from a broad class of unlabeled quantum datasets. From raw measurement data alone, the learned representation reveals rich information about the underlying structure of quantum phase diagrams. We further augment the learning pipeline with symbolic methods, enabling the discovery of compact analytical descriptors that serve as order parameters for the distinct regimes emerging in the learned representations. We demonstrate the framework on experimental Rydberg-atom snapshots, classical shadows of the cluster Ising model, and hybrid discrete-continuous fermionic data, revealing previously unreported phenomena such as a corner-ordering pattern in the Rydberg arrays. These results establish a general framework, which constitutes an important step toward the autonomous discovery of physical descriptors from diverse quantum datasets. All methods are available through qdisc , an open-source Python library designed to make these tools accessible to the broader community.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "Paulin de Schoulepnikoff",
+      "Hendrik Poulsen Nautrup",
+      "Hans J. Briegel",
+      "Gorka Muñoz-Gil"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "source": "Communications Physics",
+    "source_short": "Communications Physics",
+    "source_type": "journal",
+    "doi": "10.1038/s42005-026-02977-x",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1038/s42005-026-02977-x",
+    "pdf_url": "",
+    "categories": [
+      "ai-science",
+      "frontiers"
+    ],
+    "tags": [
+      "machine learning",
+      "quantum"
+    ],
+    "primary_topic": "ai-science",
+    "methods": [
+      "experimental"
+    ],
+    "classification_confidence": 0.64,
+    "classification_evidence": [
+      "machine learning",
+      "quantum"
+    ],
+    "importance": 64,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +4",
+      "突破性表述 +8",
+      "跨领域关联 +2",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "de Schoulepnikoff, Paulin",
+      "Poulsen Nautrup, Hendrik",
+      "Briegel, Hans J.",
+      "Muñoz-Gil, Gorka"
+    ],
+    "journal_abbrev": "Commun Phys",
+    "volume": "",
+    "issue": "",
+    "pages": "653",
+    "numpages": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://link.springer.com/article/10.1038/s42005-026-02977-x",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-11T11:21:30+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "60a139f05e54c7a33d761cde0ee7cee1884b674ae8146a4a3144752562ce5cec",
+    "record_aliases": [],
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "f1417dc0653ec405": "60a139f05e54c7a33d761cde0ee7cee1884b674ae8146a4a3144752562ce5cec"
+    },
+    "merge_evidence": [
+      "record-id"
+    ]
+  },
+  {
+    "id": "3661387c9a6eed98",
+    "type": "paper",
+    "title": "Anthropomorphic phantom dosimetry and validation of 150–200 MeV very high-energy electron radiotherapy at CERN",
+    "abstract": "Abstract Treatment-planning studies indicate potential dosimetric advantages of very high-energy electron (VHEE) radiotherapy for deep-seated tumours, but the dose models on which these studies rely have few experimental benchmarks above 100 MeV. Here, we report radiochromic film dosimetry of 150 and 200 MeV beams at CERN’s CLEAR facility and validate a Geant4-based GATE Monte Carlo (MC) framework. In air and water, simulations reproduced scattered-beam spot-size and percentage depth-dose trends at both energies; at 200 MeV, agreement between simulations and measurements was generally within ± 1 mm for spot size and 2–3% for percentage depth dose. Single- and seven-spot dose distributions were also measured at 200 MeV in a heterogeneous anthropomorphic head-and-neck phantom with water-equivalent and low-density foam inserts. Globally normalised 1%/1 mm gamma analysis of simulated and film-measured phantom dose distributions with a 20% low-dose threshold yielded pass rates of 98.7–99.9% for all four single-spot and both sagittal-plane seven-spot comparisons, and 81.9% and 97.0% for the two posterior-oblique seven-spot comparisons. During the phantom irradiations, estimated instantaneous per-spot dose rates exceeded 10⁸ Gy s⁻¹, providing physical dosimetry under ultra-high dose rate (UHDR) conditions relevant to future VHEE-FLASH studies. These data and the validated framework can inform VHEE treatment planning and accelerator design.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "Fabio S. D’Andrea",
+      "Adam H. Aitkenhead",
+      "Robert Chuter",
+      "Pierre Korysko",
+      "Wilfrid Farabolini",
+      "Ranald I. MacKay",
+      "Roberto Corsini",
+      "Roger M. Jones"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "source": "Communications Physics",
+    "source_short": "Communications Physics",
+    "source_type": "journal",
+    "doi": "10.1038/s42005-026-02857-4",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1038/s42005-026-02857-4",
+    "pdf_url": "",
+    "categories": [
+      "nuclear-data-applications",
+      "accelerators"
+    ],
+    "tags": [
+      "accelerator",
+      "radiotherapy",
+      "dosimetry"
+    ],
+    "primary_topic": "nuclear-data-applications",
+    "methods": [
+      "experimental"
+    ],
+    "classification_confidence": 0.72,
+    "classification_evidence": [
+      "accelerator",
+      "radiotherapy",
+      "dosimetry"
+    ],
+    "importance": 64,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +12",
+      "跨领域关联 +2",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "D’Andrea, Fabio S.",
+      "Aitkenhead, Adam H.",
+      "Chuter, Robert",
+      "Korysko, Pierre",
+      "Farabolini, Wilfrid",
+      "MacKay, Ranald I.",
+      "Corsini, Roberto",
+      "Jones, Roger M."
+    ],
+    "journal_abbrev": "Commun Phys",
+    "volume": "",
+    "issue": "",
+    "pages": "576",
+    "numpages": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://link.springer.com/article/10.1038/s42005-026-02857-4",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-31T02:06:37+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "65f5c317d9f8381862e3731fa494035229566c750efd588f949a8d18719568b8"
+  },
+  {
+    "id": "3dc58198efd761c0",
+    "type": "paper",
+    "title": "Testing the strong equivalence principle with multimessenger binary neutron star mergers",
+    "abstract": "Abstract The constancy of the gravitational constant G is a cornerstone of the strong equivalence principle and of general relativity, yet its possible temporal variation remains a key target in tests of fundamental physics. Gravitational-wave (GW) astronomy, especially when combined with electromagnetic observations, provides a powerful way to probe this principle in the strong-field and dynamical regime. In this work, we develop a GW waveform model with a slowly varying gravitational constant, incorporating its effects both on compact binary dynamics and GW propagation in an expanding universe. Applying this framework to the binary neutron star merger GW170817, together with independent electromagnetic constraints on the luminosity distance, sky localization and binary inclination from GRB 170817A, we perform a joint Bayesian analysis that disentangles varying- G effects from astrophysical degeneracies. We find no evidence for a temporal variation of the gravitational constant, and constrain its fractional time derivative to $$\\dot{G}/G\\in [-3.36\\times 1{0}^{-9},5.34\\times 1{0}^{-10}]\\,{{{{\\rm{yr}}}}}^{-1}$$ G ° / G ∈ [ − 3.36 × 1 0 − 9 , 5.34 × 1 0 − 10 ] yr − 1 , representing the most stringent bounds obtained to date from real GW observations.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "Jie Zhu",
+      "Hanlin Song",
+      "Zhenwei Lyu",
+      "Hao Li",
+      "Peixiang Ji",
+      "Jun-Chen Wang",
+      "Haobo Yan",
+      "Bo-Qiang Ma"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "source": "Communications Physics",
+    "source_short": "Communications Physics",
+    "source_type": "journal",
+    "doi": "10.1038/s42005-026-02878-z",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1038/s42005-026-02878-z",
+    "pdf_url": "",
+    "categories": [
+      "nuclear-astrophysics"
+    ],
+    "tags": [
+      "neutron star"
+    ],
+    "primary_topic": "nuclear-astrophysics",
+    "methods": [],
+    "classification_confidence": 0.56,
+    "classification_evidence": [
+      "neutron star"
+    ],
+    "importance": 58,
+    "score_reasons": [
+      "来源权重 +48",
+      "核物理研究侧重 +8",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Zhu, Jie",
+      "Song, Hanlin",
+      "Lyu, Zhenwei",
+      "Li, Hao",
+      "Ji, Peixiang",
+      "Wang, Jun-Chen",
+      "Yan, Haobo",
+      "Ma, Bo-Qiang"
+    ],
+    "journal_abbrev": "Commun Phys",
+    "volume": "",
+    "issue": "",
+    "pages": "586",
+    "numpages": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://link.springer.com/article/10.1038/s42005-026-02878-z",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-31T02:06:37+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "d46f192d30c92a7f24c4b54d97e1a938006f87835a5963c6079c4f9f5ce80a76"
+  },
+  {
+    "id": "60583b40ffe53fcb",
+    "type": "paper",
+    "title": "Element-specific, non-destructive profiling of two-dimensional dopant layers in silicon",
+    "abstract": "Abstract Starting points for silicon-based quantum devices can be δ -layers of dopants from group V in the periodic table. Deterministic doping leading to few-atom devices requires these layers to be ultrathin. A recent breakthrough has been to use arsenic rather than phosphorous as dopant, which together with optimized heat treatments has yielded δ -layers acting as quantum wells with widths down to 0.5 nm inferred from magneto-transport and angle-resolved photoemission, techniques sensitive to the conduction electrons only. These widths are considerably smaller than the resolution-limited chemical thickness of 2 nm from the standard measurement technique, namely secondary-ion mass spectroscopy, and so leaves open the question of whether the dopant layers are indeed as thin as the extent of the conduction electron wavefunctions perpendicular to the layers. Here, we present resonant-contrast X-ray reflectometry experiments and analysis—including both full modeling and a simple perturbation approach—to demonstrate that the sub-nm electronic thickness of the δ -layers corresponds to sub-nm chemical thickness. We take advantage of the change in the scattering factor of atoms as their core level resonances are scanned by varying the X-ray energy. In combination with X-ray fluorescence imaging, this enables non-destructive three-dimensional elemental characterization of nano-structured quantum devices.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "Nicolò D’Anna",
+      "Jamie Bragg",
+      "Elizabeth Skoropata",
+      "Nazaret Ortiz Hernández",
+      "Aidan G. McConnell",
+      "Maël Clémence",
+      "Hiroki Ueda",
+      "Procopios C. Constantinou",
+      "Kieran Spruce",
+      "Taylor J. Z. Stock",
+      "Sarah Fearn",
+      "Steven R. Schofield",
+      "Neil J. Curson",
+      "Dario Ferreira Sanchez",
+      "Daniel Grolimund",
+      "Urs Staub",
+      "Guy Matmon",
+      "Simon Gerber",
+      "Gabriel Aeppli"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "source": "npj Quantum Information",
+    "source_short": "npj Quantum Information",
+    "source_type": "journal",
+    "doi": "10.1038/s41534-026-01393-x",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1038/s41534-026-01393-x",
+    "pdf_url": "",
+    "categories": [
+      "frontiers"
+    ],
+    "tags": [
+      "quantum",
+      "quantum information"
+    ],
+    "primary_topic": "frontiers",
+    "methods": [
+      "experimental"
+    ],
+    "classification_confidence": 0.64,
+    "classification_evidence": [
+      "quantum",
+      "quantum information"
+    ],
+    "importance": 58,
+    "score_reasons": [
+      "来源权重 +48",
+      "突破性表述 +8",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "D’Anna, Nicolò",
+      "Bragg, Jamie",
+      "Skoropata, Elizabeth",
+      "Hernández, Nazaret Ortiz",
+      "McConnell, Aidan G.",
+      "Clémence, Maël",
+      "Ueda, Hiroki",
+      "Constantinou, Procopios C.",
+      "Spruce, Kieran",
+      "Stock, Taylor J. Z.",
+      "Fearn, Sarah",
+      "Schofield, Steven R.",
+      "Curson, Neil J.",
+      "Ferreira Sanchez, Dario",
+      "Grolimund, Daniel",
+      "Staub, Urs",
+      "Matmon, Guy",
+      "Gerber, Simon",
+      "Aeppli, Gabriel"
+    ],
+    "journal_abbrev": "npj Quantum Inf",
+    "volume": "",
+    "issue": "",
+    "pages": "303",
+    "numpages": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://link.springer.com/article/10.1038/s41534-026-01393-x",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-11-12T02:39:57+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "1a9a1fe7387958a6ff67ff400543056d5c2b8ec2debd3ab877621db598a13c10",
+    "record_aliases": [],
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "60583b40ffe53fcb": "1a9a1fe7387958a6ff67ff400543056d5c2b8ec2debd3ab877621db598a13c10"
+    },
+    "merge_evidence": [
+      "record-id"
+    ]
+  },
+  {
+    "id": "4940ae807ddde770",
+    "type": "paper",
+    "title": "Symmetry tuning topological states of the axion insulator candidate EuIn2As2 by its noncollinear magnetic order",
+    "abstract": "Abstract Topological properties of quantum materials are intimately related to symmetry. Here, we tune the magnetic order of the axion insulator candidate EuIn 2 As 2 from its broken-helix ground state to the field-polarized phase by applying an in-plane magnetic field. Using results from neutron diffraction and magnetization measurements with ab inito theory and symmetry analysis, we assume a commensurate magnetic ground state and predict how the field tunes the magnetic symmetry within individual magnetic domains and examine the resulting changes to the topological surface states and hinge states existing on edges shared by certain surfaces hosting gapped Dirac states. We predict complex field-tunable domain-specific hinge-state patterns, with some crystal surfaces undergoing a field induced topological phase transition. We further find that domain walls can have pinned hinge states when intersecting certain crystal surfaces, providing another channel for tuning the chiral-charge-transport pathways.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "S. X. M. Riberolles",
+      "A.-M. Nedić",
+      "B. Kuthanazhi",
+      "F. Ye",
+      "S. L. Bud’ko",
+      "P. C. Canfield",
+      "R. J. McQueeney",
+      "Junyeong Ahn",
+      "V. L. Quito",
+      "T. V. Trevisan",
+      "L. L. Wang",
+      "P. P. Orth",
+      "B. G. Ueland"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "source": "Communications Physics",
+    "source_short": "Communications Physics",
+    "source_type": "journal",
+    "doi": "10.1038/s42005-026-02970-4",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1038/s42005-026-02970-4",
+    "pdf_url": "",
+    "categories": [
+      "frontiers"
+    ],
+    "tags": [
+      "quantum",
+      "topological"
+    ],
+    "primary_topic": "frontiers",
+    "methods": [
+      "theoretical"
+    ],
+    "classification_confidence": 0.64,
+    "classification_evidence": [
+      "quantum",
+      "topological"
+    ],
+    "importance": 50,
+    "score_reasons": [
+      "来源权重 +48",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Riberolles, S. X. M.",
+      "Nedić, A.-M.",
+      "Kuthanazhi, B.",
+      "Ye, F.",
+      "Bud’ko, S. L.",
+      "Canfield, P. C.",
+      "McQueeney, R. J.",
+      "Ahn, Junyeong",
+      "Quito, V. L.",
+      "Trevisan, T. V.",
+      "Wang, L. L.",
+      "Orth, P. P.",
+      "Ueland, B. G."
+    ],
+    "journal_abbrev": "Commun Phys",
+    "volume": "",
+    "issue": "",
+    "pages": "648",
+    "numpages": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://link.springer.com/article/10.1038/s42005-026-02970-4",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-11T11:21:30+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "faec9ad26101030a570fb16a43e67463e7fe22c9bca2b4ca72dd3b376f45ce87",
+    "record_aliases": [],
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "4940ae807ddde770": "faec9ad26101030a570fb16a43e67463e7fe22c9bca2b4ca72dd3b376f45ce87"
+    },
+    "merge_evidence": [
+      "record-id"
+    ]
+  },
+  {
+    "id": "0648343e19205fd1",
+    "type": "paper",
+    "title": "Electrically controlled kinetics of polar solitons in chiral nematics",
+    "abstract": "Abstract External fields can drive solitons into directed motion, making them promising carriers for information transport. However, controlling soliton motion and interactions remains challenging because many liquid-crystal topological solitons exhibit symmetry-constrained dynamics. Here, we report electrically driven polar solitons in chiral nematic liquid crystals. Flexoelectric torque, dielectric coupling, and chirality generate head–tail polarity and dipole-like behavior, enabling nonreciprocal dynamics and tunable interactions. By varying voltage amplitude, bias, and waveform, solitons exhibit perturbation-sensitive drift, circular, and linear trajectories. Head-to-head alignment causes repulsion, whereas head-to-tail pairing leads to attraction or fusion. Three-dimensional topology analysis further reveals that the polar soliton contains a closed nematic disclination loop with a finite-order Q -tensor core. The loop remains topologically nontrivial, whereas the soliton trajectory is selected dynamically through the field-dependent balance of elastic, dielectric, flexoelectric, and dissipative responses. These results establish a mechanism for programmable motion and interaction of defect-containing solitons in soft anisotropic matter.",
+    "abstract_status": "full",
+    "abstract_source": "Crossref",
+    "authors": [
+      "Jia-Hao Chen",
+      "Xing-Zhou Tang",
+      "Yang Ding",
+      "Susanta Chakraborty",
+      "Ge Sun",
+      "Jin-Bing Wu",
+      "Satoshi Aya",
+      "de Pablo Juan J",
+      "Yan-Qing Lu",
+      "Bing-Xiang Li"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "source": "Communications Physics",
+    "source_short": "Communications Physics",
+    "source_type": "journal",
+    "doi": "10.1038/s42005-026-02898-9",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1038/s42005-026-02898-9",
+    "pdf_url": "",
+    "categories": [
+      "frontiers"
+    ],
+    "tags": [
+      "topological"
+    ],
+    "primary_topic": "frontiers",
+    "methods": [],
+    "classification_confidence": 0.56,
+    "classification_evidence": [
+      "topological"
+    ],
+    "importance": 50,
+    "score_reasons": [
+      "来源权重 +48",
+      "完整摘要 +2"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by/4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Chen, Jia-Hao",
+      "Tang, Xing-Zhou",
+      "Ding, Yang",
+      "Chakraborty, Susanta",
+      "Sun, Ge",
+      "Wu, Jin-Bing",
+      "Aya, Satoshi",
+      "Juan J, de Pablo",
+      "Lu, Yan-Qing",
+      "Li, Bing-Xiang"
+    ],
+    "journal_abbrev": "Commun Phys",
+    "volume": "",
+    "issue": "",
+    "pages": "601",
+    "numpages": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://link.springer.com/article/10.1038/s42005-026-02898-9",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-31T02:06:37+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
+    "abstract_checked_sources": [],
+    "translation_source_hash": "cd6b5b2132a4b5a3639f84e231df7b4cdbef16e3d90dcdbf3c9d7726b4d4ff02"
+  },
+  {
+    "id": "c946ad6055b3aff8",
+    "type": "paper",
+    "title": "Design and Monte Carlo simulation of a phase grating moiré neutron interferometer to measure the gravitational constant",
+    "abstract": "",
+    "abstract_status": "missing",
+    "abstract_source": "",
+    "authors": [
+      "C. Kapahi",
+      "D. Sarenac",
+      "B. Heacock",
+      "D. G. Cory",
+      "M. G. Huber",
+      "J. W. Paster",
+      "R. Serrat",
+      "D. A. Pushin"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "source": "Communications Physics",
+    "source_short": "Communications Physics",
+    "source_type": "journal",
+    "doi": "10.1038/s42005-026-02853-8",
+    "arxiv_id": "",
+    "publication_links": [],
+    "url": "https://doi.org/10.1038/s42005-026-02853-8",
+    "pdf_url": "",
+    "categories": [
+      "frontiers"
+    ],
+    "tags": [],
+    "primary_topic": "frontiers",
+    "methods": [
+      "theoretical"
+    ],
+    "classification_confidence": 0.38,
+    "classification_evidence": [],
+    "importance": 48,
+    "score_reasons": [
+      "来源权重 +48"
+    ],
+    "open_access": null,
+    "license": "",
+    "publisher_licenses": [
+      "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0"
+    ],
+    "rights_status": "unknown",
+    "figures": [],
+    "figure_status": "rights_unknown",
+    "citation_authors": [
+      "Kapahi, C.",
+      "Sarenac, D.",
+      "Heacock, B.",
+      "Cory, D. G.",
+      "Huber, M. G.",
+      "Paster, J. W.",
+      "Serrat, R.",
+      "Pushin, D. A."
+    ],
+    "journal_abbrev": "Commun Phys",
+    "volume": "",
+    "issue": "",
+    "pages": "575",
+    "numpages": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "publisher_url": "https://link.springer.com/article/10.1038/s42005-026-02853-8",
+    "citation_metadata_checked": true,
+    "first_seen": "2026-12-31T02:06:37+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
+    "publisher_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-31T02:06:37+00:00",
+      "source": "Publisher",
+      "url": "https://link.springer.com/article/10.1038/s42005-026-02853-8"
+    },
+    "openalex_abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-31T02:06:37+00:00",
+      "source": "OpenAlex"
+    },
+    "abstract_enrichment": {
+      "status": "not_found",
+      "checked_at": "2026-12-31T02:06:37+00:00",
+      "source": "INSPIRE"
+    },
+    "abstract_checked_sources": [
+      "期刊官网/Cite",
+      "OpenAlex",
+      "INSPIRE"
+    ],
+    "translation_source_hash": "13ebf4fefefd1ca6343babc675ba8b8d08ef46dc75f84a3242b25c319da97401"
+  },
+  {
     "id": "a92397aa43e8205b",
     "type": "paper",
     "title": "First Measurement of Sub-GeV ν μ Charged-Current Coherent Pion Production on Argon in MicroBooNE",
@@ -63,7 +694,7 @@
       }
     ],
     "url": "https://doi.org/10.1103/8g3v-qg33",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.13613",
     "categories": [
       "detectors-daq",
       "particle-cross"
@@ -149,14 +780,135 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/8g3v-qg33",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-30T02:22:50+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "de8d43a0cb08d78d81787f980969cfae7d04f77cab69bdac60fc9256579577ae"
+    "translation_source_hash": "de8d43a0cb08d78d81787f980969cfae7d04f77cab69bdac60fc9256579577ae",
+    "record_aliases": [],
+    "arxiv_url": "https://arxiv.org/abs/2606.13613",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2606.13613",
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "a92397aa43e8205b": "de8d43a0cb08d78d81787f980969cfae7d04f77cab69bdac60fc9256579577ae"
+    },
+    "versions": [
+      {
+        "id": "a92397aa43e8205b",
+        "title": "First Measurement of Sub-GeV ν μ Charged-Current Coherent Pion Production on Argon in MicroBooNE",
+        "abstract": "We report a measurement of the charged-current coherent pion production cross section on argon using the MicroBooNE liquid argon time projection chamber exposed to the Booster Neutrino Beam at Fermilab. The measurement uses the MicroBooNE data set corresponding to 1.26 × 10 21 protons on target with a mean neutrino energy of 0.8 GeV. The flux-averaged cross section is measured to be ( 9.1 ± 1.2 stat ± 1.2 syst ) × 10 − 40 cm 2 / Ar . This result represents the first measurement of charged-current coherent pion production on argon at sub-GeV neutrino energies. Because of its clean two-body kinematics, where the neutrino interacts coherently with the entire nucleus producing a forward muon and pion with no nuclear breakup, this process provides a useful tool for constraining neutrino flux uncertainties in current and future oscillation experiments such as the Deep Underground Neutrino Experiment.",
+        "abstract_source": "Crossref",
+        "authors": [
+          "P. Abratenko",
+          "D. Andrade Aldana",
+          "J. Asaadi",
+          "A. Ashkenazi",
+          "S. Balasubramanian",
+          "B. Baller",
+          "A. Barnard",
+          "G. Barr",
+          "D. Barrow",
+          "J. Barrow",
+          "V. Basque",
+          "J. Bateman",
+          "B. Behera",
+          "O. Benevides Rodrigues",
+          "S. Berkman",
+          "A. Bhat",
+          "M. Bhattacharya",
+          "V. Bhelande",
+          "A. Binau",
+          "M. Bishai",
+          "A. Blake",
+          "B. Bogart",
+          "T. Bolton",
+          "M. B. Brunetti",
+          "L. Camilleri",
+          "D. Caratelli",
+          "F. Cavanna",
+          "G. Cerati",
+          "A. Chappell",
+          "Y. Chen",
+          "J. M. Conrad",
+          "M. Convery",
+          "L. Cooper-Troendle",
+          "J. I. Crespo-Anadón",
+          "R. Cross",
+          "M. Del Tutto",
+          "S. R. Dennis",
+          "P. Detje",
+          "R. Diurba",
+          "Z. Djurcic"
+        ],
+        "citation_authors": [
+          "Abratenko, P.",
+          "Andrade Aldana, D.",
+          "Asaadi, J.",
+          "Ashkenazi, A.",
+          "Balasubramanian, S.",
+          "Baller, B.",
+          "Barnard, A.",
+          "Barr, G.",
+          "Barrow, D.",
+          "Barrow, J.",
+          "Basque, V.",
+          "Bateman, J.",
+          "Behera, B.",
+          "Benevides Rodrigues, O.",
+          "Berkman, S.",
+          "Bhat, A.",
+          "Bhattacharya, M.",
+          "Bhelande, V.",
+          "Binau, A.",
+          "Bishai, M.",
+          "Blake, A.",
+          "Bogart, B.",
+          "Bolton, T.",
+          "Brunetti, M. B.",
+          "Camilleri, L.",
+          "Caratelli, D.",
+          "Cavanna, F.",
+          "Cerati, G.",
+          "Chappell, A.",
+          "Chen, Y.",
+          "Conrad, J. M.",
+          "Convery, M.",
+          "Cooper-Troendle, L.",
+          "Crespo-Anadón, J. I.",
+          "Cross, R.",
+          "Del Tutto, M.",
+          "Dennis, S. R.",
+          "Detje, P.",
+          "Diurba, R.",
+          "Djurcic, Z."
+        ],
+        "published": "2026-12-29",
+        "updated": "2026-12-29",
+        "source": "Physical Review Letters",
+        "source_short": "PRL",
+        "source_type": "journal",
+        "doi": "10.1103/8g3v-qg33",
+        "arxiv_id": "2606.13613",
+        "url": "https://doi.org/10.1103/8g3v-qg33",
+        "journal_abbrev": "Phys. Rev. Lett.",
+        "volume": "137",
+        "issue": "27",
+        "pages": "271802",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/8g3v-qg33",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "de8d43a0cb08d78d81787f980969cfae7d04f77cab69bdac60fc9256579577ae"
+      }
+    ],
+    "journal_published": "2026-12-29",
+    "merge_evidence": [
+      "record-id"
+    ]
   },
   {
     "id": "40790a1df5ab9a21",
     "type": "paper",
-    "title": "Optical Spectroscopy of Cf 253 , 254 Near the N = 152 Neutron Shell: Implications for Kilonova Spectra",
+    "title": "Optical Spectroscopy of Cf 253 , 254 near the N = 152 Neutron Shell: Implications for Kilonova Spectra",
     "abstract": "We report on the experimental investigation of the californium isotopes Cf 253 , 254 by laser spectroscopy of two different atomic transitions at the RISIKO mass separator at Mainz University. The experimental results were complemented by state-of-the-art atomic theory calculations enabling the extraction of field-shift factors and transition strengths of several atomic transitions in californium. This allowed the determination of changes in mean-square nuclear charge radii for the californium isotopic chain. The charge radii of the Cf isotopes follow a similar trend as in fermium and nobelium isotopes across the N = 152 shell gap, suggesting collective behavior in this region of deformed nuclei that masks nuclear single-particle effects. By extending the theoretical calculations to consider all relevant transitions, we explore the implications of our work for kilonova spectra. Neutral Cf shows emission lines inside the spectral range of ground-based telescopes as well as the James Webb Space Telescope in a time frame of few weeks after the neutron-star merger, provided the r process produces at least midactinide elements.",
     "abstract_status": "full",
     "abstract_source": "Crossref",
@@ -298,7 +1050,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nntw-51l1",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-09T01:22:03+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -327,7 +1079,7 @@
       "checked_at": "2026-11-09T01:22:03+00:00",
       "source": "INSPIRE"
     },
-    "translation_source_hash": "9bc11d0de57f1c0a447a11ac12a7d5429e1623d3767c8779c5b72e073b3845f0",
+    "translation_source_hash": "69813fa6b72a8d0e08e3d933c4a8516832d766b500fcff5d9aa29b6dcb218c05",
     "record_aliases": [],
     "abstract_source_type": "journal",
     "figure_enrichment": "",
@@ -366,7 +1118,7 @@
       }
     ],
     "url": "https://doi.org/10.1103/f7sx-dmgt",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.03826",
     "categories": [
       "theoretical-nuclear",
       "high-energy-nuclear"
@@ -412,9 +1164,56 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/f7sx-dmgt",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-30T02:22:50+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
-    "translation_source_hash": "4f2810fedbe2eb54d52b406f2b8f277698670d569480138352d8641ac35cf43f"
+    "translation_source_hash": "4f2810fedbe2eb54d52b406f2b8f277698670d569480138352d8641ac35cf43f",
+    "record_aliases": [],
+    "arxiv_url": "https://arxiv.org/abs/2606.03826",
+    "arxiv_pdf_url": "https://arxiv.org/pdf/2606.03826",
+    "abstract_source_type": "journal",
+    "figure_enrichment": "",
+    "arxiv_publication_checked": "",
+    "translation_legacy_hashes": {
+      "d46bcb7ff6a0bc3b": "4f2810fedbe2eb54d52b406f2b8f277698670d569480138352d8641ac35cf43f"
+    },
+    "versions": [
+      {
+        "id": "d46bcb7ff6a0bc3b",
+        "title": "Revealing the D 0 * ( 2300 ) Two-Pole Structure from Lattice Data and the SU(3) Limit",
+        "abstract": "We perform an analysis of lattice QCD (LQCD) light-charmed (pseudoscalar) meson scattering data with unitarized chiral perturbation theory for the pion masses, m π ≃ 239 MeV , 391 MeV, and 690 MeV, around the SU(3) limit. We find two poles in the nonstrange isospin I = 1 / 2 sector that can be related to the experimental D 0 * ( 2300 ) resonance. At the physical pion mass, the poles are located at s 0 = 2094 ( 7 ) ( 1 ) − i 111 ( 7 ) ( 13 ) MeV , and 2463 ( 60 ) ( 30 ) − i 108 ( 14 ) ( 12 ) MeV . While the lower pole is always a resonance in D π within the 1 σ region, the second pole can be a resonance or virtual state close to the D η , D s K ¯ thresholds. For the first time, the pion mass dependence on different chiral trajectories including SU(3) LQCD data is investigated for these poles. While the lower pole behaves similarly to the σ resonance in π π scattering being connected to the 3 ¯ representation, the higher pole can be related to the 6 . We highlight that, since this pole couples strongly to channels with hidden strangeness, its mass is fairly constant in the Tr [ M ] = C trajectory, which can be tested in future LQCD simulations. The compositeness of the D 0 * ( 2100 ) state at the SU(3) limit is evaluated. Finally, other sectors are also discussed.",
+        "abstract_source": "Crossref",
+        "authors": [
+          "Zejian Zhuang",
+          "Fernando Gil-Domínguez",
+          "Raquel Molina"
+        ],
+        "citation_authors": [
+          "Zhuang, Zejian",
+          "Gil-Domínguez, Fernando",
+          "Molina, Raquel"
+        ],
+        "published": "2026-12-29",
+        "updated": "2026-12-29",
+        "source": "Physical Review Letters",
+        "source_short": "PRL",
+        "source_type": "journal",
+        "doi": "10.1103/f7sx-dmgt",
+        "arxiv_id": "2606.03826",
+        "url": "https://doi.org/10.1103/f7sx-dmgt",
+        "journal_abbrev": "Phys. Rev. Lett.",
+        "volume": "137",
+        "issue": "27",
+        "pages": "271901",
+        "publisher": "American Physical Society (APS)",
+        "publisher_url": "https://link.aps.org/doi/10.1103/f7sx-dmgt",
+        "citation_metadata_checked": true,
+        "translation_source_hash": "4f2810fedbe2eb54d52b406f2b8f277698670d569480138352d8641ac35cf43f"
+      }
+    ],
+    "journal_published": "2026-12-29",
+    "merge_evidence": [
+      "record-id"
+    ]
   },
   {
     "id": "ed7af7e86c397dec",
@@ -494,7 +1293,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/b11r-j369",
     "citation_metadata_checked": true,
     "first_seen": "2026-10-17T00:06:33+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -674,7 +1473,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/fhhj-17f1",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-25T02:05:07+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-25T02:05:07+00:00",
@@ -791,7 +1590,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nstm-n95v",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-24T02:11:22+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "3c27d564278acaa28a80ad319c19ce0185e7db4a89d73eba9634c94a0c072681",
     "record_aliases": [],
@@ -996,7 +1795,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/kvk5-1h1r",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-23T01:56:06+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "68de33f16b6ab82cdf192875f4af2f83b5f7aed80c85316ec727780c0dd6154b",
     "record_aliases": [],
@@ -1276,7 +2075,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/smcg-h16w",
     "citation_metadata_checked": true,
     "first_seen": "2026-11-19T02:55:06+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "history_month": "2026-11",
     "abstract_checked_sources": [
       "期刊官网/Cite",
@@ -1569,7 +2368,7 @@
     "publisher_url": "https://www.nature.com/articles/s41566-026-02057-0",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "b59d8ba407f39c5f25b1568c87df2455da63aa8e0fcccbea5161c51c27062df2",
     "record_aliases": [],
@@ -1716,7 +2515,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/2pl8-bscm",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-22T02:59:08+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "publisher_abstract_enrichment": {
       "status": "blocked",
       "checked_at": "2026-12-29T04:06:33+00:00",
@@ -2114,7 +2913,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aei8611",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "35d6e7448f4020180022f1c87b08eac2978f1123a8ba87938f1323c961c1b138",
     "record_aliases": [],
@@ -2294,7 +3093,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/sciadv.aem9401",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-19T00:59:27+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "618129e59050e00a9785e4f941f8765927331ca0490f303f2574ee21ca86a25d",
     "record_aliases": [],
@@ -2458,7 +3257,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/nfpy-9zjc",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "1bacedfe09ee0fe376fccf18414652cf0f3fc976664777f38a690a3c25ef7fe6",
     "record_aliases": [],
@@ -2702,7 +3501,7 @@
     "publisher_url": "https://link.aps.org/doi/10.1103/sbzy-wrhr",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "24d86674e6ee5f0e5a9d58e7c30adc4779e9272a8f6525b31b000308e6ce3206",
     "record_aliases": [],
@@ -2911,7 +3710,7 @@
     "publisher_url": "https://www.science.org/doi/10.1126/science.adz3871",
     "citation_metadata_checked": true,
     "first_seen": "2026-12-18T01:10:15+00:00",
-    "last_seen": "2026-12-30T02:22:50+00:00",
+    "last_seen": "2026-12-31T02:06:37+00:00",
     "abstract_checked_sources": [],
     "translation_source_hash": "d7c89a9b44d1dc3c541ac0c2591fed99538594861e9322f909b6bd7a4f76b31b",
     "record_aliases": [],
@@ -4650,91 +5449,6 @@
     "translation_source_hash": "99a95081a60148c528cd783895688285cb558e89b8a04203540eb295d5e21535"
   },
   {
-    "id": "f1417dc0653ec405",
-    "type": "paper",
-    "title": "Discovering quantum phenomena with interpretable machine learning",
-    "abstract": "Abstract Interpretable machine learning techniques are becoming essential tools for extracting physical insights from complex quantum data. We build on recent advances in variational autoencoders to demonstrate that such models can learn physically meaningful and interpretable representations from a broad class of unlabeled quantum datasets. From raw measurement data alone, the learned representation reveals rich information about the underlying structure of quantum phase diagrams. We further augment the learning pipeline with symbolic methods, enabling the discovery of compact analytical descriptors that serve as order parameters for the distinct regimes emerging in the learned representations. We demonstrate the framework on experimental Rydberg-atom snapshots, classical shadows of the cluster Ising model, and hybrid discrete-continuous fermionic data, revealing previously unreported phenomena such as a corner-ordering pattern in the Rydberg arrays. These results establish a general framework, which constitutes an important step toward the autonomous discovery of physical descriptors from diverse quantum datasets. All methods are available through qdisc , an open-source Python library designed to make these tools accessible to the broader community.",
-    "abstract_status": "full",
-    "abstract_source": "Crossref",
-    "authors": [
-      "Paulin de Schoulepnikoff",
-      "Hendrik Poulsen Nautrup",
-      "Hans J. Briegel",
-      "Gorka Muñoz-Gil"
-    ],
-    "published": "2026-12-10",
-    "updated": "2026-12-10",
-    "source": "Communications Physics",
-    "source_short": "Communications Physics",
-    "source_type": "journal",
-    "doi": "10.1038/s42005-026-02977-x",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1038/s42005-026-02977-x",
-    "pdf_url": "",
-    "categories": [
-      "ai-science",
-      "frontiers"
-    ],
-    "tags": [
-      "machine learning",
-      "quantum"
-    ],
-    "primary_topic": "ai-science",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "machine learning",
-      "quantum"
-    ],
-    "importance": 64,
-    "score_reasons": [
-      "来源权重 +48",
-      "核物理研究侧重 +4",
-      "突破性表述 +8",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://creativecommons.org/licenses/by/4.0"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "de Schoulepnikoff, Paulin",
-      "Poulsen Nautrup, Hendrik",
-      "Briegel, Hans J.",
-      "Muñoz-Gil, Gorka"
-    ],
-    "journal_abbrev": "Commun Phys",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "numpages": "",
-    "publisher": "Springer Science and Business Media LLC",
-    "publisher_url": "https://www.nature.com/articles/s42005-026-02977-x",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
-    "abstract_checked_sources": [],
-    "translation_source_hash": "60a139f05e54c7a33d761cde0ee7cee1884b674ae8146a4a3144752562ce5cec",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "f1417dc0653ec405": "60a139f05e54c7a33d761cde0ee7cee1884b674ae8146a4a3144752562ce5cec"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
     "id": "f1353b4f3b203f4e",
     "type": "paper",
     "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
@@ -5049,105 +5763,6 @@
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
       "f651e5be1399c367": "e7e82bb719345174d8d775288beaf17e5c21c9cc1d4dab74c57b0dbdd10d5e1a"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "4940ae807ddde770",
-    "type": "paper",
-    "title": "Symmetry tuning topological states of the axion insulator candidate EuIn2As2 by its noncollinear magnetic order",
-    "abstract": "Abstract Topological properties of quantum materials are intimately related to symmetry. Here, we tune the magnetic order of the axion insulator candidate EuIn 2 As 2 from its broken-helix ground state to the field-polarized phase by applying an in-plane magnetic field. Using results from neutron diffraction and magnetization measurements with ab inito theory and symmetry analysis, we assume a commensurate magnetic ground state and predict how the field tunes the magnetic symmetry within individual magnetic domains and examine the resulting changes to the topological surface states and hinge states existing on edges shared by certain surfaces hosting gapped Dirac states. We predict complex field-tunable domain-specific hinge-state patterns, with some crystal surfaces undergoing a field induced topological phase transition. We further find that domain walls can have pinned hinge states when intersecting certain crystal surfaces, providing another channel for tuning the chiral-charge-transport pathways.",
-    "abstract_status": "full",
-    "abstract_source": "Crossref",
-    "authors": [
-      "S. X. M. Riberolles",
-      "A.-M. Nedić",
-      "B. Kuthanazhi",
-      "F. Ye",
-      "S. L. Bud’ko",
-      "P. C. Canfield",
-      "R. J. McQueeney",
-      "Junyeong Ahn",
-      "V. L. Quito",
-      "T. V. Trevisan",
-      "L. L. Wang",
-      "P. P. Orth",
-      "B. G. Ueland"
-    ],
-    "published": "2026-12-10",
-    "updated": "2026-12-10",
-    "source": "Communications Physics",
-    "source_short": "Communications Physics",
-    "source_type": "journal",
-    "doi": "10.1038/s42005-026-02970-4",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1038/s42005-026-02970-4",
-    "pdf_url": "",
-    "categories": [
-      "frontiers"
-    ],
-    "tags": [
-      "quantum",
-      "topological"
-    ],
-    "primary_topic": "frontiers",
-    "methods": [
-      "theoretical"
-    ],
-    "classification_confidence": 0.64,
-    "classification_evidence": [
-      "quantum",
-      "topological"
-    ],
-    "importance": 50,
-    "score_reasons": [
-      "来源权重 +48",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://creativecommons.org/licenses/by/4.0"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Riberolles, S. X. M.",
-      "Nedić, A.-M.",
-      "Kuthanazhi, B.",
-      "Ye, F.",
-      "Bud’ko, S. L.",
-      "Canfield, P. C.",
-      "McQueeney, R. J.",
-      "Ahn, Junyeong",
-      "Quito, V. L.",
-      "Trevisan, T. V.",
-      "Wang, L. L.",
-      "Orth, P. P.",
-      "Ueland, B. G."
-    ],
-    "journal_abbrev": "Commun Phys",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "numpages": "",
-    "publisher": "Springer Science and Business Media LLC",
-    "publisher_url": "https://www.nature.com/articles/s42005-026-02970-4",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-11T11:21:30+00:00",
-    "last_seen": "2026-12-24T02:11:22+00:00",
-    "abstract_checked_sources": [],
-    "translation_source_hash": "faec9ad26101030a570fb16a43e67463e7fe22c9bca2b4ca72dd3b376f45ce87",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "4940ae807ddde770": "faec9ad26101030a570fb16a43e67463e7fe22c9bca2b4ca72dd3b376f45ce87"
     },
     "merge_evidence": [
       "record-id"
@@ -10734,600 +11349,6 @@
     "arxiv_publication_checked": "",
     "translation_legacy_hashes": {
       "0f904db9758f4f01": "ab9442bd30edfbaa79f61ce197e711e6dbf78f6912afd7d60862d5f142b0d7eb"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "d9545dd0016183d1",
-    "type": "paper",
-    "title": "A brief history of timing",
-    "abstract": "This review traces the evolution of precision timing in particle physics experiments, from the first large-scale applications of scintillator and photomultiplier tube (PMT) systems in the 1990s to the picosecond-precision detectors of future colliders. Four technological generations are identified: (i) the era of discrete electronics (NIM, CAMAC, VME) and PMTs, which established the three canonical uses of timing – particle identification via time-of-flight, background and pile-up rejection, and directionality triggering; (ii) the silicon revolution enabled by Silicon Photomultipliers (SiPMs), Low-Gain Avalanche Diodes (LGADs), and Application-Specific Integrated Circuits (ASICs); (iii) the current transition to ubiquitous four-dimensional (4D) tracking, in which time is a coordinate measured at every point along a particle trajectory. Under-construction systems at the HL-LHC (CMS MTD, ATLAS HGTD, CMS HGCAL) demonstrate the maturity of 30–50 ps silicon timing at the million-channel scale. The EIC, LHCb VELO Upgrade II, and ALICE 3 push this technology into new regimes of radiation hardness, material budget, and granularity. (iv) The Far-future facilities such as the Muon Collider and FCC require a further leap to ∼ 10 ps, setting the agenda for the next decade of detector R&D.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "N. Cartiglia"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171852",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171852",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "high-energy-nuclear",
-      "particle-cross"
-    ],
-    "tags": [
-      "ALICE",
-      "scintillator",
-      "particle identification",
-      "photomultiplier",
-      "particle physics",
-      "LHCb",
-      "ATLAS"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental",
-      "review"
-    ],
-    "classification_confidence": 0.98,
-    "classification_evidence": [
-      "ALICE",
-      "scintillator",
-      "particle identification",
-      "photomultiplier",
-      "particle physics",
-      "LHCb"
-    ],
-    "importance": 63,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +4",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Cartiglia, N."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171852",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005784",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex"
-    ],
-    "translation_source_hash": "bbf42c4db59b5a8a1af81ac57b38367985a50dc70c919cdccf7a386d407abc15",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "d9545dd0016183d1": "bbf42c4db59b5a8a1af81ac57b38367985a50dc70c919cdccf7a386d407abc15"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "65a125683f99d473",
-    "type": "paper",
-    "title": "Implementation of a new Geant4 class for angle–energy correlated source distributions",
-    "abstract": "The General Particle Source (GPS) in the Geant4 toolkit provides flexible mechanisms for defining primary particle distributions through macro commands. Although GPS supports user-specified angular and energy spectra, histogram-based inputs are sampled independently, limiting its ability to represent sources in which particle energy and emission angle are intrinsically correlated. This work presents an extension to GPS that enables the use of two-dimensional correlated angular–energy distributions. The implementation introduces a new source distribution class and associated macro commands that allow externally generated spectra to be imported and sampled while preserving their native correlations. Details of the software design, sampling algorithm, and validation procedures are provided, with benchmark studies performed for neutron sources relevant to Boron Neutron Capture Therapy and cosmic radiation applications.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "Alessandro Colombi",
-      "Ian Postuma",
-      "Andrea Fontana"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171864",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171864",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq"
-    ],
-    "tags": [
-      "neutron capture"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "neutron capture"
-    ],
-    "importance": 62,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Colombi, Alessandro",
-      "Postuma, Ian",
-      "Fontana, Andrea"
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171864",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005905",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex"
-    ],
-    "translation_source_hash": "9078c98fcd2b8b48e11bd2b4166463b5a7bb5195a371f64f5bf70a3ac06f2857",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "65a125683f99d473": "9078c98fcd2b8b48e11bd2b4166463b5a7bb5195a371f64f5bf70a3ac06f2857"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "2c81e4290fe310c2",
-    "type": "paper",
-    "title": "Experimental evaluation of a SPECT module for prompt gamma-based dose monitoring in Boron Neutron Capture Therapy",
-    "abstract": "Boron Neutron Capture Therapy (BNCT) is an advanced cancer treatment that combines radiation therapy with targeted drug delivery. It is promising for treating tumors that are challenging to address with conventional methods, but requires precise dose monitoring to work effectively. This can be achieved by detecting the prompt 478 keV gamma rays produced by boron neutron capture reactions during irradiations. In this work, we present experimental measurements performed with a single-unit SPECT module based on a new version of the BeNEdiCTE detector. The detector uses a LaBr 3 (Ce, Sr) monolithic crystal read out by silicon photomultipliers and custom electronics. To minimize background contribution, the new version of the BeNEdiCTE detector features electronic boards realized with a boron-free material and a new case in Teflon. It also features reduced dead time, enabling reliable operation under high neutron flux conditions. We analyzed background and evaluated the impact of various detector materials and shielding configurations at the Laboratorio di Energia Nucleare Applicata (LENA) in Pavia, Italy. We detected boron concentrations down to 250 ppm in a volume of 5 mL during measurements with a neutron flux of 3.14 × 1 0 6 n cm − 2 s − 1 . We also performed tomographic measurements by rotating the SPECT module at four different angles around the sample. We successfully detected the boron signal at all angles and reconstructed a 3D image of a couple of vials with a spatial resolution better than 1 cm. These results demonstrate the potential of the BeNEdiCTE detector for real-time monitoring of boron distribution during BNCT.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "F. Ghisio",
-      "T. Ferri",
-      "M. Pandocchi",
-      "M. Carminati",
-      "C. Fiorini",
-      "G. Mocerino",
-      "L. Grisoni",
-      "D. Mazzucconi",
-      "D. Ramos",
-      "G. Iaselli",
-      "G. Pugliese",
-      "V. Pascali",
-      "N. Protti",
-      "G. Borghi"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171898",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171898",
-    "pdf_url": "",
-    "categories": [
-      "nuclear-reactions",
-      "detectors-daq"
-    ],
-    "tags": [
-      "neutron capture"
-    ],
-    "primary_topic": "nuclear-reactions",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.56,
-    "classification_evidence": [
-      "neutron capture"
-    ],
-    "importance": 62,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +18",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Ghisio, F.",
-      "Ferri, T.",
-      "Pandocchi, M.",
-      "Carminati, M.",
-      "Fiorini, C.",
-      "Mocerino, G.",
-      "Grisoni, L.",
-      "Mazzucconi, D.",
-      "Ramos, D.",
-      "Iaselli, G.",
-      "Pugliese, G.",
-      "Pascali, V.",
-      "Protti, N.",
-      "Borghi, G."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171898",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006248",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226006248"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "35557e78221a4297cb33c509c823ef5129f4777db2e992cfdeb1bd003dc41b06",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "2c81e4290fe310c2": "35557e78221a4297cb33c509c823ef5129f4777db2e992cfdeb1bd003dc41b06"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "37ab7a874bb3cad9",
-    "type": "paper",
-    "title": "Upgrade of the front-end electronics of the RPC detector stack at TIFR",
-    "abstract": "A Cosmic Muon Veto detector (CMVD) is being built at TIFR for the feasibility study of shallow depth Neutrino experiments. In this experiment, a Resistive Plate Chamber (RPC) stack is the primary muon detector, and its performance is vital for the success of the CMVD results. Since 2008, a 12 layered 1 m × 1 m Cosmic Muon tracker, based on Resistive Plate Chamber (RPC), has been operational at TIFR. An in-house-developed Data Acquisition (DAQ) chain has been configured to collect data using a VME backend. The stability of the long-term operation was hampered due to sudden pick-up of electronic noise in the stack and instability of the front-end amplifiers. A permanent solution was needed to improve the data quality with new age technology. One way is to design and mount amplifier cum discriminator boards as close as possible to the detector and transmit the differential logic signals to the digital front-end. Upgradation was also necessary to improve the power consumption of the electronics. A compact 8-in-1 NINO amplifier-cum-discriminator boards and adaptor boards have been specially designed and developed for this purpose. All HMC based front-end amplifier boards and analog front-end boards have been replaced with new front-end electronics. The performance of each RPC layer has been thoroughly tested after the installation of the NINO amplifier boards along with the adapter boards before it is inserted into the stack. In this paper a scheme of modified DAQ system, integration, and RPC performance in terms of efficiency and noise rate are discussed. •The optimisation of operating voltage of RPCs using position resolution.•Troubleshooting of the cross-talk issues in the RPCs.•Folding Algorithm to estimate the true cosmic muon spectrum.",
-    "abstract_status": "full",
-    "abstract_source": "INSPIRE",
-    "authors": [
-      "R.R. Shinde",
-      "Gobinda Majumder",
-      "Mandar Saraf",
-      "Raj Bhupen Shah",
-      "S. Pethuraj"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171846",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171846",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "data acquisition",
-      "DAQ",
-      "front-end electronics",
-      "neutrino"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.8,
-    "classification_evidence": [
-      "data acquisition",
-      "DAQ",
-      "front-end electronics",
-      "neutrino"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "https://doi.org/10.15223/policy-017",
-      "https://doi.org/10.15223/policy-037",
-      "https://doi.org/10.15223/policy-012",
-      "https://doi.org/10.15223/policy-029",
-      "https://doi.org/10.15223/policy-004"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Shinde, R.R.",
-      "Majumder, Gobinda",
-      "Saraf, Mandar",
-      "Shah, Raj Bhupen",
-      "Pethuraj, S."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171846",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0168900226005723",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "openalex_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "semantic_scholar_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Semantic Scholar"
-    },
-    "abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "INSPIRE"
-    },
-    "abstract_checked_sources": [
-      "OpenAlex",
-      "Semantic Scholar",
-      "INSPIRE"
-    ],
-    "translation_source_hash": "98c2a901b2b65c7b2dfb9cf8174196df16273539168debab482a94b965c40ca8",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "37ab7a874bb3cad9": "98c2a901b2b65c7b2dfb9cf8174196df16273539168debab482a94b965c40ca8"
-    },
-    "merge_evidence": [
-      "record-id"
-    ]
-  },
-  {
-    "id": "52099cb7a9ab35fd",
-    "type": "paper",
-    "title": "The super fine-grained detector for the T2K neutrino oscillation experiment",
-    "abstract": "The magnetised near detector ND280 of the long-baseline neutrino experiment T2K has been upgraded to improve its detection performance and, consequently, enhance our understanding of neutrino-nucleus interactions, reducing the systematic uncertainties in measurements of the neutrino oscillation parameters. A key component of the upgrade is a novel segmented plastic scintillator detector, called the Super Fine-Grained Detector (SuperFGD), made of approximately 2 million optically isolated 1 cm 3 cubes read out by three orthogonal wavelength-shifting fibres. Scintillation photons are detected by 55,888 Hamamatsu Multi-Pixel Photon Counters. The SuperFGD provides 3D images of neutrino interactions by tracking the final-state charged particles produced isotropically, including protons down to a threshold of around 330 MeV/ c . The high light yield of SuperFGD greatly improves particle identification and the sub-nanosecond time resolution provides an excellent identification of Michel electrons. The SuperFGD is also able to detect neutrons from neutrino interactions and, for the first time in a neutrino experiment, to reconstruct their kinetic energy using a fine detector segmentation and by measuring the time-of-flight with sub-nanosecond precision. In this article the details of the detector design, construction and performance are described. The detector was installed in ND280 and successfully commissioned with cosmic data in 2023 and, later, with the T2K neutrino beam. The detector response has been characterised with the 2023 and 2024 data and the results are reported in this article.",
-    "abstract_status": "full",
-    "abstract_source": "OpenAlex",
-    "authors": [
-      "S. Abe",
-      "H. Alarakia-Charles",
-      "I. Alekseev",
-      "T. Arai",
-      "T. Arihara",
-      "S. Arimoto",
-      "A.M. Artikov",
-      "Y. Awataguchi",
-      "N. Babu",
-      "V. Baranov",
-      "G. Barr",
-      "D. Barrow",
-      "L. Bartoszek",
-      "A. Beliakova",
-      "L. Bernardi",
-      "L. Berns",
-      "S. Bhattacharjee",
-      "A.V. Boikov",
-      "A. Blondel",
-      "A. Bonnemaison",
-      "F. Cadoux",
-      "S. Cap",
-      "A. Cauchois",
-      "J. Chakrani",
-      "P.S. Chong",
-      "A. Chvirova",
-      "M. Danilov",
-      "C. Davis",
-      "V. Davouloury",
-      "Yu.I. Davydov",
-      "A. Dergacheva",
-      "C. Domangue",
-      "D. Douqa",
-      "T.A. Doyle",
-      "O. Drapier",
-      "A. Eguchi",
-      "J. Elias",
-      "G. Erofeev",
-      "Y. Favre",
-      "D. Fedorova"
-    ],
-    "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "source": "Nuclear Instruments and Methods in Physics Research A",
-    "source_short": "NIMA",
-    "source_type": "journal",
-    "doi": "10.1016/j.nima.2026.171882",
-    "arxiv_id": "",
-    "publication_links": [],
-    "url": "https://doi.org/10.1016/j.nima.2026.171882",
-    "pdf_url": "",
-    "categories": [
-      "detectors-daq",
-      "particle-cross"
-    ],
-    "tags": [
-      "scintillator",
-      "particle identification",
-      "detector response",
-      "neutrino"
-    ],
-    "primary_topic": "detectors-daq",
-    "methods": [
-      "experimental"
-    ],
-    "classification_confidence": 0.8,
-    "classification_evidence": [
-      "scintillator",
-      "particle identification",
-      "detector response",
-      "neutrino"
-    ],
-    "importance": 61,
-    "score_reasons": [
-      "来源权重 +40",
-      "核物理研究侧重 +17",
-      "跨领域关联 +2",
-      "完整摘要 +2"
-    ],
-    "open_access": null,
-    "license": "",
-    "publisher_licenses": [
-      "https://www.elsevier.com/tdm/userlicense/1.0/",
-      "https://www.elsevier.com/legal/tdmrep-license",
-      "http://creativecommons.org/licenses/by/4.0/"
-    ],
-    "rights_status": "unknown",
-    "figures": [],
-    "figure_status": "rights_unknown",
-    "citation_authors": [
-      "Abe, S.",
-      "Alarakia-Charles, H.",
-      "Alekseev, I.",
-      "Arai, T.",
-      "Arihara, T.",
-      "Arimoto, S.",
-      "Artikov, A.M.",
-      "Awataguchi, Y.",
-      "Babu, N.",
-      "Baranov, V.",
-      "Barr, G.",
-      "Barrow, D.",
-      "Bartoszek, L.",
-      "Beliakova, A.",
-      "Bernardi, L.",
-      "Berns, L.",
-      "Bhattacharjee, S.",
-      "Boikov, A.V.",
-      "Blondel, A.",
-      "Bonnemaison, A.",
-      "Cadoux, F.",
-      "Cap, S.",
-      "Cauchois, A.",
-      "Chakrani, J.",
-      "Chong, P.S.",
-      "Chvirova, A.",
-      "Danilov, M.",
-      "Davis, C.",
-      "Davouloury, V.",
-      "Davydov, Yu.I.",
-      "Dergacheva, A.",
-      "Domangue, C.",
-      "Douqa, D.",
-      "Doyle, T.A.",
-      "Drapier, O.",
-      "Eguchi, A.",
-      "Elias, J.",
-      "Erofeev, G.",
-      "Favre, Y.",
-      "Fedorova, D."
-    ],
-    "journal_abbrev": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
-    "volume": "1092",
-    "issue": "",
-    "pages": "171882",
-    "numpages": "",
-    "publisher": "Elsevier BV",
-    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600608X",
-    "citation_metadata_checked": true,
-    "first_seen": "2026-12-01T10:20:46+00:00",
-    "last_seen": "2026-12-15T15:54:40+00:00",
-    "publisher_abstract_enrichment": {
-      "status": "not_found",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "Publisher",
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S016890022600608X"
-    },
-    "openalex_abstract_enrichment": {
-      "status": "ready",
-      "checked_at": "2026-12-01T10:20:46+00:00",
-      "source": "OpenAlex"
-    },
-    "abstract_checked_sources": [
-      "期刊官网/Cite",
-      "OpenAlex"
-    ],
-    "translation_source_hash": "7499932c1e8eb25a7de92bb259a15eca12cbceb7f104e52fbe1980ae7141a69f",
-    "record_aliases": [],
-    "abstract_source_type": "journal",
-    "figure_enrichment": "",
-    "arxiv_publication_checked": "",
-    "translation_legacy_hashes": {
-      "52099cb7a9ab35fd": "7499932c1e8eb25a7de92bb259a15eca12cbceb7f104e52fbe1980ae7141a69f"
     },
     "merge_evidence": [
       "record-id"
