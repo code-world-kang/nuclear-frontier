@@ -63,7 +63,7 @@
     "327425c1a9ccd94efff4286dbb0b2ad5960576ff5fc1eb1f93909ae62272178c",
     "d670d993fe1952397c5e3495026b30c67df52473a7f6347a469ace8283cc55e2"
   ],
-  "updated_at": "2026-12-30T14:29:55.148014+00:00",
+  "updated_at": "2026-12-31T14:32:56.861070+00:00",
   "report": {
     "backend": "codex_cli",
     "model": "gpt-5.6-sol",
@@ -71,31 +71,31 @@
     "workers": 10,
     "scope": "all",
     "content_validation": "disabled",
-    "started_at": "2026-12-30T14:28:18.231833+00:00",
+    "started_at": "2026-12-31T14:32:15.106700+00:00",
     "attempted": 40,
     "completed": 0,
     "failed": 40,
-    "deferred": 60,
+    "deferred": 33,
     "errors": {
       "模型调用失败：RuntimeError": 40
     },
-    "finished_at": "2026-12-30T14:29:28.972402+00:00",
-    "elapsed_seconds": 70.74,
-    "pending": 54070,
-    "pending_papers": 53934,
+    "finished_at": "2026-12-31T14:32:25.523857+00:00",
+    "elapsed_seconds": 10.42,
+    "pending": 54141,
+    "pending_papers": 54005,
     "service_status": "failed",
     "execution_location": "local",
     "published_ids": [],
     "skipped_already_translated": 0,
     "deferred_source_changed": 0,
-    "publication_started_at": "2026-12-30T14:29:52.446875+00:00",
+    "publication_started_at": "2026-12-31T14:32:53.911264+00:00",
     "publication_mode": "incremental"
   },
   "paper_library": {
-    "total": 93261,
-    "pending": 53934,
-    "complete": 39327,
+    "total": 93302,
+    "pending": 54005,
+    "complete": 39297,
     "native": 1,
-    "translated": 39326
+    "translated": 39296
   }
 }
