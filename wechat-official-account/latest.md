@@ -31,18 +31,18 @@
 
 ## 物理新闻
 
+- **[Kinetically induced bound states in a frustrated Rydberg tweezer array](https://www.nature.com/articles/s41567-026-03494-y)**  
+   Nature Physics · 2026-12-29  
+   Understanding how particles bind into composite objects is a common theme in physics, from the formation of hadrons in quantum chromodynamics to the pairing of charge carriers in superconductors. Bound states usually originate from attractive interactions between particles. However, binding can also arise purely from the motion of dopants through kinetic fr…
+- **[Probing disorder-driven topological phase transitions using chiral edge modes](https://www.nature.com/articles/s41567-026-03540-9)**  
+   Nature Physics · 2026-12-28  
+   Topological phases of matter can remain robust against disorder and imperfections. However, most experimental techniques that probe the geometric properties of engineered topological Bloch bands with cold atoms rely on translational invariance, limiting direct studies of topology in disordered systems and hindering extensions to disordered interacting phase…
+- **[Exciton-polaron Umklapp scattering in Wigner crystals](https://www.nature.com/articles/s41567-026-03534-7)**  
+   Nature Physics · 2026-12-28  
+   Strong Coulomb interactions in two-dimensional semiconductors give rise to tightly bound excitons, exciton polarons and correlated electronic phases such as Wigner crystals, but their mutual interplay has not been demonstrated. Here we report the observation of multi-branch excitonic Umklapp scattering in both electron and hole Wigner crystals in ultraclean…
 - **[Climbing a Molecule’s Vibrational Ladder](http://link.aps.org/doi/10.1103/Physics.19.s164)**  
    APS Physics · 2026-12-23  
    Author(s): Tianhan Liu The tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect of controlling chemical reactions at the nanoscale. [Physics 19, s164] Published Wed Dec 23, 2026
-- **[A Faster Way to Model the Gravitational-Wave Background](http://link.aps.org/doi/10.1103/Physics.19.s168)**  
-   APS Physics · 2026-12-23  
-   Author(s): Sophia Chen A new analysis method could dramatically speed up the hunt for the sources that produce the low-frequency background of gravitational waves. [Physics 19, s168] Published Wed Dec 23, 2026
-- **[A Possible Hint of a Mighty WIMP](http://link.aps.org/doi/10.1103/Physics.19.177)**  
-   APS Physics · 2026-12-22  
-   Author(s): Abigail M. Kopec A lone, high-energy event in the LUX-ZEPLIN detector is consistent with an interaction involving a weakly interacting massive particle—raising hopes that the detector might have caught a first glimpse of dark matter. [Physics 19, 177] Published Tue Dec 22, 2026
-- **[How Current Destroys Superconductivity](http://link.aps.org/doi/10.1103/Physics.19.s161)**  
-   APS Physics · 2026-12-22  
-   Author(s): Charles Day A new theory shows that two different predictions for the maximum possible superconducting current in a thin strip turn out to be equivalent. [Physics 19, s161] Published Tue Dec 22, 2026
 
 ## 科研通知
 
